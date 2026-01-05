@@ -683,7 +683,7 @@ def remove_near_duplicates(
                 trigger_metrics.append(f"SIFT_OVERRIDE(COMBO: SIFT={sift_matches}≥{sift_min}, CLIP={clip:.1f}≥92.0)")
 
         if dup:
-            _drop(i, mtb, edge, hd, ssim, clip, score, trigger_metrics, is_aerial_i)
+            _drop(j, mtb, edge, hd, ssim, clip, score, trigger_metrics, is_aerial_j)
             if _experiment_logger:
                 _experiment_logger.add_comparison(
                     mids[i], mids[j], mtb, edge, ssim, clip, hd, sift_matches, score,

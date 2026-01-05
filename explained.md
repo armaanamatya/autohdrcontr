@@ -109,3 +109,5 @@ Allows bypassing MTB/PDQ guardrails when:
 | **SIFT** | ❌ Not used | ✅ With override mechanism |
 | **Result** | Chain drift, limited metrics | Stable reference, multi-metric accuracy |
 
+
+
