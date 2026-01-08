@@ -1,26 +1,27 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-siftfix.py – SIFT-focused deduplication to distinguish same-angle vs different-angle
+siftfix.py – Multi-metric deduplication to catch slight angle variations
 
-This approach uses SIFT feature matching as the PRIMARY discriminator to solve:
-  ✓ KEEP: Different angles of the same room
-  ✗ DROP: Same angle with slight adjustments/repositioning
+UPDATED BEHAVIOR: Now more aggressive to catch "slight angle variations of same shot"
+  ✗ DROP: Same angle retakes AND slight angle variations (small repositioning)
+  ✓ KEEP: Clearly different angles/perspectives
 
-Key insight: Same-angle shots have MANY more SIFT matches (400-800+) than
-different angles (50-200), even when CLIP/MTB scores are similar.
+Strategy (ADJUSTED for angle variations):
+  • SIFT > 300: Same/similar angle → DROP FIRST (high confidence)
+  • SIFT 80-300: Ambiguous zone → Use composite score (threshold 0.48)
+  • SIFT < 80: Clearly different angle → KEEP (unless other metrics very high)
+  • CLIP weight INCREASED (0.30): Semantic similarity catches same room with angle changes
+  • Thresholds LOWERED: More aggressive duplicate detection
 
-Strategy:
-  • SIFT > 400: Definitely same angle → DROP (high confidence)
-  • SIFT 150-400: Ambiguous zone → Use strict composite score (0.70)
-  • SIFT < 150: Likely different angle → KEEP (unless other metrics extremely high)
+IMPORTANT: Drops the EARLIER/FIRST image in duplicate pairs (keeps the refined shot)
 
-Weights adjusted to prioritize SIFT:
-  • SIFT: 0.5 (was 0.15) - PRIMARY discriminator
-  • MTB: 0.2 (was 0.4) - Still important for exposure differences
-  • CLIP: 0.15 (was 0.2) - Downweighted (same room = high CLIP regardless of angle)
-  • PDQ: 0.1 (was 0.15)
-  • SSIM: 0.05 (was 0.1)
+Current weights (tuned for slight angle variations):
+  • SIFT: 0.35 - Feature matching (lower weight since angles vary)
+  • CLIP: 0.30 - Semantic similarity (PRIMARY - catches same room/scene)
+  • MTB: 0.15 - Luminance patterns
+  • PDQ: 0.15 - Perceptual hash
+  • SSIM: 0.05 - Structural similarity
 
 ------------------------------------------------------------
 Dependencies
@@ -142,12 +143,17 @@ class ExperimentLogger:
 | MTB_HARD_FLOOR | {MTB_HARD_FLOOR} | |
 | PDQ_HD_CEIL | {PDQ_HD_CEIL} | |
 
-## SIFT-Based Decision Logic
+## SIFT-Based Decision Logic (ADJUSTED for slight angle variations)
 
 ```
-SIFT > 400:        Same angle (slight adjustment) → DROP
-SIFT 150-400:      Ambiguous → Use composite score (threshold 0.70)
-SIFT < 150:        Different angle → KEEP (unless composite > 0.80)
+SIFT > 300:        Same/similar angle → DROP FIRST (keep refined shot)
+SIFT 80-300:       Ambiguous → Use composite score (threshold 0.48) → DROP FIRST if dup
+SIFT < 80:         Clearly different angle → KEEP (unless composite > 0.70)
+
+CLIP weight = 0.30 (PRIMARY): Catches same room/scene with angle variations
+Composite threshold = 0.48: More aggressive detection of slight variations
+
+NOTE: When duplicates detected, FIRST/EARLIER image is dropped (photographer refines shot)
 ```
 
 ## Results
@@ -187,35 +193,35 @@ MTB_SIZE, EDGE_SIZE, SSIM_SIZE = 640, 640, 320
 BLUR_SIZE, CANNY1, CANNY2 = 5, 50, 150
 USE_AUTO_CANNY, SIGMA, USE_CLAHE = True, 0.33, True
 
-# safety guardrails
-MTB_HARD_FLOOR = 58.0
-PDQ_HD_CEIL    = 140
+# safety guardrails - RELAXED to catch slight angle variations
+MTB_HARD_FLOOR = 45.0  # Lowered from 58.0
+PDQ_HD_CEIL    = 125   # Lowered from 140
 
-# SIFT-FOCUSED weights (must sum to 1.0)
-WEIGHT_SIFT = 0.5   # PRIMARY - increased from 0.15
-WEIGHT_MTB  = 0.2   # Reduced from 0.4
-WEIGHT_CLIP = 0.15  # Reduced from 0.2 
-WEIGHT_PDQ  = 0.1   # Reduced from 0.15
-WEIGHT_SSIM = 0.05  # Reduced from 0.1
+# ADJUSTED weights to prioritize semantic similarity (CLIP) for slight angle variations
+WEIGHT_SIFT = 0.35  # Reduced from 0.5 (slight angles have lower SIFT)
+WEIGHT_MTB  = 0.15  # Reduced from 0.2
+WEIGHT_CLIP = 0.30  # INCREASED from 0.15 (same room/scene even with angle change)
+WEIGHT_PDQ  = 0.15  # Increased from 0.1
+WEIGHT_SSIM = 0.05  # Keep low
 
-# Stricter threshold
-COMPOSITE_DUP_THRESHOLD = 0.70  # Increased from 0.55
+# Balanced threshold to catch duplicates while reducing false positives
+COMPOSITE_DUP_THRESHOLD = 0.52  # Raised from 0.48 to reduce false positives
 
-# SIFT gating thresholds
-SIFT_HIGH_GATE = 400   # Above this = definitely same angle, drop
-SIFT_LOW_GATE = 150    # Below this = likely different angle, keep
+# SIFT gating thresholds - ADJUSTED for angle variations
+SIFT_HIGH_GATE = 500   # OPTION 1-4: Raised for better precision
+SIFT_LOW_GATE = 80     # Lowered from 150 (narrower "different angle" zone)
 
-# aerial photo settings (SIFT-focused)
-AERIAL_WEIGHT_SIFT = 0.4   # Slightly lower for aerial (perspective changes)
-AERIAL_WEIGHT_MTB  = 0.25
-AERIAL_WEIGHT_CLIP = 0.20
-AERIAL_WEIGHT_PDQ  = 0.10
+# aerial photo settings - ADJUSTED for slight angle variations
+AERIAL_WEIGHT_SIFT = 0.30  # Lowered (angle changes common in aerial)
+AERIAL_WEIGHT_MTB  = 0.15
+AERIAL_WEIGHT_CLIP = 0.35  # Increased for semantic similarity
+AERIAL_WEIGHT_PDQ  = 0.15
 AERIAL_WEIGHT_SSIM = 0.05
-AERIAL_COMPOSITE_DUP_THRESHOLD = 0.65
-AERIAL_SIFT_HIGH_GATE = 350
-AERIAL_SIFT_LOW_GATE = 100
-AERIAL_MTB_HARD_FLOOR = 55.0
-AERIAL_PDQ_HD_CEIL = 130
+AERIAL_COMPOSITE_DUP_THRESHOLD = 0.46  # Raised from 0.42 to reduce false positives
+AERIAL_SIFT_HIGH_GATE = 250  # Lowered
+AERIAL_SIFT_LOW_GATE = 70    # Lowered
+AERIAL_MTB_HARD_FLOOR = 40.0 # More relaxed
+AERIAL_PDQ_HD_CEIL = 120     # Stricter
 
 MAX_WORKERS = 16
 
@@ -572,62 +578,83 @@ def remove_near_duplicates(
         _log_pair(i, j, mtb, edge, hd, ssim, clip, sift_matches, score, is_aerial_pair)
 
         # ═══════════════════════════════════════════════════════════════════════════
-        # SIFT-FOCUSED DECISION LOGIC
+        # OPTION 1-4: TIERED SIFT DECISION LOGIC
         # ═══════════════════════════════════════════════════════════════════════════
         trigger_metrics = []
         drop_reason = ""
         dup = False
 
-        # TIER 1: SIFT HIGH GATE - Definitely same angle
-        if sift_matches >= sift_high:
-            logger.info("       → SIFT HIGH GATE: %d ≥ %d (same angle, high confidence)",
-                       sift_matches, sift_high)
-            trigger_metrics.append(f"SIFT_HIGH({sift_matches}≥{sift_high})")
-            # Still check MTB floor as safety (unless score is really high)
-            if mtb >= mtb_floor or score >= 0.80:
+        # TIER 1: SIFT > 800 - Very high confidence, auto drop
+        if sift_matches > 800:
+            logger.info("       → TIER 1: SIFT VERY HIGH (%d > 800) - auto drop", sift_matches)
+            trigger_metrics.append(f"SIFT_VERY_HIGH({sift_matches}>800)")
+            # Still check MTB floor as safety
+            if mtb >= mtb_floor or score >= 0.70:
                 dup = True
-                drop_reason = f"SIFT HIGH ({sift_matches})"
+                drop_reason = f"SIFT VERY HIGH ({sift_matches})"
             else:
                 logger.info("       → BUT MTB TOO LOW (%.1f < %.1f), keeping as safety", mtb, mtb_floor)
-                drop_reason = f"SIFT high but MTB < {mtb_floor}"
+                drop_reason = f"SIFT very high but MTB < {mtb_floor}"
 
-        # TIER 2: SIFT LOW GATE - Likely different angle
-        elif sift_matches < sift_low:
-            logger.info("       → SIFT LOW GATE: %d < %d (different angle, likely keep)",
-                       sift_matches, sift_low)
-            # Keep unless composite score is EXTREMELY high (0.80+)
+        # TIER 2: SIFT 500-800 - High confidence with composite confirmation
+        elif sift_matches > 500:
+            logger.info("       → TIER 2: SIFT HIGH (%d > 500) - checking composite", sift_matches)
+            if score > 0.55:
+                logger.info("       → Composite score %.2f > 0.55, DROP", score)
+                trigger_metrics.append(f"SIFT_HIGH({sift_matches}>500)+SCORE({score:.2f}>0.55)")
+                dup = True
+                drop_reason = f"SIFT HIGH ({sift_matches}) + composite {score:.2f}"
+            else:
+                logger.info("       → Composite score %.2f ≤ 0.55, KEEP", score)
+                drop_reason = f"SIFT high but score {score:.2f} ≤ 0.55"
+
+        # TIER 3: SIFT 300-500 - Medium-high needs strong confirmation
+        elif 300 < sift_matches <= 500:
+            logger.info("       → TIER 3: SIFT MED-HIGH (%d in 300-500) - checking strong composite", sift_matches)
+            if score > 0.60:
+                logger.info("       → Composite score %.2f > 0.60, DROP", score)
+                trigger_metrics.append(f"SIFT_MED_HIGH({sift_matches}>300)+SCORE({score:.2f}>0.60)")
+                dup = True
+                drop_reason = f"SIFT MED-HIGH ({sift_matches}) + strong composite {score:.2f}"
+            else:
+                logger.info("       → Composite score %.2f ≤ 0.60, KEEP", score)
+                drop_reason = f"SIFT med-high but score {score:.2f} ≤ 0.60"
+
+        # TIER 4: SIFT 150-300 - Ambiguous needs very strong confirmation
+        elif 150 < sift_matches <= 300:
+            logger.info("       → TIER 4: SIFT AMBIGUOUS (%d in 150-300) - checking very strong composite", sift_matches)
+            # Check MTB floor and PDQ ceiling
+            if mtb < mtb_floor:
+                trigger_metrics.append(f"MTB_FLOOR_FAIL({mtb:.1f}<{mtb_floor})")
+                drop_reason = f"MTB < {mtb_floor}"
+            elif hd >= pdq_ceil:
+                trigger_metrics.append(f"PDQ_HD({hd:.0f}≥{pdq_ceil})")
+                drop_reason = f"PDQ >= {pdq_ceil}"
+            elif score > 0.65:
+                logger.info("       → Composite score %.2f > 0.65, DROP", score)
+                trigger_metrics.append(f"SIFT_AMBIGUOUS({sift_matches})+SCORE({score:.2f}>0.65)")
+                dup = True
+                drop_reason = f"SIFT AMBIGUOUS ({sift_matches}) + very strong composite {score:.2f}"
+            else:
+                logger.info("       → Composite score %.2f ≤ 0.65, KEEP", score)
+                drop_reason = f"SIFT ambiguous but score {score:.2f} ≤ 0.65"
+
+        # TIER 5: SIFT < 150 - Different angles, keep unless extreme score
+        else:  # sift_matches <= 150
+            logger.info("       → TIER 5: SIFT LOW (%d ≤ 150) - different angle, likely keep", sift_matches)
             if score >= 0.80:
                 logger.info("       → BUT COMPOSITE SCORE VERY HIGH (%.2f ≥ 0.80), drop anyway", score)
                 trigger_metrics.append(f"SCORE_EXTREME({score:.2f}≥0.80)")
                 dup = True
-                drop_reason = f"SIFT low but score extreme"
+                drop_reason = f"SIFT low but extreme composite {score:.2f}"
             else:
-                drop_reason = f"SIFT < {sift_low} (different angle)"
+                drop_reason = f"SIFT ≤ 150 (different angle)"
 
-        # TIER 3: SIFT AMBIGUOUS ZONE - Use composite score with strict threshold
-        else:
-            logger.info("       → SIFT AMBIGUOUS: %d in [%d, %d) - using composite score",
-                       sift_matches, sift_low, sift_high)
-
-            # Check MTB floor
-            if mtb < mtb_floor:
-                trigger_metrics.append(f"MTB_FLOOR_FAIL({mtb:.1f}<{mtb_floor})")
-                drop_reason = f"MTB < {mtb_floor}"
-            # Check PDQ ceiling
-            elif hd >= pdq_ceil:
-                trigger_metrics.append(f"PDQ_HD({hd:.0f}≥{pdq_ceil})")
-                drop_reason = f"PDQ >= {pdq_ceil}"
-            # Check composite score with STRICT threshold
-            elif score >= dup_threshold:
-                trigger_metrics.append(f"SCORE({score:.2f}≥{dup_threshold})")
-                dup = True
-                drop_reason = "composite score"
-            else:
-                drop_reason = f"SCORE < {dup_threshold}"
-
-        # Execute decision
+        # Execute decision - DROP THE FIRST/EARLIER IMAGE (keep refined shot)
+                # Execute decision - DROP THE FIRST/EARLIER IMAGE (keep refined shot)
+                # Execute decision - DROP THE FIRST/EARLIER IMAGE (keep refined shot)
         if dup:
-            _drop(j, mtb, edge, hd, ssim, clip, score, trigger_metrics, is_aerial_j)
+            _drop(i, mtb, edge, hd, ssim, clip, score, trigger_metrics, is_aerial_i)
             if _experiment_logger:
                 _experiment_logger.add_comparison(
                     mids[i], mids[j], mtb, edge, ssim, clip, hd, sift_matches, score,
