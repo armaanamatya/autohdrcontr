@@ -8,7 +8,7 @@ from PIL import Image
 from pathlib import Path
 import json
 import re
-from transformers import Qwen2VLForConditionalGeneration, AutoProcessor
+from transformers import Qwen2VLForConditionalGeneration, AutoProcessor, AutoModelForVision2Seq
 from qwen_vl_utils import process_vision_info
 
 def load_qwen_model(model_name="Qwen/Qwen2-VL-7B-Instruct", device="cuda"):
@@ -25,8 +25,15 @@ def load_qwen_model(model_name="Qwen/Qwen2-VL-7B-Instruct", device="cuda"):
     print(f"Loading model: {model_name}")
     print(f"This may take a while on first run...")
 
+    # Determine model class based on model name
+    # Qwen2.5-VL uses a different architecture than Qwen2-VL
+    if "Qwen2.5" in model_name or "qwen2.5" in model_name.lower():
+        model_class = AutoModelForVision2Seq
+    else:
+        model_class = Qwen2VLForConditionalGeneration
+
     # Load model
-    model = Qwen2VLForConditionalGeneration.from_pretrained(
+    model = model_class.from_pretrained(
         model_name,
         torch_dtype=torch.bfloat16 if device == "cuda" else torch.float32,
         device_map="auto" if device == "cuda" else None
