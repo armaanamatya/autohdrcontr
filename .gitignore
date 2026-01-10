@@ -70,8 +70,6 @@ PRECISION_IMPROVEMENTS_SUMMARY.md
 RUN_OPTIONS_README.md
 SIFTFIX_TESTING_GUIDE.md
 SIFT_TEST_README.md
-VLM_DUPLICATE_DETECTION_README.md
-VLM_VS_OPTION1_4_5_COMPARISON.md
 algorithm_adjustments.md
 analyze_groundtruth_patterns.py
 analyze_option1_4_4_results.py
@@ -79,12 +77,6 @@ analyze_option1_4_5_results.py
 burst_dedup_results_15deg.txt
 burst_test1_output.txt
 check_gpu_status.py
-compare_groundtruth_results.py
-compare_vlm_vs_option1_4_5.py
-confusion_matrices_dashboard.png
-confusion_matrices_individual.png
-confusion_matrices_metrics_comparison.png
-ensemble_analysis.py
 groundtruth.md
 groundtruth_analysis_report.md
 groundtruth_comparison_option1_4_4.md
@@ -118,4 +110,3 @@ test_reports_option2/
 test_reportsnew/
 test_reportsnew1/
 visualizations/
-visualize_vlm_results.py
