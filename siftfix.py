@@ -35,6 +35,8 @@ Dependencies
 from __future__ import annotations
 
 import logging
+from imagehash import phash, average_hash, dhash
+from PIL import Image
 import os
 import io
 import sys
@@ -461,6 +463,98 @@ def _pair_sim(path_a: str, path_b: str) -> Tuple[float, float, int, float, float
     return mtb, edge, hd, ssim, clip, sift_matches
 
 # ─── main deduper (SIFT-FOCUSED) ──────────────────────────────────────────────
+
+def get_phash_similarity(img1_path: str, img2_path: str) -> dict:
+    """
+    Calculate perceptual hash similarity between two images.
+
+    Returns dict with:
+    - phash: pHash similarity (0-1)
+    - ahash: Average hash similarity (0-1)
+    - dhash: Difference hash similarity (0-1)
+    - average: Average of all three (0-1)
+    """
+    try:
+        img1 = Image.open(img1_path)
+        img2 = Image.open(img2_path)
+
+        # Calculate multiple hash types for robustness
+        phash1 = phash(img1, hash_size=8)
+        phash2 = phash(img2, hash_size=8)
+        phash_sim = 1 - (phash1 - phash2) / 64.0
+
+        ahash1 = average_hash(img1, hash_size=8)
+        ahash2 = average_hash(img2, hash_size=8)
+        ahash_sim = 1 - (ahash1 - ahash2) / 64.0
+
+        dhash1 = dhash(img1, hash_size=8)
+        dhash2 = dhash(img2, hash_size=8)
+        dhash_sim = 1 - (dhash1 - dhash2) / 64.0
+
+        avg_sim = (phash_sim + ahash_sim + dhash_sim) / 3.0
+
+        return {
+            'phash': phash_sim,
+            'ahash': ahash_sim,
+            'dhash': dhash_sim,
+            'average': avg_sim
+        }
+    except Exception as e:
+        logger.warning(f"pHash calculation failed: {e}")
+        return {
+            'phash': 0.0,
+            'ahash': 0.0,
+            'dhash': 0.0,
+            'average': 0.0
+        }
+
+
+
+def get_phash_similarity(img1_path: str, img2_path: str) -> dict:
+    """
+    Calculate perceptual hash similarity between two images.
+
+    Returns dict with:
+    - phash: pHash similarity (0-1)
+    - ahash: Average hash similarity (0-1)
+    - dhash: Difference hash similarity (0-1)
+    - average: Average of all three (0-1)
+    """
+    try:
+        img1 = Image.open(img1_path)
+        img2 = Image.open(img2_path)
+
+        # Calculate multiple hash types for robustness
+        phash1 = phash(img1, hash_size=8)
+        phash2 = phash(img2, hash_size=8)
+        phash_sim = 1 - (phash1 - phash2) / 64.0
+
+        ahash1 = average_hash(img1, hash_size=8)
+        ahash2 = average_hash(img2, hash_size=8)
+        ahash_sim = 1 - (ahash1 - ahash2) / 64.0
+
+        dhash1 = dhash(img1, hash_size=8)
+        dhash2 = dhash(img2, hash_size=8)
+        dhash_sim = 1 - (dhash1 - dhash2) / 64.0
+
+        avg_sim = (phash_sim + ahash_sim + dhash_sim) / 3.0
+
+        return {
+            'phash': phash_sim,
+            'ahash': ahash_sim,
+            'dhash': dhash_sim,
+            'average': avg_sim
+        }
+    except Exception as e:
+        logger.warning(f"pHash calculation failed: {e}")
+        return {
+            'phash': 0.0,
+            'ahash': 0.0,
+            'dhash': 0.0,
+            'average': 0.0
+        }
+
+
 def remove_near_duplicates(
     groups: List[List[str]],
     deduplication_flag: int = 0,
@@ -653,6 +747,154 @@ def remove_near_duplicates(
         # Execute decision - DROP THE FIRST/EARLIER IMAGE (keep refined shot)
                 # Execute decision - DROP THE FIRST/EARLIER IMAGE (keep refined shot)
                 # Execute decision - DROP THE FIRST/EARLIER IMAGE (keep refined shot)
+        
+        # ═══════════════════════════════════════════════════════════════════════════
+        # OPTION C: pHASH VALIDATION LAYER
+        # ═══════════════════════════════════════════════════════════════════════════
+        # Use pHash to validate SIFT candidates and filter false positives
+        # Strategy:
+        # 1. If SIFT says DROP, check pHash for confirmation
+        # 2. Very high pHash (>0.95) can trigger drop even if SIFT uncertain
+        # 3. Low pHash (<0.88) rejects SIFT candidates (prevents FPs)
+        # ═══════════════════════════════════════════════════════════════════════════
+
+        
+        # ═══════════════════════════════════════════════════════════════════════════
+        # OPTION C: pHASH VALIDATION LAYER
+        # ═══════════════════════════════════════════════════════════════════════════
+        # Use pHash to validate SIFT candidates and filter false positives
+        # Strategy:
+        # 1. If SIFT says DROP, check pHash for confirmation
+        # 2. Very high pHash (>0.95) can trigger drop even if SIFT uncertain
+        # 3. Low pHash (<0.88) rejects SIFT candidates (prevents FPs)
+        # ═══════════════════════════════════════════════════════════════════════════
+
+        if dup:
+            # SIFT proposed to drop - validate with pHash
+            hash_scores = get_phash_similarity(mids[i], mids[j])
+            phash_avg = hash_scores['average']
+
+            logger.info(f"       -> pHash validation: avg={phash_avg:.3f} (p={hash_scores['phash']:.3f}, a={hash_scores['ahash']:.3f}, d={hash_scores['dhash']:.3f})")
+
+            # Validation logic based on SIFT tier and pHash confidence
+            # ADJUSTED THRESHOLDS for real-world HDR/exposure variations
+            if phash_avg > 0.85:
+                # Near-identical - definitely keep the drop decision
+                logger.info(f"       -> pHash CONFIRMS (>0.85): Near-identical images")
+                drop_reason += f" + pHash={phash_avg:.3f} (near-identical)"
+
+            elif phash_avg > 0.75:
+                # Very similar - confirm drop
+                logger.info(f"       -> pHash CONFIRMS (>0.75): Very similar images")
+                drop_reason += f" + pHash={phash_avg:.3f} (very-similar)"
+
+            elif phash_avg > 0.60:
+                # High similarity - confirm if SIFT is strong
+                if sift_matches > 400:
+                    logger.info(f"       -> pHash CONFIRMS (>0.60 + SIFT>400): Likely duplicate")
+                    drop_reason += f" + pHash={phash_avg:.3f} (likely-dup)"
+                else:
+                    # Moderate SIFT + moderate pHash = borderline, keep to be safe
+                    logger.info(f"       -> pHash BORDERLINE (0.60-0.75 + SIFT<400): Too uncertain, KEEPING")
+                    dup = False
+                    drop_reason = f"pHash borderline ({phash_avg:.3f}) + weak SIFT ({sift_matches}) - keeping to be safe"
+
+            elif phash_avg > 0.50:
+                # Moderate similarity - only confirm if SIFT very strong
+                if sift_matches > 600:
+                    logger.info(f"       -> pHash WEAK but SIFT VERY STRONG (>600): Accepting")
+                    drop_reason += f" + pHash={phash_avg:.3f} (weak-but-strong-sift)"
+                else:
+                    # Reject - too much uncertainty
+                    logger.info(f"       -> pHash WEAK (0.50-0.60): REJECTING SIFT candidate (likely FP)")
+                    dup = False
+                    drop_reason = f"pHash weak ({phash_avg:.3f}) - rejecting SIFT candidate (likely false positive)"
+
+            else:
+                # Low similarity - reject SIFT candidate (definitely different images)
+                logger.info(f"       -> pHash LOW (<0.50): REJECTING - images are different")
+                dup = False
+                drop_reason = f"pHash low ({phash_avg:.3f}) - images are different (SIFT false positive)"
+
+        else:
+            # SIFT said KEEP - check if pHash suggests otherwise
+            hash_scores = get_phash_similarity(mids[i], mids[j])
+            phash_avg = hash_scores['average']
+
+            logger.info(f"       -> pHash check (SIFT said keep): avg={phash_avg:.3f}")
+
+            # Very high pHash can override SIFT KEEP decision (catches missed duplicates)
+            # ADJUSTED: Lower threshold from 0.95 to 0.85 for real-world HDR variations
+            if phash_avg > 0.85 and score > 0.50:
+                logger.info(f"       -> pHash VERY HIGH (>0.85) + score>0.50: OVERRIDING SIFT, DROP")
+                dup = True
+                drop_reason = f"pHash override ({phash_avg:.3f}) - near-identical despite low SIFT"
+                trigger_metrics.append(f"PHASH_OVERRIDE({phash_avg:.3f}>0.85)")
+
+        
+        if dup:
+            # SIFT proposed to drop - validate with pHash
+            hash_scores = get_phash_similarity(mids[i], mids[j])
+            phash_avg = hash_scores['average']
+
+            logger.info(f"       -> pHash validation: avg={phash_avg:.3f} (p={hash_scores['phash']:.3f}, a={hash_scores['ahash']:.3f}, d={hash_scores['dhash']:.3f})")
+
+            # Validation logic based on SIFT tier and pHash confidence
+            # ADJUSTED THRESHOLDS for real-world HDR/exposure variations
+            if phash_avg > 0.85:
+                # Near-identical - definitely keep the drop decision
+                logger.info(f"       -> pHash CONFIRMS (>0.85): Near-identical images")
+                drop_reason += f" + pHash={phash_avg:.3f} (near-identical)"
+
+            elif phash_avg > 0.75:
+                # Very similar - confirm drop
+                logger.info(f"       -> pHash CONFIRMS (>0.75): Very similar images")
+                drop_reason += f" + pHash={phash_avg:.3f} (very-similar)"
+
+            elif phash_avg > 0.60:
+                # High similarity - confirm if SIFT is strong
+                if sift_matches > 400:
+                    logger.info(f"       -> pHash CONFIRMS (>0.60 + SIFT>400): Likely duplicate")
+                    drop_reason += f" + pHash={phash_avg:.3f} (likely-dup)"
+                else:
+                    # Moderate SIFT + moderate pHash = borderline, keep to be safe
+                    logger.info(f"       -> pHash BORDERLINE (0.60-0.75 + SIFT<400): Too uncertain, KEEPING")
+                    dup = False
+                    drop_reason = f"pHash borderline ({phash_avg:.3f}) + weak SIFT ({sift_matches}) - keeping to be safe"
+
+            elif phash_avg > 0.50:
+                # Moderate similarity - only confirm if SIFT very strong
+                if sift_matches > 600:
+                    logger.info(f"       -> pHash WEAK but SIFT VERY STRONG (>600): Accepting")
+                    drop_reason += f" + pHash={phash_avg:.3f} (weak-but-strong-sift)"
+                else:
+                    # Reject - too much uncertainty
+                    logger.info(f"       -> pHash WEAK (0.50-0.60): REJECTING SIFT candidate (likely FP)")
+                    dup = False
+                    drop_reason = f"pHash weak ({phash_avg:.3f}) - rejecting SIFT candidate (likely false positive)"
+
+            else:
+                # Low similarity - reject SIFT candidate (definitely different images)
+                logger.info(f"       -> pHash LOW (<0.50): REJECTING - images are different")
+                dup = False
+                drop_reason = f"pHash low ({phash_avg:.3f}) - images are different (SIFT false positive)"
+
+        else:
+            # SIFT said KEEP - check if pHash suggests otherwise
+            hash_scores = get_phash_similarity(mids[i], mids[j])
+            phash_avg = hash_scores['average']
+
+            logger.info(f"       -> pHash check (SIFT said keep): avg={phash_avg:.3f}")
+
+            # Very high pHash can override SIFT KEEP decision (catches missed duplicates)
+            # ADJUSTED: Lower threshold from 0.95 to 0.85 for real-world HDR variations
+            if phash_avg > 0.85 and score > 0.50:
+                logger.info(f"       -> pHash VERY HIGH (>0.85) + score>0.50: OVERRIDING SIFT, DROP")
+                dup = True
+                drop_reason = f"pHash override ({phash_avg:.3f}) - near-identical despite low SIFT"
+                trigger_metrics.append(f"PHASH_OVERRIDE({phash_avg:.3f}>0.85)")
+
+        
         if dup:
             _drop(i, mtb, edge, hd, ssim, clip, score, trigger_metrics, is_aerial_i)
             if _experiment_logger:

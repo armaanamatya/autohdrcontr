@@ -96,15 +96,6 @@ groundtruth_comparison_test_5.md
 groundtruth_comparison_vis/
 manual_analysis_option1_4_4.md
 overfitted.py
-performance_analysis.md
-performance_analysis_new.md
-performance_comparison_threshold052.md
-precision_improvements.md
-run_original_on_tests.py
-run_sift_on_tests.py
-run_siftfix_on_test5.py
-run_vlm_openai_test1.py
-run_vlm_tests_3_4_5.py
 siftfix_backup_option1.py
 siftfix_backup_option1_4.py
 siftfix_backup_option2.py
@@ -128,10 +119,3 @@ test_reportsnew/
 test_reportsnew1/
 visualizations/
 visualize_vlm_results.py
-vlm_openai_test1_results.json
-vlm_openai_test_2_results.json
-vlm_openai_test_3_results.json
-vlm_openai_test_4_results.json
-vlm_openai_test_5_results.json
-vlm_results_summary.png
-vlm_results_visualization.png
