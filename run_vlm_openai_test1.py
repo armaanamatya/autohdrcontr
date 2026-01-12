@@ -19,6 +19,10 @@ from vlm_duplicate_openai import check_duplicates_with_gpt4v
 # Load environment variables from .env file
 load_dotenv()
 
+# Output directory for results
+OUTPUT_DIR = Path("openairesults")
+OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+
 # Ground truth: images that should be dropped (first image in duplicate pairs)
 GROUND_TRUTH_DROPS = {
     "test_1": [
@@ -265,7 +269,7 @@ if __name__ == "__main__":
     
     # Run on specified folder - adjacent pairs only
     folder_path = args.folder
-    output_file = f"vlm_openai_{folder_path}_results.json"
+    output_file = OUTPUT_DIR / f"vlm_openai_{folder_path}_improvedprompt_results.json"
     
     # Calculate cost estimate (adjacent pairs only)
     folder = Path(folder_path)

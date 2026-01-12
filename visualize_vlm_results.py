@@ -1,5 +1,6 @@
 """
 Visualize VLM duplicate detection results with confusion matrices.
+Updated to handle all 5 test folders.
 """
 
 import json
@@ -8,47 +9,14 @@ import numpy as np
 from pathlib import Path
 import seaborn as sns
 
+# Output directory for results (same as run_vlm_openai_test1.py)
+OUTPUT_DIR = Path("openairesults")
+OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+
 def load_results(json_path: str) -> dict:
     """Load results from JSON file."""
     with open(json_path, 'r') as f:
         return json.load(f)
-
-def create_confusion_matrix(metrics: dict) -> np.ndarray:
-    """
-    Create confusion matrix from metrics.
-    
-    Note: We only have TP, FP, FN. We don't have TN directly, but we can
-    calculate it from total pairs - (TP + FP + FN).
-    However, for this visualization, we'll focus on the duplicates detection.
-    
-    Confusion matrix format:
-                    Predicted
-                 Duplicate  Not Duplicate
-    Actual
-    Duplicate      TP         FN
-    Not Duplicate  FP         TN
-    """
-    tp = metrics['true_positives']
-    fp = metrics['false_positives']
-    fn = metrics['false_negatives']
-    
-    # Calculate TN: total non-duplicate pairs that were correctly identified as non-duplicates
-    # This is approximate since we don't track all non-duplicate pairs explicitly
-    # We'll use a simplified view focusing on the duplicate detection
-    
-    # For visualization, we'll show:
-    # - TP: correctly identified duplicates
-    # - FP: incorrectly identified as duplicates
-    # - FN: missed duplicates
-    # - TN: we'll estimate or show as "other pairs"
-    
-    # Since we're comparing adjacent pairs, TN would be all non-duplicate pairs
-    # that were correctly identified as non-duplicates. We'll calculate it
-    # from the total pairs analyzed.
-    
-    # For now, let's create a 2x2 matrix with what we have
-    # We'll need to get total pairs from the results
-    return np.array([[tp, fn], [fp, 0]])  # We'll update TN later
 
 def plot_confusion_matrix(results: dict, test_name: str, ax):
     """Plot confusion matrix for a test."""
@@ -152,66 +120,54 @@ def plot_image_lists(results: dict, test_name: str, ax):
             bbox=dict(boxstyle='round', facecolor='lightgray', alpha=0.8))
     ax.axis('off')
 
-def main():
-    """Create visualizations for test_1 and test_2 results."""
-    # Load results
-    test1_results = load_results('vlm_openai_test1_results.json')
-    test2_results = load_results('vlm_openai_test_2_results.json')
+def create_test_visualization(test_num: int, results: dict):
+    """Create visualization for a single test (similar to Figure_1.png format)."""
+    test_name = f'Test {test_num}'
     
     # Create figure with subplots
     fig = plt.figure(figsize=(16, 12))
-    gs = fig.add_gridspec(3, 2, hspace=0.3, wspace=0.3)
+    gs = fig.add_gridspec(3, 1, hspace=0.3, wspace=0.3)
     
-    # Confusion matrices
+    # Confusion matrix
     ax1 = fig.add_subplot(gs[0, 0])
-    ax2 = fig.add_subplot(gs[0, 1])
     
-    # Breakdown charts
-    ax3 = fig.add_subplot(gs[1, 0])
-    ax4 = fig.add_subplot(gs[1, 1])
+    # Breakdown chart
+    ax2 = fig.add_subplot(gs[1, 0])
     
     # Image lists
-    ax5 = fig.add_subplot(gs[2, 0])
-    ax6 = fig.add_subplot(gs[2, 1])
+    ax3 = fig.add_subplot(gs[2, 0])
     
-    # Plot confusion matrices
-    plot_confusion_matrix(test1_results, 'Test 1', ax1)
-    plot_confusion_matrix(test2_results, 'Test 2', ax2)
+    # Plot confusion matrix
+    plot_confusion_matrix(results, test_name, ax1)
     
-    # Plot breakdowns
-    plot_detailed_breakdown(test1_results, 'Test 1', ax3)
-    plot_detailed_breakdown(test2_results, 'Test 2', ax4)
+    # Plot breakdown
+    plot_detailed_breakdown(results, test_name, ax2)
     
     # Plot image lists
-    plot_image_lists(test1_results, 'Test 1', ax5)
-    plot_image_lists(test2_results, 'Test 2', ax6)
+    plot_image_lists(results, test_name, ax3)
     
     # Overall title
-    fig.suptitle('VLM Duplicate Detection Results - OpenAI GPT-4 Vision', 
+    fig.suptitle(f'VLM Duplicate Detection Results - Improved Prompts - OpenAI GPT-4 Vision - {test_name}', 
                  fontsize=16, fontweight='bold', y=0.98)
     
     # Save figure
-    output_path = 'vlm_results_visualization.png'
+    output_path = OUTPUT_DIR / f'vlm_results_test_{test_num}_improvedprompt.png'
     plt.savefig(output_path, dpi=300, bbox_inches='tight')
     print(f"Visualization saved to: {output_path}")
     
-    # Also create a summary comparison
-    create_summary_comparison(test1_results, test2_results)
-    
-    plt.show()
+    plt.close()
 
-def create_summary_comparison(test1_results: dict, test2_results: dict):
-    """Create a summary comparison chart."""
+def create_all_tests_comparison(all_results: list):
+    """Create comparison visualization for all 5 tests (similar to Figure_2.png format)."""
     fig, axes = plt.subplots(1, 2, figsize=(14, 6))
     
-    tests = ['Test 1', 'Test 2']
-    results = [test1_results, test2_results]
+    tests = [f'Test {i}' for i in range(1, 6)]
     
     # Metrics comparison
     metrics_data = {
-        'Precision': [r['metrics']['precision'] for r in results],
-        'Recall': [r['metrics']['recall'] for r in results],
-        'F1 Score': [r['metrics']['f1_score'] for r in results]
+        'Precision': [r['metrics']['precision'] for r in all_results],
+        'Recall': [r['metrics']['recall'] for r in all_results],
+        'F1 Score': [r['metrics']['f1_score'] for r in all_results]
     }
     
     x = np.arange(len(tests))
@@ -233,9 +189,9 @@ def create_summary_comparison(test1_results: dict, test2_results: dict):
     
     # Confusion matrix elements comparison
     confusion_data = {
-        'TP': [r['metrics']['true_positives'] for r in results],
-        'FP': [r['metrics']['false_positives'] for r in results],
-        'FN': [r['metrics']['false_negatives'] for r in results]
+        'TP': [r['metrics']['true_positives'] for r in all_results],
+        'FP': [r['metrics']['false_positives'] for r in all_results],
+        'FN': [r['metrics']['false_negatives'] for r in all_results]
     }
     
     x = np.arange(len(tests))
@@ -256,14 +212,119 @@ def create_summary_comparison(test1_results: dict, test2_results: dict):
     axes[1].legend(loc='upper left')
     axes[1].grid(axis='y', alpha=0.3)
     
-    fig.suptitle('VLM Results Summary Comparison', fontsize=14, fontweight='bold')
+    fig.suptitle('VLM Results Summary Comparison - OpenAI GPT-4o - All Tests', fontsize=14, fontweight='bold')
     plt.tight_layout()
     
-    output_path = 'vlm_results_summary.png'
+    output_path = OUTPUT_DIR / 'vlm_results_all_tests_summary_improvedprompt.png'
     plt.savefig(output_path, dpi=300, bbox_inches='tight')
     print(f"Summary comparison saved to: {output_path}")
     
-    plt.show()
+    plt.close()
+
+def create_combined_visualization(all_results: list):
+    """Create a combined visualization showing all 5 tests side by side."""
+    fig = plt.figure(figsize=(20, 15))
+    gs = fig.add_gridspec(3, 5, hspace=0.3, wspace=0.3)
+    
+    for i, (test_num, results) in enumerate(zip(range(1, 6), all_results)):
+        test_name = f'Test {test_num}'
+        
+        # Confusion matrices (row 0)
+        ax1 = fig.add_subplot(gs[0, i])
+        plot_confusion_matrix(results, test_name, ax1)
+        
+        # Breakdown charts (row 1)
+        ax2 = fig.add_subplot(gs[1, i])
+        plot_detailed_breakdown(results, test_name, ax2)
+        
+        # Image lists (row 2)
+        ax3 = fig.add_subplot(gs[2, i])
+        plot_image_lists(results, test_name, ax3)
+    
+    # Overall title
+    fig.suptitle('VLM Duplicate Detection Results - Improved Prompts - OpenAI GPT-4 Vision - All Tests', 
+                 fontsize=18, fontweight='bold', y=0.98)
+    
+    # Save figure
+    output_path = OUTPUT_DIR / 'vlm_results_all_tests_combined_improvedprompt.png'
+    plt.savefig(output_path, dpi=300, bbox_inches='tight')
+    print(f"Combined visualization saved to: {output_path}")
+    
+    plt.close()
+
+def main():
+    """Create visualizations for all test results."""
+    # Load all results from openairesults/ directory
+    all_results = []
+    # Try both naming conventions for each test, with improvedprompt suffix
+    test_files = [
+        ['vlm_openai_test1_improvedprompt_results.json', 'vlm_openai_test_1_improvedprompt_results.json'],  # test_1
+        ['vlm_openai_test_2_improvedprompt_results.json', 'vlm_openai_test2_improvedprompt_results.json'],   # test_2
+        ['vlm_openai_test_3_improvedprompt_results.json', 'vlm_openai_test3_improvedprompt_results.json'],   # test_3
+        ['vlm_openai_test_4_improvedprompt_results.json', 'vlm_openai_test4_improvedprompt_results.json'], # test_4
+        ['vlm_openai_test_5_improvedprompt_results.json', 'vlm_openai_test5_improvedprompt_results.json'],    # test_5
+    ]
+    
+    for file_options in test_files:
+        loaded = False
+        for result_file in file_options:
+            # Try loading from OUTPUT_DIR first, then from current directory (for backwards compatibility)
+            for base_path in [OUTPUT_DIR, Path(".")]:
+                try:
+                    full_path = base_path / result_file
+                    results = load_results(str(full_path))
+                    all_results.append(results)
+                    print(f"Loaded {full_path}")
+                    loaded = True
+                    break
+                except FileNotFoundError:
+                    continue
+            if loaded:
+                break
+        
+        if not loaded:
+            print(f"Warning: Could not find result file for test (tried: {', '.join(file_options)}), skipping...")
+    
+    if not all_results:
+        print("No results files found!")
+        return
+    
+    # Create individual visualizations for tests 3, 4, and 5
+    for test_num in [3, 4, 5]:
+        if len(all_results) >= test_num:
+            create_test_visualization(test_num, all_results[test_num - 1])
+    
+    # Create summary comparison for all tests
+    create_all_tests_comparison(all_results)
+    
+    # Create combined visualization
+    create_combined_visualization(all_results)
+    
+    # Print summary statistics
+    print("\n" + "="*60)
+    print("SUMMARY STATISTICS - All Tests")
+    print("="*60)
+    for i, results in enumerate(all_results, 1):
+        metrics = results['metrics']
+        print(f"\nTest {i}:")
+        print(f"  Precision: {metrics['precision']:.3f}")
+        print(f"  Recall: {metrics['recall']:.3f}")
+        print(f"  F1 Score: {metrics['f1_score']:.3f}")
+        print(f"  TP: {metrics['true_positives']}, FP: {metrics['false_positives']}, FN: {metrics['false_negatives']}")
+    
+    # Calculate overall averages
+    avg_precision = np.mean([r['metrics']['precision'] for r in all_results])
+    avg_recall = np.mean([r['metrics']['recall'] for r in all_results])
+    avg_f1 = np.mean([r['metrics']['f1_score'] for r in all_results])
+    total_tp = sum([r['metrics']['true_positives'] for r in all_results])
+    total_fp = sum([r['metrics']['false_positives'] for r in all_results])
+    total_fn = sum([r['metrics']['false_negatives'] for r in all_results])
+    
+    print(f"\nOverall Averages:")
+    print(f"  Precision: {avg_precision:.3f}")
+    print(f"  Recall: {avg_recall:.3f}")
+    print(f"  F1 Score: {avg_f1:.3f}")
+    print(f"  Total TP: {total_tp}, Total FP: {total_fp}, Total FN: {total_fn}")
 
 if __name__ == "__main__":
     main()

@@ -1,0 +1,1548 @@
+{
+  "folder": "test_5",
+  "total_images": 59,
+  "total_pairs": 58,
+  "ground_truth_drops": 9,
+  "images_to_drop": [
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_022_duplicate.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_023_duplicate.jpg",
+      "confidence": 0.95,
+      "reasoning": "Both images show the same room with identical framing and composition. The camera position and angle are the same, capturing the same walls and objects. The only noticeable difference is in lighting or exposure, which does not affect the overall scene.",
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_023_duplicate.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_024.jpg",
+      "confidence": 0.95,
+      "reasoning": "Both images show the same room with identical framing and composition. The camera position and angle are the same, and the only noticeable difference is in lighting and exposure.",
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_025.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_026.jpg",
+      "confidence": 0.95,
+      "reasoning": "Both images show the same room with identical framing and composition. The camera position and angle are the same, and the only noticeable difference is in lighting or exposure.",
+      "is_ground_truth": false
+    }
+  ],
+  "images_to_keep": [
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_001.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_002.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_002.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_003.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_003.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_004.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_004.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_005.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_005.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_006.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_006.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_007.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_007.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_008_duplicate.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_008_duplicate.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_009.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": false
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_009.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_010.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_010.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_011.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_011.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_012.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_012.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_013.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_013.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_014.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_014.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_015.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_015.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_016.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_016.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_017_duplicate.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_017_duplicate.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_018.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": false
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_018.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_019_duplicate.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_019_duplicate.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_020.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": false
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_020.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_021.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_021.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_022_duplicate.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_024.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_025.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_026.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_027.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_027.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_028.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_028.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_029.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_029.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_030.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_030.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_031_duplicate.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_031_duplicate.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_032.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": false
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_032.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_033.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_033.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_034.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_034.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_035.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_035.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_036.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_036.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_037.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_037.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_038.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_038.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_039.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_039.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_040_duplicate.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_040_duplicate.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_041.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": false
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_041.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_042.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_042.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_043.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_043.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_044.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_044.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_045.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_045.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_046.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_046.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_047_duplicate.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_047_duplicate.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_048.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": false
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_048.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_049.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_049.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_050.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_050.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_051_duplicate.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_051_duplicate.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_052.jpg",
+      "confidence": 0.9,
+      "is_ground_truth": false
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_052.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_053.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_053.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_054.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_054.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_055.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_055.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_056.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_056.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_057.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_057.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_058.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "95-chilton-dr--stoney-creek---lisa-baxter_058.jpg",
+      "next_image": "95-chilton-dr--stoney-creek---lisa-baxter_059.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    }
+  ],
+  "errors": [],
+  "all_results": [
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show the same dining room but from slightly different camera positions and angles. The first image includes a view of the window and part of the living room, while the second image focuses more on the dining table and wall, excluding the window. This indicates a different camera position and composition.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles",
+        "Different compositions with varying elements visible"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show the same dining room but from slightly different camera positions and angles. The first image includes a view of the window and part of the living room, while the second image focuses more on the dining table and wall, excluding the window. This indicates a different camera position and composition."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_001.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_002.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from different camera positions and angles. The first image focuses on the dining table and wall, while the second image includes the kitchen area, showing a broader view of the space. The compositions are different, with different walls and objects visible.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different walls and areas visible",
+        "Different composition and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "composition",
+        "explanation": "The images are taken from different camera positions and angles. The first image focuses on the dining table and wall, while the second image includes the kitchen area, showing a broader view of the space. The compositions are different, with different walls and objects visible."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_002.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_003.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows a dining area with a table and chairs, while the second image shows a living room with a couch and a TV. The camera positions and angles are different, and the compositions show entirely different parts of the house.",
+      "decision_factors": [
+        "Different rooms are visible in each image",
+        "Different camera positions and angles",
+        "Different subjects and compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The first image shows a dining area with a table and chairs, while the second image shows a living room with a couch and a TV. The camera positions and angles are different, and the compositions show entirely different parts of the house."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_003.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_004.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show different parts of the living room. The first image focuses on the kitchen and TV area, while the second image focuses on the windows and seating area. The camera positions and angles are different, leading to different compositions and subjects.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different walls and objects visible in each image",
+        "Different compositions focusing on distinct areas of the room"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "composition",
+        "explanation": "The two images show different parts of the living room. The first image focuses on the kitchen and TV area, while the second image focuses on the windows and seating area. The camera positions and angles are different, leading to different compositions and subjects."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_004.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_005.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from different camera positions and angles. The first image shows more of the left side of the room, including a TV and a window, while the second image focuses more on the right side, showing a dining area. The compositions are different, with different walls and objects visible.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and perspectives",
+        "Different walls and objects visible in each image"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "angle",
+        "explanation": "The images are taken from different camera positions and angles. The first image shows more of the left side of the room, including a TV and a window, while the second image focuses more on the right side, showing a dining area. The compositions are different, with different walls and objects visible."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_005.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_006.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from different camera positions and angles. The first image focuses on the living room area with the couch and wall art, while the second image includes more of the dining area and kitchen, showing a broader view of the space. The compositions are different, with different walls and objects visible.",
+      "decision_factors": [
+        "Different camera position and angle",
+        "Different composition and framing",
+        "Different walls and objects visible"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different camera positions and angles. The first image focuses on the living room area with the couch and wall art, while the second image includes more of the dining area and kitchen, showing a broader view of the space. The compositions are different, with different walls and objects visible."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_006.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_007.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows a living and dining area with a view of the kitchen, while the second image focuses on the kitchen itself. The camera positions and angles are different, and the compositions show different parts of the house.",
+      "decision_factors": [
+        "Different rooms and subjects are visible in each image",
+        "Camera angles and positions are clearly different",
+        "Compositions focus on different areas of the house"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The first image shows a living and dining area with a view of the kitchen, while the second image focuses on the kitchen itself. The camera positions and angles are different, and the compositions show different parts of the house."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_007.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_008_duplicate.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show the same kitchen but from slightly different positions and angles. The first image shows more of the stove area, while the second image includes more of the dining area. The camera position and angle have changed slightly, leading to different compositions.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles",
+        "Different compositions with varying visible areas"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show the same kitchen but from slightly different positions and angles. The first image shows more of the stove area, while the second image includes more of the dining area. The camera position and angle have changed slightly, leading to different compositions."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_008_duplicate.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_009.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show the same kitchen but from slightly different camera positions and angles. The first image includes more of the dining area and the second focuses more on the kitchen appliances. The compositions are slightly different, with different parts of the room emphasized.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles",
+        "Different compositions with varying emphasis on room areas"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show the same kitchen but from slightly different camera positions and angles. The first image includes more of the dining area and the second focuses more on the kitchen appliances. The compositions are slightly different, with different parts of the room emphasized."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_009.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_010.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show different parts of the kitchen. The first image includes the refrigerator and more of the left side of the kitchen, while the second image focuses on the sink and window area. The camera positions and angles are different, leading to different compositions.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different parts of the kitchen are visible",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images show different parts of the kitchen. The first image includes the refrigerator and more of the left side of the kitchen, while the second image focuses on the sink and window area. The camera positions and angles are different, leading to different compositions."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_010.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_011.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image is a close-up of the kitchen area, focusing on the sink and stove. The second image is a wider shot showing the kitchen from a distance, including the bar area and part of the living room. The camera positions and angles are different, leading to different compositions.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and perspectives",
+        "Different compositions with additional elements visible in the second image"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The first image is a close-up of the kitchen area, focusing on the sink and stove. The second image is a wider shot showing the kitchen from a distance, including the bar area and part of the living room. The camera positions and angles are different, leading to different compositions."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_011.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_012.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show the same kitchen but from slightly different camera positions and angles. The first image is more centered on the kitchen island, while the second image is taken from a position slightly to the left, showing more of the refrigerator and left wall. The composition and framing differ slightly, indicating different shots.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles",
+        "Different composition and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show the same kitchen but from slightly different camera positions and angles. The first image is more centered on the kitchen island, while the second image is taken from a position slightly to the left, showing more of the refrigerator and left wall. The composition and framing differ slightly, indicating different shots."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_012.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_013.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows a kitchen area with a counter and stools, while the second image shows a staircase and hallway. These are clearly different scenes with different subjects and compositions.",
+      "decision_factors": [
+        "Different rooms are visible in each image",
+        "Different camera positions and angles",
+        "Different subjects and compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The first image shows a kitchen area with a counter and stools, while the second image shows a staircase and hallway. These are clearly different scenes with different subjects and compositions."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_013.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_014.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows a staircase and hallway area, while the second image shows a bedroom with a bed and wardrobe. These are entirely different rooms with different subjects and compositions.",
+      "decision_factors": [
+        "Different rooms are shown in each image",
+        "Different subjects and compositions",
+        "Camera positions and angles are entirely different"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The first image shows a staircase and hallway area, while the second image shows a bedroom with a bed and wardrobe. These are entirely different rooms with different subjects and compositions."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_014.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_015.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different walls and parts of the room. The first image focuses on the bed and window, while the second image shows the door, TV, and closet. The camera positions and angles are different, leading to different compositions.",
+      "decision_factors": [
+        "Different walls visible in each image",
+        "Different camera angles and positions",
+        "Different compositions and subjects"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "composition",
+        "explanation": "The images show different walls and parts of the room. The first image focuses on the bed and window, while the second image shows the door, TV, and closet. The camera positions and angles are different, leading to different compositions."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_015.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_016.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different rooms: one is a bedroom and the other is a bathroom. The camera positions and angles are different, and the subjects and compositions are not similar.",
+      "decision_factors": [
+        "Different rooms (bedroom vs. bathroom)",
+        "Different camera positions and angles",
+        "Different subjects and compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show entirely different rooms: one is a bedroom and the other is a bathroom. The camera positions and angles are different, and the subjects and compositions are not similar."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_016.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_017_duplicate.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show the same bathroom but from slightly different camera positions and angles. The first image focuses more on the shower area, while the second image includes more of the sink and mirror. The compositions are similar but not identical, indicating different shots.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles",
+        "Similar but not identical compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show the same bathroom but from slightly different camera positions and angles. The first image focuses more on the shower area, while the second image includes more of the sink and mirror. The compositions are similar but not identical, indicating different shots."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_017_duplicate.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_018.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different rooms with different subjects and compositions. One image is of a bathroom, and the other is of an office or study room. There are no similarities in camera position, angle, or subject framing.",
+      "decision_factors": [
+        "Different rooms (bathroom vs. office)",
+        "Different subjects and compositions",
+        "No overlap in visible elements or perspective"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show entirely different rooms with different subjects and compositions. One image is of a bathroom, and the other is of an office or study room. There are no similarities in camera position, angle, or subject framing."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_018.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_019_duplicate.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from slightly different positions, resulting in different compositions. The first image shows more of the bookshelf on the left, while the second image shows more of the right wall and the printer. The camera angle and framing are slightly different, indicating a different perspective.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles and compositions",
+        "Different portions of the room are visible"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images are taken from slightly different positions, resulting in different compositions. The first image shows more of the bookshelf on the left, while the second image shows more of the right wall and the printer. The camera angle and framing are slightly different, indicating a different perspective."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_019_duplicate.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_020.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show different parts of the room. The first image focuses on a desk area with a window, while the second image shows a bookshelf and doors. The camera positions and angles are different, leading to different compositions and subjects.",
+      "decision_factors": [
+        "Different walls and objects visible in each image",
+        "Different camera positions and angles",
+        "Distinct compositions and subjects"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The two images show different parts of the room. The first image focuses on a desk area with a window, while the second image shows a bookshelf and doors. The camera positions and angles are different, leading to different compositions and subjects."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_020.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_021.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show entirely different rooms with different furniture and layout. The first image shows a room with a bookshelf and a door, while the second image shows a living area with a couch, treadmill, and TV. The camera positions and angles are completely different, capturing different subjects and compositions.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Different camera positions and angles",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The two images show entirely different rooms with different furniture and layout. The first image shows a room with a bookshelf and a door, while the second image shows a living area with a couch, treadmill, and TV. The camera positions and angles are completely different, capturing different subjects and compositions."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_021.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_022_duplicate.jpg"
+    },
+    {
+      "is_duplicate": true,
+      "confidence": 0.95,
+      "reasoning": "Both images show the same room with identical framing and composition. The camera position and angle are the same, capturing the same walls and objects. The only noticeable difference is in lighting or exposure, which does not affect the overall scene.",
+      "decision_factors": [
+        "Identical camera position and angle",
+        "Same subject and composition",
+        "Only lighting/exposure differences"
+      ],
+      "reasoning_structured": {
+        "camera_position": "same",
+        "angle": "same",
+        "subject": "identical",
+        "composition": "identical",
+        "main_difference": "lighting_only",
+        "explanation": "Both images show the same room with identical framing and composition. The camera position and angle are the same, capturing the same walls and objects. The only noticeable difference is in lighting or exposure, which does not affect the overall scene."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_022_duplicate.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_023_duplicate.jpg"
+    },
+    {
+      "is_duplicate": true,
+      "confidence": 0.95,
+      "reasoning": "Both images show the same room with identical framing and composition. The camera position and angle are the same, and the only noticeable difference is in lighting and exposure.",
+      "decision_factors": [
+        "Identical camera position and angle",
+        "Same subject and composition",
+        "Only lighting and exposure differ"
+      ],
+      "reasoning_structured": {
+        "camera_position": "same",
+        "angle": "same",
+        "subject": "identical",
+        "composition": "identical",
+        "main_difference": "lighting_only",
+        "explanation": "Both images show the same room with identical framing and composition. The camera position and angle are the same, and the only noticeable difference is in lighting and exposure."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_023_duplicate.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_024.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images are taken from different camera positions and angles. The first image shows a view facing a treadmill and a TV on the wall, while the second image shows a view facing a staircase and a different wall. The compositions and subjects are different, with different walls and objects visible.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and perspectives",
+        "Different walls and objects visible in each image"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different camera positions and angles. The first image shows a view facing a treadmill and a TV on the wall, while the second image shows a view facing a staircase and a different wall. The compositions and subjects are different, with different walls and objects visible."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_024.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_025.jpg"
+    },
+    {
+      "is_duplicate": true,
+      "confidence": 0.95,
+      "reasoning": "Both images show the same room with identical framing and composition. The camera position and angle are the same, and the only noticeable difference is in lighting or exposure.",
+      "decision_factors": [
+        "Identical camera position and angle",
+        "Same subject and composition",
+        "Only lighting/exposure differences"
+      ],
+      "reasoning_structured": {
+        "camera_position": "same",
+        "angle": "same",
+        "subject": "identical",
+        "composition": "identical",
+        "main_difference": "lighting_only",
+        "explanation": "Both images show the same room with identical framing and composition. The camera position and angle are the same, and the only noticeable difference is in lighting or exposure."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_025.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_026.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show entirely different rooms with different subjects and compositions. The first image is of a living area with a TV and play area, while the second image is of a gym with exercise equipment. The camera positions and angles are different, and the subjects in the frames are not the same.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Different camera positions and angles",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The two images show entirely different rooms with different subjects and compositions. The first image is of a living area with a TV and play area, while the second image is of a gym with exercise equipment. The camera positions and angles are different, and the subjects in the frames are not the same."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_026.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_027.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different scenes. One is an interior gym room, and the other is an exterior view of a house entrance. The camera positions, angles, and subjects are completely different.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Different camera positions and angles",
+        "No overlapping elements or composition"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show entirely different scenes. One is an interior gym room, and the other is an exterior view of a house entrance. The camera positions, angles, and subjects are completely different."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_027.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_028.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows a close-up of the house entrance, while the second image shows a wider view of the house and driveway. The camera positions and angles are different, and the compositions show different parts of the property.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and perspectives",
+        "Different compositions and subjects"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The first image shows a close-up of the house entrance, while the second image shows a wider view of the house and driveway. The camera positions and angles are different, and the compositions show different parts of the property."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_028.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_029.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show the same house but from different camera positions and angles. The first image is taken from the side, showing more of the driveway and the side of the house, while the second image is more centered on the front of the house. The compositions are slightly different due to the change in perspective.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles",
+        "Different compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show the same house but from different camera positions and angles. The first image is taken from the side, showing more of the driveway and the side of the house, while the second image is more centered on the front of the house. The compositions are slightly different due to the change in perspective."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_029.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_030.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show the same house but from slightly different camera positions and angles. The first image is taken more directly in front of the house, while the second image is taken from a position slightly to the right, showing more of the side wall. This results in a different composition and perspective.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles",
+        "Different composition and perspective"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show the same house but from slightly different camera positions and angles. The first image is taken more directly in front of the house, while the second image is taken from a position slightly to the right, showing more of the side wall. This results in a different composition and perspective."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_030.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_031_duplicate.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show the same house exterior but from slightly different camera positions and angles. The first image includes more of the driveway and the car, while the second image is more focused on the house itself. The framing and composition differ slightly, indicating a different camera position.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles",
+        "Different composition and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show the same house exterior but from slightly different camera positions and angles. The first image includes more of the driveway and the car, while the second image is more focused on the house itself. The framing and composition differ slightly, indicating a different camera position."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_031_duplicate.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_032.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from different camera positions, as evidenced by the change in perspective and the visible driveway and car in one image but not the other. The angle is slightly different, and the composition varies with different parts of the house and surroundings visible.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles",
+        "Variation in composition and visible elements"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different camera positions, as evidenced by the change in perspective and the visible driveway and car in one image but not the other. The angle is slightly different, and the composition varies with different parts of the house and surroundings visible."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_032.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_033.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from different camera positions and angles. The first image shows the front of the house directly, while the second image is taken from the side, showing more of the driveway and side wall. The compositions are different, with different parts of the house and surroundings visible.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different walls and parts of the house visible",
+        "Different compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different camera positions and angles. The first image shows the front of the house directly, while the second image is taken from the side, showing more of the driveway and side wall. The compositions are different, with different parts of the house and surroundings visible."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_033.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_034.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows the front exterior of a house, while the second image shows a backyard scene. The camera positions and angles are different, and the subjects and compositions are entirely different.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different subjects (front of house vs. backyard)",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The first image shows the front exterior of a house, while the second image shows a backyard scene. The camera positions and angles are different, and the subjects and compositions are entirely different."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_034.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_035.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show different parts of the yard. The first image focuses on the open yard with fences and a small structure, while the second image shows the side of the house with a table and planter. The camera positions and angles are different, leading to different compositions and subjects.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different subjects and compositions",
+        "Different parts of the yard and house visible"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The two images show different parts of the yard. The first image focuses on the open yard with fences and a small structure, while the second image shows the side of the house with a table and planter. The camera positions and angles are different, leading to different compositions and subjects."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_035.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_036.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show different parts of the property. The first image shows the side of a house with a table and planter, while the second image shows a backyard with a shed and different fencing. The camera positions and angles are different, and the compositions do not overlap.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different subjects and compositions",
+        "Different parts of the property visible"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The two images show different parts of the property. The first image shows the side of a house with a table and planter, while the second image shows a backyard with a shed and different fencing. The camera positions and angles are different, and the compositions do not overlap."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_036.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_037.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show entirely different scenes. The first image is of a backyard with a shed and fences, while the second image shows the side of a house with windows and a table. The camera positions and angles are different, and the subjects and compositions are not similar.",
+      "decision_factors": [
+        "Different subjects in each image",
+        "Different camera positions and angles",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The two images show entirely different scenes. The first image is of a backyard with a shed and fences, while the second image shows the side of a house with windows and a table. The camera positions and angles are different, and the subjects and compositions are not similar."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_037.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_038.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from different camera positions, resulting in a slightly different angle and composition. The first image shows more of the side yard and fence, while the second image focuses more on the table and the back fence. These differences indicate that both images should be kept.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles",
+        "Different compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different camera positions, resulting in a slightly different angle and composition. The first image shows more of the side yard and fence, while the second image focuses more on the table and the back fence. These differences indicate that both images should be kept."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_038.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_039.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show entirely different scenes. The first image shows the side of a house with a table and planter, while the second image shows a backyard with a shed and fence. The camera positions and angles are different, and the compositions do not overlap.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and perspectives",
+        "Different subjects and compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The two images show entirely different scenes. The first image shows the side of a house with a table and planter, while the second image shows a backyard with a shed and fence. The camera positions and angles are different, and the compositions do not overlap."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_039.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_040_duplicate.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show a similar scene but from slightly different camera positions and angles. The framing and composition are not identical, indicating a different perspective.",
+      "decision_factors": [
+        "Slight change in camera position",
+        "Different angle and perspective",
+        "Similar subject but not identical framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show a similar scene but from slightly different camera positions and angles. The framing and composition are not identical, indicating a different perspective."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_040_duplicate.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_041.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show different views of the property. The first image focuses on a wooden structure and fence, while the second image shows the back of a house and a different section of the yard. The camera positions and angles are different, and the compositions are not similar.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and perspectives",
+        "Different subjects and compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The two images show different views of the property. The first image focuses on a wooden structure and fence, while the second image shows the back of a house and a different section of the yard. The camera positions and angles are different, and the compositions are not similar."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_041.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_042.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show the same backyard but from slightly different positions and angles. The first image is taken closer to the left fence, while the second image is more centered. The perspective and framing differ slightly, indicating a different camera position.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles",
+        "Similar subject but different composition"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show the same backyard but from slightly different positions and angles. The first image is taken closer to the left fence, while the second image is more centered. The perspective and framing differ slightly, indicating a different camera position."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_042.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_043.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images are taken from different camera positions and angles. The first image focuses on the back of a house with a snow-covered yard, while the second image includes a wooden structure and different elements in the yard. The compositions and subjects are different, indicating different perspectives.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and perspectives",
+        "Different subjects and compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The two images are taken from different camera positions and angles. The first image focuses on the back of a house with a snow-covered yard, while the second image includes a wooden structure and different elements in the yard. The compositions and subjects are different, indicating different perspectives."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_043.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_044.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows a wide view of a snowy backyard with a small wooden structure and surrounding fences. The second image focuses on a close-up of the wooden structure from a different angle. The camera positions and angles are different, and the compositions show different aspects of the scene.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different compositions and subjects",
+        "Different parts of the scene are visible"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The first image shows a wide view of a snowy backyard with a small wooden structure and surrounding fences. The second image focuses on a close-up of the wooden structure from a different angle. The camera positions and angles are different, and the compositions show different aspects of the scene."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_044.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_045.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show entirely different scenes. The first image is of a small wooden structure, while the second image shows the back of a house with a different architectural style. The camera positions and angles are different, and the compositions do not overlap.",
+      "decision_factors": [
+        "Different subjects (wooden structure vs. house)",
+        "Different camera positions and angles",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The two images show entirely different scenes. The first image is of a small wooden structure, while the second image shows the back of a house with a different architectural style. The camera positions and angles are different, and the compositions do not overlap."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_045.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_046.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different scenes. One is an exterior view of a house, and the other is an interior view of a bedroom. They have different subjects, compositions, and camera positions.",
+      "decision_factors": [
+        "Different subjects: exterior vs. interior",
+        "Different camera positions and angles",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show entirely different scenes. One is an exterior view of a house, and the other is an interior view of a bedroom. They have different subjects, compositions, and camera positions."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_046.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_047_duplicate.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from different camera positions and angles. The first image shows the bed with two nightstands and a dresser, while the second image shows the bed with a closet and a TV. The compositions are different, showing different walls and objects.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and perspectives",
+        "Different walls and objects visible in each image"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different camera positions and angles. The first image shows the bed with two nightstands and a dresser, while the second image shows the bed with a closet and a TV. The compositions are different, showing different walls and objects."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_047_duplicate.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_048.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show different views of the same room. The first image focuses on the bed and window, while the second image shows the door, TV, and closet. The camera positions and angles are different, leading to different compositions and subjects.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different walls and objects visible",
+        "Different compositions and subjects"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "composition",
+        "explanation": "The two images show different views of the same room. The first image focuses on the bed and window, while the second image shows the door, TV, and closet. The camera positions and angles are different, leading to different compositions and subjects."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_048.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_049.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different parts of the room. The first image focuses on the closet and TV, while the second image focuses on the bed and nightstands. The camera positions and angles are different, showing different walls and compositions.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different walls and objects visible",
+        "Different compositions and subjects"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show different parts of the room. The first image focuses on the closet and TV, while the second image focuses on the bed and nightstands. The camera positions and angles are different, showing different walls and compositions."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_049.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_050.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different rooms. One is a bedroom with a bed and nightstands, while the other is a bathroom with a sink and mirror. The camera positions and angles are completely different, as are the subjects and compositions.",
+      "decision_factors": [
+        "Different rooms (bedroom vs bathroom)",
+        "Different camera positions and angles",
+        "Different subjects and compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show entirely different rooms. One is a bedroom with a bed and nightstands, while the other is a bathroom with a sink and mirror. The camera positions and angles are completely different, as are the subjects and compositions."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_050.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_051_duplicate.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.9,
+      "reasoning": "The images show the same bathroom but from slightly different camera positions. The first image is closer to the sink, while the second image shows more of the shower curtain and the toilet paper holder. The angle and composition are slightly different, indicating a different camera position.",
+      "decision_factors": [
+        "Different camera positions showing varying amounts of the bathroom",
+        "Slightly different angles and compositions",
+        "Visible differences in framing and subject coverage"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show the same bathroom but from slightly different camera positions. The first image is closer to the sink, while the second image shows more of the shower curtain and the toilet paper holder. The angle and composition are slightly different, indicating a different camera position."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_051_duplicate.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_052.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different rooms: one is a bathroom and the other is a bedroom. The camera positions, angles, and compositions are completely different, with no overlapping subjects or framing.",
+      "decision_factors": [
+        "Different rooms (bathroom vs. bedroom)",
+        "Different camera positions and angles",
+        "Different subjects and compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show entirely different rooms: one is a bathroom and the other is a bedroom. The camera positions, angles, and compositions are completely different, with no overlapping subjects or framing."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_052.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_053.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from different camera positions and angles. The first image shows the bed with a window and dresser, while the second image shows the bed with a door and closet. This indicates a different perspective and composition.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different walls and objects visible in each image",
+        "Different compositions showing different parts of the room"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "angle",
+        "explanation": "The images are taken from different camera positions and angles. The first image shows the bed with a window and dresser, while the second image shows the bed with a door and closet. This indicates a different perspective and composition."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_053.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_054.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images are taken from different positions and angles. The first image shows a bed with a closet and door, while the second image shows a different wall with a mirror and hallway. Different walls and objects are visible, indicating different compositions.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and perspectives",
+        "Different walls and objects visible"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different positions and angles. The first image shows a bed with a closet and door, while the second image shows a different wall with a mirror and hallway. Different walls and objects are visible, indicating different compositions."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_054.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_055.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different parts of the house. The first image is taken from a bedroom showing a mirror and a hallway, while the second image is taken from a hallway showing a view into a bedroom and a staircase. The camera positions and angles are different, and the compositions are not the same.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and perspectives",
+        "Different subjects and compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images show different parts of the house. The first image is taken from a bedroom showing a mirror and a hallway, while the second image is taken from a hallway showing a view into a bedroom and a staircase. The camera positions and angles are different, and the compositions are not the same."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_055.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_056.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different areas of the house. The first image is of a hallway leading to a bedroom, while the second image is of a dining and living area. Different rooms and subjects are visible, indicating different camera positions and angles.",
+      "decision_factors": [
+        "Different rooms and subjects visible",
+        "Different camera positions and angles",
+        "Distinct compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show entirely different areas of the house. The first image is of a hallway leading to a bedroom, while the second image is of a dining and living area. Different rooms and subjects are visible, indicating different camera positions and angles."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_056.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_057.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show entirely different scenes. The first image is of a dining and living area, while the second image is of an entryway with a door. The camera positions, angles, and subjects are completely different.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Different camera positions and angles",
+        "No overlapping elements or composition"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The two images show entirely different scenes. The first image is of a dining and living area, while the second image is of an entryway with a door. The camera positions, angles, and subjects are completely different."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_057.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_058.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows an entryway with a door, while the second image shows a kitchen and living area. The camera positions and angles are different, and the subjects and compositions are entirely different.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Different camera positions and angles",
+        "Different compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The first image shows an entryway with a door, while the second image shows a kitchen and living area. The camera positions and angles are different, and the subjects and compositions are entirely different."
+      },
+      "image1": "95-chilton-dr--stoney-creek---lisa-baxter_058.jpg",
+      "image2": "95-chilton-dr--stoney-creek---lisa-baxter_059.jpg"
+    }
+  ],
+  "metrics": {
+    "true_positives": 2,
+    "false_positives": 1,
+    "false_negatives": 7,
+    "precision": 0.6666666666666666,
+    "recall": 0.2222222222222222,
+    "f1_score": 0.3333333333333333,
+    "tp_images": [
+      "95-chilton-dr--stoney-creek---lisa-baxter_022_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_023_duplicate.jpg"
+    ],
+    "fp_images": [
+      "95-chilton-dr--stoney-creek---lisa-baxter_025.jpg"
+    ],
+    "fn_images": [
+      "95-chilton-dr--stoney-creek---lisa-baxter_008_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_017_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_019_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_031_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_040_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_047_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_051_duplicate.jpg"
+    ]
+  }
+}

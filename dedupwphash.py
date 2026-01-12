@@ -187,14 +187,18 @@ PDQ_HD_CEIL    = 140      # HD ≥ this ⇒ totally different
 PHASH_HD_CEIL  = 20       # ✨ NEW: pHash Hamming distance ceiling (max 64 bits)
 
 # weighted-score config for REGULAR photos (weights must sum to 1.0)
-WEIGHT_MTB   = 0.38   # Slightly reduced to make room for pHash
+WEIGHT_MTB   = 0.30   # Reduced to make room for higher pHash
 WEIGHT_SSIM  = 0.10   # ENABLED - Testing with SSIM
-WEIGHT_CLIP  = 0.20   # Slightly reduced
-WEIGHT_PDQ   = 0.14   # Reduced to make room for pHash
-WEIGHT_PHASH = 0.05   # ✨ NEW: pHash weight (5% - complementary to PDQ)
-WEIGHT_SIFT  = 0.13   # Adjusted to keep sum = 1.0
+WEIGHT_CLIP  = 0.18   # Slightly reduced
+WEIGHT_PDQ   = 0.12   # Reduced to make room for pHash
+WEIGHT_PHASH = 0.18   # ✨ INCREASED: pHash weight (18% - significant contributor)
+WEIGHT_SIFT  = 0.12   # Adjusted to keep sum = 1.0
 COMPOSITE_DUP_THRESHOLD = 0.55   # 0–1 scale
 SIFT_MIN_MATCHES = 150            # Minimum SIFT matches
+
+# ✨ NEW: pHash fast-path thresholds (bypass composite scoring for very similar images)
+PHASH_FAST_PATH_THRESHOLD = 5    # If pHash HD <= 5, high confidence duplicate
+PHASH_FAST_PATH_CLIP_MIN = 0.88  # Require CLIP similarity >= 88% for fast-path confirmation
 
 # safety guardrails for AERIAL photos
 AERIAL_MTB_HARD_FLOOR = 55.0
@@ -202,11 +206,11 @@ AERIAL_PDQ_HD_CEIL    = 130
 AERIAL_PHASH_HD_CEIL  = 18       # ✨ NEW: Slightly lower for aerial
 
 # weighted-score config for AERIAL photos (weights must sum to 1.0)
-AERIAL_WEIGHT_MTB   = 0.38   # Adjusted
+AERIAL_WEIGHT_MTB   = 0.30   # Adjusted
 AERIAL_WEIGHT_SSIM  = 0.10
-AERIAL_WEIGHT_CLIP  = 0.25   # Higher for aerial - semantic more reliable
-AERIAL_WEIGHT_PDQ   = 0.13   # Reduced to make room for pHash
-AERIAL_WEIGHT_PHASH = 0.04   # ✨ NEW: Slightly lower weight for aerial
+AERIAL_WEIGHT_CLIP  = 0.22   # Higher for aerial - semantic more reliable
+AERIAL_WEIGHT_PDQ   = 0.12   # Reduced to make room for pHash
+AERIAL_WEIGHT_PHASH = 0.16   # ✨ INCREASED: Higher weight for aerial too
 AERIAL_WEIGHT_SIFT  = 0.10
 AERIAL_COMPOSITE_DUP_THRESHOLD = 0.38
 AERIAL_SIFT_MIN_MATCHES = 100
@@ -681,6 +685,19 @@ def remove_near_duplicates(
         # decision logic
         trigger_metrics = []
         drop_reason = ""
+        
+        # ✨ NEW: pHash fast-path - very high confidence duplicates
+        phash_fast_path = False
+        # Fast-path works if pHash is very low AND (CLIP is high OR SIFT matches are high)
+        # This allows it to work even when CLIP is disabled
+        clip_ok = clip >= (PHASH_FAST_PATH_CLIP_MIN * 100) if USE_CLIP else True
+        sift_ok = sift_matches >= 200  # Lower threshold for fast-path when CLIP unavailable
+        if phash_hd <= PHASH_FAST_PATH_THRESHOLD and (clip_ok or sift_ok):
+            phash_fast_path = True
+            confirm_method = f"CLIP={clip:.1f}%" if USE_CLIP and clip_ok else f"SIFT={sift_matches}"
+            trigger_metrics.append(f"PHASH_FAST_PATH(HD={phash_hd}≤{PHASH_FAST_PATH_THRESHOLD}, {confirm_method})")
+            logger.info("       → pHash FAST-PATH triggered: Nearly identical images detected!")
+        
         if score >= dup_threshold:
             trigger_metrics.append(f"SCORE({score:.2f}≥{dup_threshold})")
 
@@ -706,8 +723,10 @@ def remove_near_duplicates(
                 )
             continue
 
-        # Allow duplicate if: (score high AND (MTB floor passed OR SIFT override)) AND (PDQ ceiling passed OR SIFT override)
-        dup = (score >= dup_threshold) and ((mtb >= mtb_floor) or sift_override) and ((hd < pdq_ceil) or sift_override)
+        # Allow duplicate if: 
+        # 1. pHash fast-path triggered (very high confidence), OR
+        # 2. (score high AND (MTB floor passed OR SIFT override)) AND (PDQ ceiling passed OR SIFT override)
+        dup = phash_fast_path or ((score >= dup_threshold) and ((mtb >= mtb_floor) or sift_override) and ((hd < pdq_ceil) or sift_override))
 
         if sift_override:
             if sift_matches >= sift_min * 3.0:
@@ -890,13 +909,17 @@ def generate_folder_report(folder_name: str, output_dir: str, groups_before: Lis
 if __name__ == "__main__":
     import argparse
 
+    # Default test folders
+    DEFAULT_TEST_FOLDERS = ["test_1", "test_2", "test_3", "test_4", "test_5"]
+    DEFAULT_OUTPUT_DIR = "improvedphash"
+
     parser = argparse.ArgumentParser(description="Near-duplicate image remover with pHash")
-    parser.add_argument("--folders", nargs="+", default=None,
-                        help="Folder names/numbers to process (e.g., 1 2 3 4)")
-    parser.add_argument("--per-folder", action="store_true",
-                        help="Process each folder separately and generate individual reports")
-    parser.add_argument("--output-dir", type=str, default=".",
-                        help="Directory to save reports and thumbnails")
+    parser.add_argument("--folders", nargs="+", default=DEFAULT_TEST_FOLDERS,
+                        help="Folder names to process (default: test_1 to test_5)")
+    parser.add_argument("--per-folder", action="store_true", default=True,
+                        help="Process each folder separately and generate individual reports (default: True)")
+    parser.add_argument("--output-dir", type=str, default=DEFAULT_OUTPUT_DIR,
+                        help=f"Directory to save reports and thumbnails (default: {DEFAULT_OUTPUT_DIR})")
     parser.add_argument("--log-experiment", type=str, default=None,
                         help="Name for this experiment")
     parser.add_argument("--log-file", type=str, default="experiment_phash_logs.md",
@@ -909,6 +932,11 @@ if __name__ == "__main__":
 
     if args.folders and args.per_folder:
         # Process each folder separately
+        logger.info(f"Processing {len(args.folders)} folders: {args.folders}")
+        logger.info(f"Output directory: {output_dir}")
+        
+        all_results = []
+        
         for folder_name in args.folders:
             # Try multiple path options
             possible_paths = [
@@ -922,7 +950,7 @@ if __name__ == "__main__":
             # Find the first path that has images
             for path in possible_paths:
                 if path.exists():
-                    image_files = sorted(path.glob("*.jpg")) + sorted(path.glob("*.png"))
+                    image_files = sorted(list(path.glob("*.jpg")) + list(path.glob("*.jpeg")) + list(path.glob("*.png")))
                     if image_files:
                         folder_path = path
                         for img in image_files:
@@ -944,6 +972,7 @@ if __name__ == "__main__":
             groups_before = groups.copy()
 
             # Enable experiment logger to track comparisons
+            global _experiment_logger
             _experiment_logger = ExperimentLogger()
             _experiment_logger.start_capture()
             _experiment_logger.input_count = len(groups)
@@ -971,11 +1000,38 @@ if __name__ == "__main__":
                 comparisons=_experiment_logger.comparison_results,
                 dropped_images=dropped_image_paths
             )
+            
+            # Track results for summary
+            all_results.append({
+                'folder': folder_name,
+                'input': len(groups_before),
+                'output': len(filtered),
+                'dropped': len(dropped_image_paths),
+                'comparisons': len(_experiment_logger.comparison_results)
+            })
 
             # Clear metric store for next folder
             _metric_store.clear()
             _pair_sim.cache_clear()
             _load_gray.cache_clear()
+        
+        # Print summary of all folders
+        logger.info("\n" + "=" * 60)
+        logger.info("SUMMARY - All Folders Processed")
+        logger.info("=" * 60)
+        
+        total_input = sum(r['input'] for r in all_results)
+        total_output = sum(r['output'] for r in all_results)
+        total_dropped = sum(r['dropped'] for r in all_results)
+        
+        for r in all_results:
+            removal_rate = (r['dropped'] / r['input'] * 100) if r['input'] > 0 else 0
+            logger.info(f"  {r['folder']}: {r['input']} → {r['output']} ({r['dropped']} dropped, {removal_rate:.1f}%)")
+        
+        logger.info("-" * 60)
+        overall_rate = (total_dropped / total_input * 100) if total_input > 0 else 0
+        logger.info(f"  TOTAL: {total_input} → {total_output} ({total_dropped} dropped, {overall_rate:.1f}%)")
+        logger.info(f"\nReports saved to: {output_dir}/")
 
     else:
         # Original behavior - single run

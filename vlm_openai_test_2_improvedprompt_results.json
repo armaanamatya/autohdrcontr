@@ -1,0 +1,2784 @@
+{
+  "folder": "test_2",
+  "total_images": 107,
+  "total_pairs": 106,
+  "ground_truth_drops": 4,
+  "images_to_drop": [],
+  "images_to_keep": [
+    {
+      "image": "0004.jpg",
+      "next_image": "0009.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0009.jpg",
+      "next_image": "0014.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0014.jpg",
+      "next_image": "0019.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0019.jpg",
+      "next_image": "0024.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0024.jpg",
+      "next_image": "0029.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0029.jpg",
+      "next_image": "0034.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0034.jpg",
+      "next_image": "0039.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0039.jpg",
+      "next_image": "0044.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0044.jpg",
+      "next_image": "0049.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0049.jpg",
+      "next_image": "0054.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0054.jpg",
+      "next_image": "0059.jpg",
+      "confidence": 0.9,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0059.jpg",
+      "next_image": "0064.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0064.jpg",
+      "next_image": "0069.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0069.jpg",
+      "next_image": "0074_duplicate.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0074_duplicate.jpg",
+      "next_image": "0079.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": false
+    },
+    {
+      "image": "0079.jpg",
+      "next_image": "0084.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0084.jpg",
+      "next_image": "0089.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0089.jpg",
+      "next_image": "0094.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0094.jpg",
+      "next_image": "0099_duplicate.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0099_duplicate.jpg",
+      "next_image": "0104_duplicate.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": false
+    },
+    {
+      "image": "0104_duplicate.jpg",
+      "next_image": "0109.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": false
+    },
+    {
+      "image": "0109.jpg",
+      "next_image": "0114.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0114.jpg",
+      "next_image": "0119.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0119.jpg",
+      "next_image": "0124.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0124.jpg",
+      "next_image": "0129.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0129.jpg",
+      "next_image": "0134.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0134.jpg",
+      "next_image": "0139.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0139.jpg",
+      "next_image": "0144.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0144.jpg",
+      "next_image": "0149.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0149.jpg",
+      "next_image": "0154.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0154.jpg",
+      "next_image": "0159.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0159.jpg",
+      "next_image": "0164.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0164.jpg",
+      "next_image": "0169.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0169.jpg",
+      "next_image": "0174.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0174.jpg",
+      "next_image": "0179.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0179.jpg",
+      "next_image": "0184.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0184.jpg",
+      "next_image": "0189.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0189.jpg",
+      "next_image": "0194.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0194.jpg",
+      "next_image": "0199.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0199.jpg",
+      "next_image": "0204.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0204.jpg",
+      "next_image": "0209.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0209.jpg",
+      "next_image": "0214.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0214.jpg",
+      "next_image": "0219.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0219.jpg",
+      "next_image": "0224_duplicate.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0224_duplicate.jpg",
+      "next_image": "0229.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": false
+    },
+    {
+      "image": "0229.jpg",
+      "next_image": "0234.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0234.jpg",
+      "next_image": "0239.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0239.jpg",
+      "next_image": "0244.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0244.jpg",
+      "next_image": "0249.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0249.jpg",
+      "next_image": "0254.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0254.jpg",
+      "next_image": "0259.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0259.jpg",
+      "next_image": "0264.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0264.jpg",
+      "next_image": "0269.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0269.jpg",
+      "next_image": "0274.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0274.jpg",
+      "next_image": "0279.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0279.jpg",
+      "next_image": "0284.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0284.jpg",
+      "next_image": "0289.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0289.jpg",
+      "next_image": "0293.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0293.jpg",
+      "next_image": "0299.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0299.jpg",
+      "next_image": "0304.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0304.jpg",
+      "next_image": "0309.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0309.jpg",
+      "next_image": "0314.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0314.jpg",
+      "next_image": "0319.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0319.jpg",
+      "next_image": "0324.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0324.jpg",
+      "next_image": "0329.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0329.jpg",
+      "next_image": "0334.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0334.jpg",
+      "next_image": "0339.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0339.jpg",
+      "next_image": "0344.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0344.jpg",
+      "next_image": "0349.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0349.jpg",
+      "next_image": "0354.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0354.jpg",
+      "next_image": "0359.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0359.jpg",
+      "next_image": "0364.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0364.jpg",
+      "next_image": "0369.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0369.jpg",
+      "next_image": "0374.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0374.jpg",
+      "next_image": "0379.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0379.jpg",
+      "next_image": "0384.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0384.jpg",
+      "next_image": "0389.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0389.jpg",
+      "next_image": "0394.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0394.jpg",
+      "next_image": "0399.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0399.jpg",
+      "next_image": "0404.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0404.jpg",
+      "next_image": "0409.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0409.jpg",
+      "next_image": "0414.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0414.jpg",
+      "next_image": "0419.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0419.jpg",
+      "next_image": "0424.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0424.jpg",
+      "next_image": "0429.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0429.jpg",
+      "next_image": "0434.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0434.jpg",
+      "next_image": "0439.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0439.jpg",
+      "next_image": "0444.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0444.jpg",
+      "next_image": "0449.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0449.jpg",
+      "next_image": "0454.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0454.jpg",
+      "next_image": "0459.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0459.jpg",
+      "next_image": "0464.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0464.jpg",
+      "next_image": "0469.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0469.jpg",
+      "next_image": "0474.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0474.jpg",
+      "next_image": "0479.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0479.jpg",
+      "next_image": "0484.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0484.jpg",
+      "next_image": "0489.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0489.jpg",
+      "next_image": "0494.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0494.jpg",
+      "next_image": "0499.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0499.jpg",
+      "next_image": "0504.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0504.jpg",
+      "next_image": "0509.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0509.jpg",
+      "next_image": "0514.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0514.jpg",
+      "next_image": "0519.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0519.jpg",
+      "next_image": "0524.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0524.jpg",
+      "next_image": "0529.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "0529.jpg",
+      "next_image": "0534.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    }
+  ],
+  "errors": [],
+  "all_results": [
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different scenes from different camera positions and angles. The first image captures a roundabout and surrounding area, while the second image focuses on a pond and nearby houses. The compositions and subjects are entirely different.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different subjects and compositions",
+        "Distinct elements visible in each image"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images show different scenes from different camera positions and angles. The first image captures a roundabout and surrounding area, while the second image focuses on a pond and nearby houses. The compositions and subjects are entirely different."
+      },
+      "image1": "0004.jpg",
+      "image2": "0009.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image is an aerial view showing the entire property including the pond and surrounding area, while the second image is a closer, ground-level view focusing on the front of the house. The camera positions and angles are significantly different, and the compositions show different aspects of the property.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different subjects and compositions",
+        "First image is aerial, second is ground-level"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The first image is an aerial view showing the entire property including the pond and surrounding area, while the second image is a closer, ground-level view focusing on the front of the house. The camera positions and angles are significantly different, and the compositions show different aspects of the property."
+      },
+      "image1": "0009.jpg",
+      "image2": "0014.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show the same house but from different camera positions and slightly different angles. The first image captures more of the surrounding landscape and the driveway, while the second image focuses more closely on the house itself. The composition and framing differ due to these changes in position and angle.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles",
+        "Different composition and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show the same house but from different camera positions and slightly different angles. The first image captures more of the surrounding landscape and the driveway, while the second image focuses more closely on the house itself. The composition and framing differ due to these changes in position and angle."
+      },
+      "image1": "0014.jpg",
+      "image2": "0019.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows the front exterior of the house from a ground-level perspective, while the second image is an aerial view from above showing the roof and surrounding area. The camera positions and angles are significantly different, and the compositions show different aspects of the property.",
+      "decision_factors": [
+        "Different camera positions (ground-level vs aerial)",
+        "Different angles and perspectives",
+        "Different subjects and compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The first image shows the front exterior of the house from a ground-level perspective, while the second image is an aerial view from above showing the roof and surrounding area. The camera positions and angles are significantly different, and the compositions show different aspects of the property."
+      },
+      "image1": "0019.jpg",
+      "image2": "0024.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show entirely different scenes. The first image is an aerial view of a house and its immediate surroundings, while the second image shows a community area with tennis courts and a pool. The camera positions and angles are different, and the subjects and compositions are not related.",
+      "decision_factors": [
+        "Different subjects and scenes",
+        "Different camera positions and angles",
+        "No overlapping elements or composition"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The two images show entirely different scenes. The first image is an aerial view of a house and its immediate surroundings, while the second image shows a community area with tennis courts and a pool. The camera positions and angles are different, and the subjects and compositions are not related."
+      },
+      "image1": "0024.jpg",
+      "image2": "0029.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from different camera positions and angles. The first image is taken from a higher and more leftward position, while the second image is more centered and lower. The compositions are different, showing different perspectives of the same area.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and perspectives",
+        "Different compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different camera positions and angles. The first image is taken from a higher and more leftward position, while the second image is more centered and lower. The compositions are different, showing different perspectives of the same area."
+      },
+      "image1": "0029.jpg",
+      "image2": "0034.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows a wide view of a building with surrounding amenities, while the second image focuses on the tennis courts and playground area. The camera positions and angles are significantly different, showing different parts of the property.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different subjects and compositions",
+        "Different parts of the property are visible"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The first image shows a wide view of a building with surrounding amenities, while the second image focuses on the tennis courts and playground area. The camera positions and angles are significantly different, showing different parts of the property."
+      },
+      "image1": "0034.jpg",
+      "image2": "0039.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images are taken from different camera positions and angles. The first image focuses on the tennis courts, while the second image includes a broader view of the entire recreational area, including the pool and surrounding buildings. The compositions and subjects are different.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and perspectives",
+        "Different subjects and compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different camera positions and angles. The first image focuses on the tennis courts, while the second image includes a broader view of the entire recreational area, including the pool and surrounding buildings. The compositions and subjects are different."
+      },
+      "image1": "0039.jpg",
+      "image2": "0044.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from different camera positions and angles. The first image shows a more angled view of the pool and surrounding area, while the second image is more directly overhead. The composition and framing differ significantly, with different parts of the scene emphasized in each image.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and perspectives",
+        "Different composition and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different camera positions and angles. The first image shows a more angled view of the pool and surrounding area, while the second image is more directly overhead. The composition and framing differ significantly, with different parts of the scene emphasized in each image."
+      },
+      "image1": "0044.jpg",
+      "image2": "0049.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows a pool and tennis court area, while the second image shows the front of a house. These are entirely different subjects with different compositions and camera positions.",
+      "decision_factors": [
+        "Different subjects (pool area vs. house front)",
+        "Different camera positions and angles",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The first image shows a pool and tennis court area, while the second image shows the front of a house. These are entirely different subjects with different compositions and camera positions."
+      },
+      "image1": "0049.jpg",
+      "image2": "0054.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.9,
+      "reasoning": "The images show the same house but from slightly different positions and angles. The first image is taken from a lower angle and slightly to the left, showing more of the lawn in the foreground. The second image is more centered and closer to the house, with less lawn visible. These differences in position and composition suggest they are not duplicates.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles",
+        "Different composition and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show the same house but from slightly different positions and angles. The first image is taken from a lower angle and slightly to the left, showing more of the lawn in the foreground. The second image is more centered and closer to the house, with less lawn visible. These differences in position and composition suggest they are not duplicates."
+      },
+      "image1": "0054.jpg",
+      "image2": "0059.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows the entire front exterior of the house, while the second image focuses on the entrance area. The camera positions and angles are different, showing different parts of the house.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different parts of the house are visible",
+        "Different compositions and subject focus"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The first image shows the entire front exterior of the house, while the second image focuses on the entrance area. The camera positions and angles are different, showing different parts of the house."
+      },
+      "image1": "0059.jpg",
+      "image2": "0064.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows the front exterior of the house, focusing on the entrance and facade. The second image shows the view from the porch, focusing on the outdoor seating area and the view beyond. These are different scenes with different compositions and subjects.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different subjects and compositions",
+        "Different parts of the property are visible"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The first image shows the front exterior of the house, focusing on the entrance and facade. The second image shows the view from the porch, focusing on the outdoor seating area and the view beyond. These are different scenes with different compositions and subjects."
+      },
+      "image1": "0064.jpg",
+      "image2": "0069.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows an outdoor porch area, while the second image shows an indoor entryway and dining area. The subjects, camera positions, and compositions are entirely different.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Different camera positions and angles",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The first image shows an outdoor porch area, while the second image shows an indoor entryway and dining area. The subjects, camera positions, and compositions are entirely different."
+      },
+      "image1": "0069.jpg",
+      "image2": "0074_duplicate.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show similar subjects but from slightly different camera positions and angles. The first image includes more of the dining area on the left, while the second image focuses more on the entryway. The composition is slightly different due to the framing of the dining area and the chandelier.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles",
+        "Different composition and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "composition",
+        "explanation": "The images show similar subjects but from slightly different camera positions and angles. The first image includes more of the dining area on the left, while the second image focuses more on the entryway. The composition is slightly different due to the framing of the dining area and the chandelier."
+      },
+      "image1": "0074_duplicate.jpg",
+      "image2": "0079.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image focuses on the front door and chandelier, while the second image includes the staircase and dining area. The camera positions and angles are different, showing different parts of the room.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different subjects and compositions",
+        "Different parts of the room are visible"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The first image focuses on the front door and chandelier, while the second image includes the staircase and dining area. The camera positions and angles are different, showing different parts of the room."
+      },
+      "image1": "0079.jpg",
+      "image2": "0084.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different parts of the same area. The first image focuses on the dining area and entrance, while the second image shows a different angle with a view towards the living area. The camera positions and angles are different, leading to different compositions and subjects.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different walls and areas visible",
+        "Different compositions and subjects"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images show different parts of the same area. The first image focuses on the dining area and entrance, while the second image shows a different angle with a view towards the living area. The camera positions and angles are different, leading to different compositions and subjects."
+      },
+      "image1": "0084.jpg",
+      "image2": "0089.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different areas of the house. The first image captures a hallway with a staircase and the second image shows a living room with a fireplace and kitchen area. The camera positions and angles are different, and the compositions do not overlap.",
+      "decision_factors": [
+        "Different rooms and subjects are visible in each image",
+        "Camera positions and angles are distinct",
+        "Compositions do not match"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show different areas of the house. The first image captures a hallway with a staircase and the second image shows a living room with a fireplace and kitchen area. The camera positions and angles are different, and the compositions do not overlap."
+      },
+      "image1": "0089.jpg",
+      "image2": "0094.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images are taken from different camera positions and angles. The first image focuses on the living room with the kitchen in the background, while the second image focuses on the living room with the built-in shelves and TV. Different walls and features are visible in each image.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and perspectives",
+        "Different walls and features visible"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different camera positions and angles. The first image focuses on the living room with the kitchen in the background, while the second image focuses on the living room with the built-in shelves and TV. Different walls and features are visible in each image."
+      },
+      "image1": "0094.jpg",
+      "image2": "0099_duplicate.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show the same room but from slightly different camera positions and angles. The first image is taken from a lower position and slightly to the left, while the second image is higher and more centered. The composition is similar but not identical, with different parts of the ceiling and furniture visible.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles",
+        "Similar but not identical composition"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show the same room but from slightly different camera positions and angles. The first image is taken from a lower position and slightly to the left, while the second image is higher and more centered. The composition is similar but not identical, with different parts of the ceiling and furniture visible."
+      },
+      "image1": "0099_duplicate.jpg",
+      "image2": "0104_duplicate.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show the same room but from slightly different camera positions and angles. The first image includes more of the ceiling and upper windows, while the second focuses more on the fireplace and seating area. The composition and framing differ, indicating a different perspective.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and framing",
+        "Slightly different compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show the same room but from slightly different camera positions and angles. The first image includes more of the ceiling and upper windows, while the second focuses more on the fireplace and seating area. The composition and framing differ, indicating a different perspective."
+      },
+      "image1": "0104_duplicate.jpg",
+      "image2": "0109.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show the same room but from slightly different camera positions and angles. The first image is closer to the fireplace and shelves, while the second image is taken from a position further back, showing more of the room including the railing above. The composition and framing differ, with more of the room visible in the second image.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles",
+        "Different composition and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show the same room but from slightly different camera positions and angles. The first image is closer to the fireplace and shelves, while the second image is taken from a position further back, showing more of the room including the railing above. The composition and framing differ, with more of the room visible in the second image."
+      },
+      "image1": "0109.jpg",
+      "image2": "0114.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show the same room but from slightly different camera positions and angles. The framing and composition differ slightly, with different parts of the room emphasized in each image.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles",
+        "Slightly different composition"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show the same room but from slightly different camera positions and angles. The framing and composition differ slightly, with different parts of the room emphasized in each image."
+      },
+      "image1": "0114.jpg",
+      "image2": "0119.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show different parts of the living room. The first image focuses on the bookshelf and seating area, while the second image shows the kitchen and entrance area. The camera positions and angles are different, leading to different compositions and subjects.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different walls and areas of the room visible",
+        "Different compositions and subjects"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "composition",
+        "explanation": "The two images show different parts of the living room. The first image focuses on the bookshelf and seating area, while the second image shows the kitchen and entrance area. The camera positions and angles are different, leading to different compositions and subjects."
+      },
+      "image1": "0119.jpg",
+      "image2": "0124.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows a wide view of a living room with a couch and kitchen in the background, while the second image focuses on a fireplace with a close-up view. The camera positions and angles are different, and the compositions show different subjects.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different subjects and compositions",
+        "Different walls and objects visible"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The first image shows a wide view of a living room with a couch and kitchen in the background, while the second image focuses on a fireplace with a close-up view. The camera positions and angles are different, and the compositions show different subjects."
+      },
+      "image1": "0124.jpg",
+      "image2": "0129.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows a fireplace with a mantel and decorations, while the second image shows a kitchen with a bar and stools. These are clearly different scenes with different subjects and compositions.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Different camera positions and angles",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The first image shows a fireplace with a mantel and decorations, while the second image shows a kitchen with a bar and stools. These are clearly different scenes with different subjects and compositions."
+      },
+      "image1": "0129.jpg",
+      "image2": "0134.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show different perspectives of the kitchen. The first image is taken from a position showing the bar area with stools, while the second image focuses on the kitchen island and appliances. The camera positions and angles are different, leading to different compositions.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different compositions and framing",
+        "Different walls and features visible in each image"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The two images show different perspectives of the kitchen. The first image is taken from a position showing the bar area with stools, while the second image focuses on the kitchen island and appliances. The camera positions and angles are different, leading to different compositions."
+      },
+      "image1": "0134.jpg",
+      "image2": "0139.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images are taken from different positions and angles, showing different parts of the kitchen. The first image focuses on the kitchen island and the refrigerator, while the second image shows more of the surrounding area, including additional cabinets and a different view of the room.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and perspectives",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different positions and angles, showing different parts of the kitchen. The first image focuses on the kitchen island and the refrigerator, while the second image shows more of the surrounding area, including additional cabinets and a different view of the room."
+      },
+      "image1": "0139.jpg",
+      "image2": "0144.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show the same kitchen but from slightly different positions and angles. The first image focuses more on the right side of the kitchen, while the second image includes more of the left side and the adjacent room. The composition and framing differ slightly, indicating a different camera position.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles and framing",
+        "Similar but not identical subject composition"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show the same kitchen but from slightly different positions and angles. The first image focuses more on the right side of the kitchen, while the second image includes more of the left side and the adjacent room. The composition and framing differ slightly, indicating a different camera position."
+      },
+      "image1": "0144.jpg",
+      "image2": "0149.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different perspectives of the kitchen. The first image focuses on the kitchen island and the dining area beyond, while the second image centers on the kitchen cabinets and appliances. The camera positions and angles are different, leading to different compositions.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different walls and features visible in each image",
+        "Distinct compositions focusing on different aspects of the kitchen"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "angle",
+        "explanation": "The images show different perspectives of the kitchen. The first image focuses on the kitchen island and the dining area beyond, while the second image centers on the kitchen cabinets and appliances. The camera positions and angles are different, leading to different compositions."
+      },
+      "image1": "0149.jpg",
+      "image2": "0154.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images are taken from different camera positions and angles. The first image shows the kitchen from a front-facing perspective, highlighting the cabinets and window. The second image is taken from a side angle, showing the kitchen island and additional cabinetry, with a view into another room. The compositions and subjects are different.",
+      "decision_factors": [
+        "Different camera position and angle",
+        "Different walls and objects visible",
+        "Different composition and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "angle",
+        "explanation": "The two images are taken from different camera positions and angles. The first image shows the kitchen from a front-facing perspective, highlighting the cabinets and window. The second image is taken from a side angle, showing the kitchen island and additional cabinetry, with a view into another room. The compositions and subjects are different."
+      },
+      "image1": "0154.jpg",
+      "image2": "0159.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different rooms with distinct features. The first image is of a kitchen with an island and appliances, while the second image shows a living room with a fireplace and seating area. The camera positions and angles are different, capturing entirely different subjects and compositions.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Distinct camera positions and angles",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show different rooms with distinct features. The first image is of a kitchen with an island and appliances, while the second image shows a living room with a fireplace and seating area. The camera positions and angles are different, capturing entirely different subjects and compositions."
+      },
+      "image1": "0159.jpg",
+      "image2": "0164.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different rooms with distinct features. The first image is of a living room with a fireplace and built-in shelves, while the second image is of a dining area with a long table and multiple windows. The camera positions and angles are different, capturing entirely different subjects and compositions.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Distinct compositions and framing",
+        "Different camera positions and angles"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show different rooms with distinct features. The first image is of a living room with a fireplace and built-in shelves, while the second image is of a dining area with a long table and multiple windows. The camera positions and angles are different, capturing entirely different subjects and compositions."
+      },
+      "image1": "0164.jpg",
+      "image2": "0169.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show the same dining room but from slightly different camera positions and angles. The first image is centered more towards the middle of the table, while the second image is angled slightly more to the right, showing more of the right side of the room. The composition and framing are not identical.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles",
+        "Similar but not identical composition"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show the same dining room but from slightly different camera positions and angles. The first image is centered more towards the middle of the table, while the second image is angled slightly more to the right, showing more of the right side of the room. The composition and framing are not identical."
+      },
+      "image1": "0169.jpg",
+      "image2": "0174.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show the same dining room but from different angles and positions. The first image focuses on the windows and seating area, while the second image shows the dining table and kitchen area. Different walls and features are visible in each image.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different walls and features visible",
+        "Different compositions and perspectives"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "composition",
+        "explanation": "The images show the same dining room but from different angles and positions. The first image focuses on the windows and seating area, while the second image shows the dining table and kitchen area. Different walls and features are visible in each image."
+      },
+      "image1": "0174.jpg",
+      "image2": "0179.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different rooms with distinct furniture and decor. The camera positions and angles are different, capturing different subjects and compositions.",
+      "decision_factors": [
+        "Different rooms are visible in each image.",
+        "Distinct furniture and decor indicate different subjects.",
+        "Camera angles and positions are clearly different."
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show different rooms with distinct furniture and decor. The camera positions and angles are different, capturing different subjects and compositions."
+      },
+      "image1": "0179.jpg",
+      "image2": "0184.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from different camera positions and angles, showing different parts of the dining room. The first image focuses on the table and window, while the second image includes the staircase and additional room details.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different walls and features visible",
+        "Different composition and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "composition",
+        "explanation": "The images are taken from different camera positions and angles, showing different parts of the dining room. The first image focuses on the table and window, while the second image includes the staircase and additional room details."
+      },
+      "image1": "0184.jpg",
+      "image2": "0189.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images are taken from different camera positions and angles. The first image shows a side view of the dining table with a view into another room, while the second image is a direct view of the dining table from the opposite side. Different walls and objects are visible in each image.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different walls and objects visible",
+        "Different composition and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different camera positions and angles. The first image shows a side view of the dining table with a view into another room, while the second image is a direct view of the dining table from the opposite side. Different walls and objects are visible in each image."
+      },
+      "image1": "0189.jpg",
+      "image2": "0194.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show entirely different rooms with different furniture and decor. The camera positions and angles are different, and the compositions do not overlap in any way.",
+      "decision_factors": [
+        "Different rooms are visible in each image.",
+        "Different furniture and decor indicate different subjects.",
+        "Camera angles and positions are not the same."
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The two images show entirely different rooms with different furniture and decor. The camera positions and angles are different, and the compositions do not overlap in any way."
+      },
+      "image1": "0194.jpg",
+      "image2": "0199.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show the same room but from slightly different camera positions and angles. The first image includes more of the right side of the room, while the second image is more centered on the window and sofa. The composition and framing differ slightly, indicating different shots.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles",
+        "Slightly different composition and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show the same room but from slightly different camera positions and angles. The first image includes more of the right side of the room, while the second image is more centered on the window and sofa. The composition and framing differ slightly, indicating different shots."
+      },
+      "image1": "0199.jpg",
+      "image2": "0204.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The first image focuses on the seating area with a view of the window and wall art, while the second image includes a broader view showing the dining area and staircase. The camera positions and angles are different, leading to different compositions and subjects.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different walls and areas visible",
+        "Different compositions and subjects"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "composition",
+        "explanation": "The first image focuses on the seating area with a view of the window and wall art, while the second image includes a broader view showing the dining area and staircase. The camera positions and angles are different, leading to different compositions and subjects."
+      },
+      "image1": "0204.jpg",
+      "image2": "0209.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different rooms with different subjects. One image shows a living room and dining area, while the other shows a laundry room. The camera positions and angles are completely different, as are the compositions.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Different camera positions and angles",
+        "Different compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show entirely different rooms with different subjects. One image shows a living room and dining area, while the other shows a laundry room. The camera positions and angles are completely different, as are the compositions."
+      },
+      "image1": "0209.jpg",
+      "image2": "0214.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different rooms with different subjects. One image is of a laundry room with appliances and cabinets, while the other is of a bathroom with a sink and toilet. The camera positions and angles are completely different, as are the compositions.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Different camera positions and angles",
+        "Different compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show entirely different rooms with different subjects. One image is of a laundry room with appliances and cabinets, while the other is of a bathroom with a sink and toilet. The camera positions and angles are completely different, as are the compositions."
+      },
+      "image1": "0214.jpg",
+      "image2": "0219.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show entirely different rooms with different subjects and compositions. The first image is of a bathroom, while the second image is of a bedroom with a fireplace. The camera positions and angles are completely different, showing different walls and objects.",
+      "decision_factors": [
+        "Different rooms (bathroom vs. bedroom)",
+        "Different camera positions and angles",
+        "Different subjects and compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The two images show entirely different rooms with different subjects and compositions. The first image is of a bathroom, while the second image is of a bedroom with a fireplace. The camera positions and angles are completely different, showing different walls and objects."
+      },
+      "image1": "0219.jpg",
+      "image2": "0224_duplicate.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The first image shows a view that includes both a fireplace and a bedroom, while the second image focuses solely on the bedroom. The camera positions and angles are different, resulting in different compositions and subjects.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different compositions with varying subjects visible",
+        "First image includes a fireplace, second image does not"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The first image shows a view that includes both a fireplace and a bedroom, while the second image focuses solely on the bedroom. The camera positions and angles are different, resulting in different compositions and subjects."
+      },
+      "image1": "0224_duplicate.jpg",
+      "image2": "0229.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show the same room but from different camera positions and angles. The first image focuses more on the bed and windows, while the second image includes the fireplace and door, indicating a shift in camera position and angle.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles showing different parts of the room",
+        "Slightly different compositions with additional elements visible in the second image"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show the same room but from different camera positions and angles. The first image focuses more on the bed and windows, while the second image includes the fireplace and door, indicating a shift in camera position and angle."
+      },
+      "image1": "0229.jpg",
+      "image2": "0234.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from different camera positions and angles. The first image focuses on the bed and the right side of the room, while the second image shows the left side of the room, including the wardrobe and bathroom entrance. Different walls and objects are visible in each image, indicating a different composition.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different walls and objects visible",
+        "Different composition and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "angle",
+        "explanation": "The images are taken from different camera positions and angles. The first image focuses on the bed and the right side of the room, while the second image shows the left side of the room, including the wardrobe and bathroom entrance. Different walls and objects are visible in each image, indicating a different composition."
+      },
+      "image1": "0234.jpg",
+      "image2": "0239.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different rooms with distinct furniture and decor. The first image shows a bedroom with a bed and wardrobe, while the second image shows a sitting area with chairs and a window. The camera positions and angles are different, capturing entirely different scenes.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Distinct camera positions and angles",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show different rooms with distinct furniture and decor. The first image shows a bedroom with a bed and wardrobe, while the second image shows a sitting area with chairs and a window. The camera positions and angles are different, capturing entirely different scenes."
+      },
+      "image1": "0239.jpg",
+      "image2": "0244.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different compositions and perspectives. The first image focuses on the seating area with a window, while the second image includes a fireplace and additional room elements. The camera position and angle are different, showing different parts of the room.",
+      "decision_factors": [
+        "Different camera position and angle",
+        "Different walls and elements visible",
+        "Different composition and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "composition",
+        "explanation": "The images show different compositions and perspectives. The first image focuses on the seating area with a window, while the second image includes a fireplace and additional room elements. The camera position and angle are different, showing different parts of the room."
+      },
+      "image1": "0244.jpg",
+      "image2": "0249.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different rooms with different subjects and compositions. The first image is of a living area with a fireplace and seating, while the second image is of a bathroom with a vanity and bathtub. The camera positions and angles are completely different.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Different camera positions and angles",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show entirely different rooms with different subjects and compositions. The first image is of a living area with a fireplace and seating, while the second image is of a bathroom with a vanity and bathtub. The camera positions and angles are completely different."
+      },
+      "image1": "0249.jpg",
+      "image2": "0254.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from different camera positions and angles. The first image shows a wider view of the bathroom including the vanity area, while the second image focuses on the bathtub area with columns. The compositions are different, showing different parts of the room.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and perspectives",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different camera positions and angles. The first image shows a wider view of the bathroom including the vanity area, while the second image focuses on the bathtub area with columns. The compositions are different, showing different parts of the room."
+      },
+      "image1": "0254.jpg",
+      "image2": "0259.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different compositions of the same bathroom. The first image captures a wide view of the bathroom with the bathtub, columns, and windows, while the second image focuses closely on the bathtub with a different angle and framing. The camera positions and angles are different, leading to different compositions.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different compositions and framing",
+        "Different elements visible in each image"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "composition",
+        "explanation": "The images show different compositions of the same bathroom. The first image captures a wide view of the bathroom with the bathtub, columns, and windows, while the second image focuses closely on the bathtub with a different angle and framing. The camera positions and angles are different, leading to different compositions."
+      },
+      "image1": "0259.jpg",
+      "image2": "0264.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows a bathtub with a view into a bedroom, while the second image shows a shower area with glass block windows. These are clearly different scenes with different subjects and compositions.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Different camera positions and angles",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The first image shows a bathtub with a view into a bedroom, while the second image shows a shower area with glass block windows. These are clearly different scenes with different subjects and compositions."
+      },
+      "image1": "0264.jpg",
+      "image2": "0269.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show different parts of a bathroom. The first image focuses on a corner with glass block windows and a bench, while the second image focuses on a wall with shower fixtures and windows with shutters. The camera positions and angles are different, and the compositions show different subjects.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different walls and features visible",
+        "Different compositions and subjects"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The two images show different parts of a bathroom. The first image focuses on a corner with glass block windows and a bench, while the second image focuses on a wall with shower fixtures and windows with shutters. The camera positions and angles are different, and the compositions show different subjects."
+      },
+      "image1": "0269.jpg",
+      "image2": "0274.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image focuses on a close-up of a shower wall with fixtures, while the second image shows a wider view including the shower, bathtub, and surrounding bathroom area. The camera positions and angles are different, and the compositions show different parts of the room.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different compositions and subjects",
+        "Different parts of the bathroom are visible"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "composition",
+        "explanation": "The first image focuses on a close-up of a shower wall with fixtures, while the second image shows a wider view including the shower, bathtub, and surrounding bathroom area. The camera positions and angles are different, and the compositions show different parts of the room."
+      },
+      "image1": "0274.jpg",
+      "image2": "0279.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows a bathroom with a shower and bathtub, while the second image shows a closet with shelves and hangers. These are entirely different rooms with different subjects and compositions.",
+      "decision_factors": [
+        "Different rooms (bathroom vs. closet)",
+        "Different subjects and compositions",
+        "Different camera positions and angles"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The first image shows a bathroom with a shower and bathtub, while the second image shows a closet with shelves and hangers. These are entirely different rooms with different subjects and compositions."
+      },
+      "image1": "0279.jpg",
+      "image2": "0284.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different rooms with different subjects and compositions. The first image is of a closet with wooden shelves and hangers, while the second image is of a bar area with stools and lighting fixtures. The camera positions and angles are completely different, showing different parts of the house.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Different camera positions and angles",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show entirely different rooms with different subjects and compositions. The first image is of a closet with wooden shelves and hangers, while the second image is of a bar area with stools and lighting fixtures. The camera positions and angles are completely different, showing different parts of the house."
+      },
+      "image1": "0284.jpg",
+      "image2": "0289.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from different camera positions and angles. The first image shows more of the left side of the bar area and the adjacent room, while the second image focuses more on the right side and the open space beyond the bar. The compositions are different, showing different parts of the room.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and perspectives",
+        "Different parts of the room visible"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different camera positions and angles. The first image shows more of the left side of the bar area and the adjacent room, while the second image focuses more on the right side and the open space beyond the bar. The compositions are different, showing different parts of the room."
+      },
+      "image1": "0289.jpg",
+      "image2": "0293.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images are taken from different camera positions and angles. The first image focuses on the bar area with stools and a view towards a door, while the second image shows a wider view including a pool table and more of the room. Different walls and objects are visible in each image, indicating different compositions.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different walls and objects visible",
+        "Different compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different camera positions and angles. The first image focuses on the bar area with stools and a view towards a door, while the second image shows a wider view including a pool table and more of the room. Different walls and objects are visible in each image, indicating different compositions."
+      },
+      "image1": "0293.jpg",
+      "image2": "0299.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from different camera positions and angles. The first image shows a wider view including the pool table and seating area, while the second image focuses more on the bar area. The compositions are different, with different parts of the room emphasized.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different compositions and framing",
+        "Different parts of the room are visible"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different camera positions and angles. The first image shows a wider view including the pool table and seating area, while the second image focuses more on the bar area. The compositions are different, with different parts of the room emphasized."
+      },
+      "image1": "0299.jpg",
+      "image2": "0304.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different rooms with different subjects and compositions. The first image is of a kitchen or bar area, while the second image shows a living room with a pool table and fireplace. The camera positions and angles are completely different.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Different camera positions and angles",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show entirely different rooms with different subjects and compositions. The first image is of a kitchen or bar area, while the second image shows a living room with a pool table and fireplace. The camera positions and angles are completely different."
+      },
+      "image1": "0304.jpg",
+      "image2": "0309.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from different camera positions and angles. The first image shows more of the seating area and the second image shows more of the bar area. The compositions are different, with different walls and objects visible in each image.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different walls and objects visible",
+        "Different compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different camera positions and angles. The first image shows more of the seating area and the second image shows more of the bar area. The compositions are different, with different walls and objects visible in each image."
+      },
+      "image1": "0309.jpg",
+      "image2": "0314.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from different camera positions and angles. The first image focuses on the fireplace and seating area, while the second image highlights the pool table and bar area. Different walls and features are visible in each image, indicating a change in perspective and composition.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different walls and features visible",
+        "Distinct compositions focusing on different parts of the room"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different camera positions and angles. The first image focuses on the fireplace and seating area, while the second image highlights the pool table and bar area. Different walls and features are visible in each image, indicating a change in perspective and composition."
+      },
+      "image1": "0314.jpg",
+      "image2": "0319.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different scenes. The first image features a game room with a pool table and bar area, while the second image shows a fireplace with a seating area. The camera positions and angles are different, and the subjects and compositions are distinct.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Different camera positions and angles",
+        "Distinct compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show entirely different scenes. The first image features a game room with a pool table and bar area, while the second image shows a fireplace with a seating area. The camera positions and angles are different, and the subjects and compositions are distinct."
+      },
+      "image1": "0319.jpg",
+      "image2": "0324.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show different parts of the house. The first image focuses on a fireplace and a small seating area, while the second image shows a living room with sofas and a cabinet. The camera positions and angles are different, and the compositions do not overlap.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Different camera positions and angles",
+        "Distinct compositions with no overlap"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The two images show different parts of the house. The first image focuses on a fireplace and a small seating area, while the second image shows a living room with sofas and a cabinet. The camera positions and angles are different, and the compositions do not overlap."
+      },
+      "image1": "0324.jpg",
+      "image2": "0329.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show the same room but from slightly different camera positions and angles. The first image includes a view of the doorway on the left, while the second image focuses more on the seating area and wall unit. The compositions are slightly different, indicating a change in camera position.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles",
+        "Different compositions with varying elements visible"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show the same room but from slightly different camera positions and angles. The first image includes a view of the doorway on the left, while the second image focuses more on the seating area and wall unit. The compositions are slightly different, indicating a change in camera position."
+      },
+      "image1": "0329.jpg",
+      "image2": "0334.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show different parts of the room with different compositions. The first image focuses on a specific corner with a cabinet and sofa, while the second image shows a wider view including a fireplace and more of the room. The camera positions and angles are significantly different.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different walls and objects visible",
+        "Different composition and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "composition",
+        "explanation": "The two images show different parts of the room with different compositions. The first image focuses on a specific corner with a cabinet and sofa, while the second image shows a wider view including a fireplace and more of the room. The camera positions and angles are significantly different."
+      },
+      "image1": "0334.jpg",
+      "image2": "0339.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different rooms with different furniture and decor. The first image is of a living room with sofas and a fireplace, while the second image is of a bedroom with a bed and different furniture. The camera positions and angles are completely different, showing different subjects and compositions.",
+      "decision_factors": [
+        "Different rooms (living room vs. bedroom)",
+        "Different furniture and decor",
+        "Different camera positions and angles"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show entirely different rooms with different furniture and decor. The first image is of a living room with sofas and a fireplace, while the second image is of a bedroom with a bed and different furniture. The camera positions and angles are completely different, showing different subjects and compositions."
+      },
+      "image1": "0339.jpg",
+      "image2": "0344.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from different camera positions and angles. The first image focuses on the bed with a view of the window and wall art, while the second image includes the door and more of the room's entrance area. The compositions and perspectives are different.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and perspectives",
+        "Different compositions with additional elements visible in the second image"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different camera positions and angles. The first image focuses on the bed with a view of the window and wall art, while the second image includes the door and more of the room's entrance area. The compositions and perspectives are different."
+      },
+      "image1": "0344.jpg",
+      "image2": "0349.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different rooms with different furniture and decor. The camera positions and angles are different, and the compositions do not overlap.",
+      "decision_factors": [
+        "Different rooms are visible in each image",
+        "Different furniture and decor indicate different subjects",
+        "Camera angles and positions are not the same"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show entirely different rooms with different furniture and decor. The camera positions and angles are different, and the compositions do not overlap."
+      },
+      "image1": "0349.jpg",
+      "image2": "0354.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show different parts of the room. The first image focuses on the dining area with chairs and a table, while the second image focuses on the foosball table and a cabinet. The camera positions and angles are different, showing different walls and objects.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different walls and objects visible",
+        "Different compositions and subjects"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "composition",
+        "explanation": "The two images show different parts of the room. The first image focuses on the dining area with chairs and a table, while the second image focuses on the foosball table and a cabinet. The camera positions and angles are different, showing different walls and objects."
+      },
+      "image1": "0354.jpg",
+      "image2": "0359.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different rooms with different furniture and layouts. The first image features a foosball table and a decorative cabinet, while the second image shows a gym area with exercise equipment and a theater room. The camera positions and angles are completely different.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Different camera positions and angles",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show entirely different rooms with different furniture and layouts. The first image features a foosball table and a decorative cabinet, while the second image shows a gym area with exercise equipment and a theater room. The camera positions and angles are completely different."
+      },
+      "image1": "0359.jpg",
+      "image2": "0364.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows a room with exercise equipment and a doorway leading to another room, while the second image shows a home theater with seating and a screen. The camera positions and angles are different, and the subjects and compositions are entirely different.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Different camera positions and angles",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The first image shows a room with exercise equipment and a doorway leading to another room, while the second image shows a home theater with seating and a screen. The camera positions and angles are different, and the subjects and compositions are entirely different."
+      },
+      "image1": "0364.jpg",
+      "image2": "0369.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from different camera positions and angles. The first image shows the screen and seating from the back, while the second image focuses on the seating from the side. Different walls and perspectives are visible in each image.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and perspectives",
+        "Different walls and objects visible"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different camera positions and angles. The first image shows the screen and seating from the back, while the second image focuses on the seating from the side. Different walls and perspectives are visible in each image."
+      },
+      "image1": "0369.jpg",
+      "image2": "0374.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different rooms with different subjects and compositions. One image is of a home theater with seating, and the other is of a bathroom with a vanity and shower. The camera positions and angles are completely different.",
+      "decision_factors": [
+        "Different rooms (home theater vs. bathroom)",
+        "Different subjects and compositions",
+        "Completely different camera positions and angles"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show entirely different rooms with different subjects and compositions. One image is of a home theater with seating, and the other is of a bathroom with a vanity and shower. The camera positions and angles are completely different."
+      },
+      "image1": "0374.jpg",
+      "image2": "0379.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different rooms with different furniture and decor. The camera positions and angles are completely different, and the subjects are not similar.",
+      "decision_factors": [
+        "Different rooms are shown in each image.",
+        "Different furniture and decor are visible.",
+        "Camera positions and angles are not the same."
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show entirely different rooms with different furniture and decor. The camera positions and angles are completely different, and the subjects are not similar."
+      },
+      "image1": "0379.jpg",
+      "image2": "0384.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from different camera positions and angles. The first image focuses on the corner with the desk and chair, while the second image shows a broader view including the doorway and additional furniture. The compositions and subjects are different.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and perspectives",
+        "Different walls and objects visible in each image"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different camera positions and angles. The first image focuses on the corner with the desk and chair, while the second image shows a broader view including the doorway and additional furniture. The compositions and subjects are different."
+      },
+      "image1": "0384.jpg",
+      "image2": "0389.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different scenes. The first image is of an office or study area with a desk and chairs, while the second image shows a hallway or landing area with a staircase and railing. The camera positions and angles are completely different, as are the subjects and compositions.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Different camera positions and angles",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show entirely different scenes. The first image is of an office or study area with a desk and chairs, while the second image shows a hallway or landing area with a staircase and railing. The camera positions and angles are completely different, as are the subjects and compositions."
+      },
+      "image1": "0389.jpg",
+      "image2": "0394.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show a similar scene but from slightly different camera positions and angles. The first image is taken from a position closer to the window, while the second image is taken from a position further back. This results in a different perspective and composition, with the window and chandelier appearing more prominently in the first image.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles",
+        "Different composition and perspective"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show a similar scene but from slightly different camera positions and angles. The first image is taken from a position closer to the window, while the second image is taken from a position further back. This results in a different perspective and composition, with the window and chandelier appearing more prominently in the first image."
+      },
+      "image1": "0394.jpg",
+      "image2": "0399.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows a hallway with a view of a sitting area, while the second image shows a view from above of a living room and kitchen area. The camera positions and angles are different, and the subjects and compositions are entirely different.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different subjects and compositions",
+        "Different rooms and views visible"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The first image shows a hallway with a view of a sitting area, while the second image shows a view from above of a living room and kitchen area. The camera positions and angles are different, and the subjects and compositions are entirely different."
+      },
+      "image1": "0399.jpg",
+      "image2": "0404.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from different positions, as evidenced by the change in perspective and visible elements. The first image shows more of the fireplace and the second image shows more of the dining area. The camera angles are slightly different, leading to a different composition of the room.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles",
+        "Different composition and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different positions, as evidenced by the change in perspective and visible elements. The first image shows more of the fireplace and the second image shows more of the dining area. The camera angles are slightly different, leading to a different composition of the room."
+      },
+      "image1": "0404.jpg",
+      "image2": "0409.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show entirely different scenes. The first image is taken from an elevated position overlooking a living area and kitchen, while the second image shows a hallway with a bookshelf and railing. The camera positions and angles are different, and the subjects and compositions are not similar.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Different camera positions and angles",
+        "No overlapping elements in framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The two images show entirely different scenes. The first image is taken from an elevated position overlooking a living area and kitchen, while the second image shows a hallway with a bookshelf and railing. The camera positions and angles are different, and the subjects and compositions are not similar."
+      },
+      "image1": "0409.jpg",
+      "image2": "0414.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show entirely different rooms with different subjects and compositions. The first image shows a hallway with a railing and bookshelves, while the second image shows a room with seating and a mural. The camera positions and angles are completely different.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Different camera positions and angles",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The two images show entirely different rooms with different subjects and compositions. The first image shows a hallway with a railing and bookshelves, while the second image shows a room with seating and a mural. The camera positions and angles are completely different."
+      },
+      "image1": "0414.jpg",
+      "image2": "0419.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from different positions and angles. The first image shows a wall with a mural, while the second image shows a staircase and railing. The compositions are different, with different walls and features visible in each image.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and perspectives",
+        "Different walls and features visible"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different positions and angles. The first image shows a wall with a mural, while the second image shows a staircase and railing. The compositions are different, with different walls and features visible in each image."
+      },
+      "image1": "0419.jpg",
+      "image2": "0424.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows a wide view of a room with multiple chairs and a desk, while the second image focuses on a close-up of the desk area. The camera positions and angles are different, and the compositions show different parts of the room.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different compositions and subjects",
+        "Different parts of the room are visible"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "composition",
+        "explanation": "The first image shows a wide view of a room with multiple chairs and a desk, while the second image focuses on a close-up of the desk area. The camera positions and angles are different, and the compositions show different parts of the room."
+      },
+      "image1": "0424.jpg",
+      "image2": "0429.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different rooms with different furniture and architectural features. The first image shows a workspace with a desk and railing, while the second image shows an empty room with windows and a ceiling fan. The camera positions and angles are different, and the subjects are not the same.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Different camera positions and angles",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show entirely different rooms with different furniture and architectural features. The first image shows a workspace with a desk and railing, while the second image shows an empty room with windows and a ceiling fan. The camera positions and angles are different, and the subjects are not the same."
+      },
+      "image1": "0429.jpg",
+      "image2": "0434.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different walls and perspectives of the same room. The first image focuses on the windows and a door, while the second image shows a different door and part of the room leading to another area. The camera positions and angles are different, leading to different compositions.",
+      "decision_factors": [
+        "Different walls visible in each image",
+        "Different camera positions and angles",
+        "Different compositions and perspectives"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "composition",
+        "explanation": "The images show different walls and perspectives of the same room. The first image focuses on the windows and a door, while the second image shows a different door and part of the room leading to another area. The camera positions and angles are different, leading to different compositions."
+      },
+      "image1": "0434.jpg",
+      "image2": "0439.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows a bedroom with a focus on the corner and windows, while the second image shows a bathroom with a view into the bedroom. The camera positions and angles are different, and the subjects are different rooms.",
+      "decision_factors": [
+        "Different rooms (bedroom vs. bathroom)",
+        "Different camera positions and angles",
+        "Different subjects and compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The first image shows a bedroom with a focus on the corner and windows, while the second image shows a bathroom with a view into the bedroom. The camera positions and angles are different, and the subjects are different rooms."
+      },
+      "image1": "0439.jpg",
+      "image2": "0444.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows a bathroom with a double sink and a view into an adjacent room, while the second image shows a different part of the bathroom with a toilet and bathtub. The camera positions and angles are different, and the compositions show different subjects.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different subjects and compositions",
+        "Different parts of the bathroom visible"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The first image shows a bathroom with a double sink and a view into an adjacent room, while the second image shows a different part of the bathroom with a toilet and bathtub. The camera positions and angles are different, and the compositions show different subjects."
+      },
+      "image1": "0444.jpg",
+      "image2": "0449.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different rooms with different subjects. One image shows a bathroom with a shower and toilet, while the other shows a room with a window and plants. The camera positions and angles are completely different, as are the compositions.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Different camera positions and angles",
+        "Different compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show entirely different rooms with different subjects. One image shows a bathroom with a shower and toilet, while the other shows a room with a window and plants. The camera positions and angles are completely different, as are the compositions."
+      },
+      "image1": "0449.jpg",
+      "image2": "0454.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different walls and perspectives of the room. The first image focuses on the window and plants, while the second image shows the closet and doorway. The camera positions and angles are different, leading to different compositions.",
+      "decision_factors": [
+        "Different walls visible in each image",
+        "Different camera angles and positions",
+        "Different compositions and subjects"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "composition",
+        "explanation": "The images show different walls and perspectives of the room. The first image focuses on the window and plants, while the second image shows the closet and doorway. The camera positions and angles are different, leading to different compositions."
+      },
+      "image1": "0454.jpg",
+      "image2": "0459.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different rooms with distinct furniture and wall colors. The camera positions and angles are different, and the compositions do not match.",
+      "decision_factors": [
+        "Different rooms are visible in each image.",
+        "Different furniture and decor are present.",
+        "Different wall colors and layouts indicate different subjects."
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show different rooms with distinct furniture and wall colors. The camera positions and angles are different, and the compositions do not match."
+      },
+      "image1": "0459.jpg",
+      "image2": "0464.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show the same room but from slightly different camera positions and angles. The first image focuses more on the bed and window, while the second image includes more of the dresser and TV. The composition and framing differ, indicating different shots.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles",
+        "Different composition and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show the same room but from slightly different camera positions and angles. The first image focuses more on the bed and window, while the second image includes more of the dresser and TV. The composition and framing differ, indicating different shots."
+      },
+      "image1": "0464.jpg",
+      "image2": "0469.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different rooms with different subjects and compositions. One image is of a bedroom, and the other is of a bathroom. The camera positions and angles are completely different, showing different walls and objects.",
+      "decision_factors": [
+        "Different rooms (bedroom vs bathroom)",
+        "Different camera positions and angles",
+        "Different subjects and compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show entirely different rooms with different subjects and compositions. One image is of a bedroom, and the other is of a bathroom. The camera positions and angles are completely different, showing different walls and objects."
+      },
+      "image1": "0469.jpg",
+      "image2": "0474.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different rooms. The first image is of a bathroom, while the second image is of a large living space or attic room. The subjects, camera positions, angles, and compositions are all different.",
+      "decision_factors": [
+        "Different rooms (bathroom vs. living space)",
+        "Different camera positions and angles",
+        "Different subjects and compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show entirely different rooms. The first image is of a bathroom, while the second image is of a large living space or attic room. The subjects, camera positions, angles, and compositions are all different."
+      },
+      "image1": "0474.jpg",
+      "image2": "0479.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from different positions and angles. The first image shows the room from one end, focusing on the far window and couch. The second image is taken from the opposite end, showing the entrance and different walls. The compositions are different, with distinct perspectives and framing.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and perspectives",
+        "Different walls and features visible in each image"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different positions and angles. The first image shows the room from one end, focusing on the far window and couch. The second image is taken from the opposite end, showing the entrance and different walls. The compositions are different, with distinct perspectives and framing."
+      },
+      "image1": "0479.jpg",
+      "image2": "0484.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different rooms with different subjects. One image is of a living area, and the other is of a closet. The camera positions and angles are completely different, as are the compositions.",
+      "decision_factors": [
+        "Different rooms and subjects",
+        "Different camera positions and angles",
+        "Different compositions"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The images show entirely different rooms with different subjects. One image is of a living area, and the other is of a closet. The camera positions and angles are completely different, as are the compositions."
+      },
+      "image1": "0484.jpg",
+      "image2": "0489.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows an interior closet with shelves and clothing, while the second image shows an outdoor patio with a fireplace and chairs. These are entirely different scenes with different subjects, compositions, and camera positions.",
+      "decision_factors": [
+        "Different subjects: interior closet vs. outdoor patio",
+        "Different camera positions and angles",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The first image shows an interior closet with shelves and clothing, while the second image shows an outdoor patio with a fireplace and chairs. These are entirely different scenes with different subjects, compositions, and camera positions."
+      },
+      "image1": "0489.jpg",
+      "image2": "0494.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images are taken from different camera positions and angles. The first image shows a wider view of the outdoor area with chairs and a fire pit, while the second image focuses on the stone structure and sink. Different parts of the scene are visible, indicating different compositions.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different compositions and framing",
+        "Different parts of the scene are visible"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different camera positions and angles. The first image shows a wider view of the outdoor area with chairs and a fire pit, while the second image focuses on the stone structure and sink. Different parts of the scene are visible, indicating different compositions."
+      },
+      "image1": "0494.jpg",
+      "image2": "0499.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show different parts of the outdoor area. The first image focuses on a stone structure with a sink and grill, while the second image shows a seating area with a fire pit and the house exterior. The camera positions and angles are different, and the compositions do not overlap.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different subjects and compositions",
+        "Distinct elements visible in each image"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The two images show different parts of the outdoor area. The first image focuses on a stone structure with a sink and grill, while the second image shows a seating area with a fire pit and the house exterior. The camera positions and angles are different, and the compositions do not overlap."
+      },
+      "image1": "0499.jpg",
+      "image2": "0504.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different perspectives of the house exterior. The first image focuses on a close-up of the patio area with chairs and a fire pit, while the second image shows a wider view of the house exterior, including the patio and surrounding yard. The camera positions and angles are significantly different, and the compositions vary greatly.",
+      "decision_factors": [
+        "Different camera positions and angles",
+        "Different compositions and subjects",
+        "Different elements visible in each image"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images show different perspectives of the house exterior. The first image focuses on a close-up of the patio area with chairs and a fire pit, while the second image shows a wider view of the house exterior, including the patio and surrounding yard. The camera positions and angles are significantly different, and the compositions vary greatly."
+      },
+      "image1": "0504.jpg",
+      "image2": "0509.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images are taken from different camera positions and angles, showing different sides of the house. The composition and framing are different, with distinct elements visible in each image.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and perspectives",
+        "Different parts of the house visible"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different camera positions and angles, showing different sides of the house. The composition and framing are different, with distinct elements visible in each image."
+      },
+      "image1": "0509.jpg",
+      "image2": "0514.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show the same house but from slightly different positions and angles. The first image is taken from a more leftward position, showing more of the left side of the house and the bush. The second image is more centered, showing more of the stone structure and patio area. These differences in position and composition indicate that both images should be kept.",
+      "decision_factors": [
+        "Different camera positions",
+        "Slightly different angles",
+        "Different elements emphasized in each image"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "slightly_different",
+        "subject": "similar",
+        "composition": "slightly_different",
+        "main_difference": "position",
+        "explanation": "The images show the same house but from slightly different positions and angles. The first image is taken from a more leftward position, showing more of the left side of the house and the bush. The second image is more centered, showing more of the stone structure and patio area. These differences in position and composition indicate that both images should be kept."
+      },
+      "image1": "0514.jpg",
+      "image2": "0519.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The first image shows the exterior of a house, while the second image shows a wooded area with trees and a bench. The subjects and compositions are entirely different, indicating different camera positions and angles.",
+      "decision_factors": [
+        "Different subjects: house exterior vs. wooded area",
+        "Different compositions and framing",
+        "Different camera positions and angles"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The first image shows the exterior of a house, while the second image shows a wooded area with trees and a bench. The subjects and compositions are entirely different, indicating different camera positions and angles."
+      },
+      "image1": "0519.jpg",
+      "image2": "0524.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images are taken from different camera positions and angles. The first image shows a wider view of the yard with more trees and a bench, while the second image focuses more on the pergola and swing. The compositions are different, with different elements emphasized in each image.",
+      "decision_factors": [
+        "Different camera positions",
+        "Different angles and perspectives",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "similar",
+        "composition": "different",
+        "main_difference": "position",
+        "explanation": "The images are taken from different camera positions and angles. The first image shows a wider view of the yard with more trees and a bench, while the second image focuses more on the pergola and swing. The compositions are different, with different elements emphasized in each image."
+      },
+      "image1": "0524.jpg",
+      "image2": "0529.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The two images show entirely different scenes. The first image is of a wooded area with a swing and bench, while the second image shows the exterior of a house with a driveway. The camera positions and angles are completely different, and the subjects and compositions do not overlap.",
+      "decision_factors": [
+        "Different subjects: wooded area vs. house exterior",
+        "Different camera positions and angles",
+        "Different compositions and framing"
+      ],
+      "reasoning_structured": {
+        "camera_position": "different",
+        "angle": "very_different",
+        "subject": "different",
+        "composition": "different",
+        "main_difference": "subject",
+        "explanation": "The two images show entirely different scenes. The first image is of a wooded area with a swing and bench, while the second image shows the exterior of a house with a driveway. The camera positions and angles are completely different, and the subjects and compositions do not overlap."
+      },
+      "image1": "0529.jpg",
+      "image2": "0534.jpg"
+    }
+  ],
+  "metrics": {
+    "true_positives": 0,
+    "false_positives": 0,
+    "false_negatives": 4,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1_score": 0.0,
+    "tp_images": [],
+    "fp_images": [],
+    "fn_images": [
+      "0074_duplicate.jpg",
+      "0099_duplicate.jpg",
+      "0104_duplicate.jpg",
+      "0224_duplicate.jpg"
+    ]
+  }
+}
