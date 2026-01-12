@@ -1,0 +1,482 @@
+{
+  "folder": "test_1",
+  "total_images": 33,
+  "total_pairs": 32,
+  "ground_truth_drops": 3,
+  "images_to_drop": [
+    {
+      "image": "044_duplicate.jpg",
+      "next_image": "049.jpg",
+      "confidence": 0.95,
+      "reasoning": "The images show the exact same scene with identical composition, subject, framing, and perspective. The only noticeable differences are in exposure and brightness, which are consistent with one being an HDR version and the other an SDR version.",
+      "is_ground_truth": true
+    },
+    {
+      "image": "079.jpg",
+      "next_image": "084.jpg",
+      "confidence": 0.95,
+      "reasoning": "The images show the exact same kitchen scene with identical composition, subject, framing, and perspective. The only noticeable differences are in exposure and brightness, suggesting one might be an HDR version.",
+      "is_ground_truth": false
+    },
+    {
+      "image": "149_duplicate.jpg",
+      "next_image": "154.jpg",
+      "confidence": 0.95,
+      "reasoning": "The images show the exact same scene with identical subject, framing, and perspective. The only noticeable differences are in the exposure and brightness, suggesting one might be an HDR version.",
+      "is_ground_truth": true
+    }
+  ],
+  "images_to_keep": [
+    {
+      "image": "004.jpg",
+      "next_image": "009.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "009.jpg",
+      "next_image": "014.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "014.jpg",
+      "next_image": "019.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "019.jpg",
+      "next_image": "024.jpg",
+      "confidence": 0.9,
+      "is_ground_truth": true
+    },
+    {
+      "image": "024.jpg",
+      "next_image": "029.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "029.jpg",
+      "next_image": "034.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "034.jpg",
+      "next_image": "039.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "039.jpg",
+      "next_image": "044_duplicate.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "049.jpg",
+      "next_image": "054.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "054.jpg",
+      "next_image": "059.jpg",
+      "confidence": 0.9,
+      "is_ground_truth": true
+    },
+    {
+      "image": "059.jpg",
+      "next_image": "064.jpg",
+      "confidence": 0.9,
+      "is_ground_truth": true
+    },
+    {
+      "image": "064.jpg",
+      "next_image": "069.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "069.jpg",
+      "next_image": "074.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "074.jpg",
+      "next_image": "079.jpg",
+      "confidence": 0.9,
+      "is_ground_truth": true
+    },
+    {
+      "image": "084.jpg",
+      "next_image": "089.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "089.jpg",
+      "next_image": "094.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "094.jpg",
+      "next_image": "099.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "099.jpg",
+      "next_image": "104.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "104.jpg",
+      "next_image": "109.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "109.jpg",
+      "next_image": "114.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "114.jpg",
+      "next_image": "119.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "119.jpg",
+      "next_image": "124.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "124.jpg",
+      "next_image": "129.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "129.jpg",
+      "next_image": "134.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "134.jpg",
+      "next_image": "139.jpg",
+      "confidence": 0.9,
+      "is_ground_truth": true
+    },
+    {
+      "image": "139.jpg",
+      "next_image": "144.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "144.jpg",
+      "next_image": "149_duplicate.jpg",
+      "confidence": 0.95,
+      "is_ground_truth": true
+    },
+    {
+      "image": "154.jpg",
+      "next_image": "159_duplicate.jpg",
+      "confidence": 1.0,
+      "is_ground_truth": true
+    },
+    {
+      "image": "159_duplicate.jpg",
+      "next_image": "164.jpg",
+      "confidence": 0.9,
+      "is_ground_truth": false
+    }
+  ],
+  "errors": [],
+  "all_results": [
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show different perspectives and compositions of the same house. The first image captures a wider view including the surrounding area, while the second image focuses on the patio area. The framing and angles are different.",
+      "differences_noted": "Different perspectives, framing, and focus on different parts of the house.",
+      "image1": "004.jpg",
+      "image2": "009.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different parts of the same building. The first image shows a patio area with a table and chairs, while the second image shows a driveway and garage. The perspectives and compositions are different.",
+      "differences_noted": "Different scenes and perspectives; one shows a patio, the other a driveway.",
+      "image1": "009.jpg",
+      "image2": "014.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different scenes. One is an exterior shot of a house, and the other is an interior shot of a living room. They do not share the same subject, framing, or perspective.",
+      "differences_noted": "Different scenes (exterior vs. interior), different subjects, different lighting conditions.",
+      "image1": "014.jpg",
+      "image2": "019.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.9,
+      "reasoning": "The images show the same room but from different angles. The first image is taken from a corner showing the fireplace, while the second image is taken from a different corner showing more of the sofa and less of the fireplace. The perspective and framing are not identical.",
+      "differences_noted": "Different camera angles and perspectives.",
+      "image1": "019.jpg",
+      "image2": "024.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show different compositions and perspectives of the same room. The first image captures a wider view including the sofa and chairs, while the second image focuses on the fireplace and TV area. The framing and angles are different, indicating they are not duplicates.",
+      "differences_noted": "Different perspectives, framing, and composition.",
+      "image1": "024.jpg",
+      "image2": "029.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show different parts of a room. The first image focuses on a TV and an orange chair, while the second image shows a different seating area and part of the kitchen. The perspectives and compositions are different.",
+      "differences_noted": "Different subjects and compositions; different parts of the room are visible.",
+      "image1": "029.jpg",
+      "image2": "034.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different scenes within the same house. The first image focuses on a living room area with a fireplace, while the second image shows a dining area with a table and chairs. The perspectives and compositions are different.",
+      "differences_noted": "Different scenes and compositions; one shows a living room, the other a dining area.",
+      "image1": "034.jpg",
+      "image2": "039.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show different parts of the same room but from different angles and perspectives. The first image focuses on the dining area and kitchen, while the second image shows the dining area and living room. The compositions and subjects are not identical.",
+      "differences_noted": "Different perspectives and angles, different parts of the room are visible.",
+      "image1": "039.jpg",
+      "image2": "044_duplicate.jpg"
+    },
+    {
+      "is_duplicate": true,
+      "confidence": 0.95,
+      "reasoning": "The images show the exact same scene with identical composition, subject, framing, and perspective. The only noticeable differences are in exposure and brightness, which are consistent with one being an HDR version and the other an SDR version.",
+      "differences_noted": "Exposure and brightness differences.",
+      "image1": "044_duplicate.jpg",
+      "image2": "049.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different scenes and rooms. The first image is of a living room and dining area, while the second image is of a kitchen. The subjects, framing, and perspectives are different.",
+      "differences_noted": "Different rooms, furniture, and decor.",
+      "image1": "049.jpg",
+      "image2": "054.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.9,
+      "reasoning": "The images show the same kitchen but from different angles and perspectives. The first image includes a hallway and a mirror, while the second focuses solely on the kitchen area. The framing and composition differ significantly.",
+      "differences_noted": "Different camera angles and perspectives; first image includes hallway and mirror, second image focuses on kitchen.",
+      "image1": "054.jpg",
+      "image2": "059.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.9,
+      "reasoning": "The images show the same kitchen but from different angles and perspectives. The first image is taken from a position facing the sink and countertop, while the second image is taken from a position facing the opposite direction, showing more of the entrance area. The subject and framing are not identical.",
+      "differences_noted": "Different camera angles and perspectives.",
+      "image1": "059.jpg",
+      "image2": "064.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different scenes and perspectives. The first image focuses on a kitchen area, while the second image shows a living room and dining area. The framing and subjects are different.",
+      "differences_noted": "Different rooms and perspectives; first image is of a kitchen, second image includes a living room and dining area.",
+      "image1": "064.jpg",
+      "image2": "069.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different parts of the same room. The first image focuses on the living and dining area, while the second image focuses on the kitchen. The perspectives and subjects are different.",
+      "differences_noted": "Different scenes and perspectives; one shows the living/dining area, the other shows the kitchen.",
+      "image1": "069.jpg",
+      "image2": "074.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.9,
+      "reasoning": "The images show different perspectives of the same kitchen. The first image focuses on the sink area, while the second image focuses on the stove and refrigerator. The framing and angles are different, indicating they are not duplicates.",
+      "differences_noted": "Different perspectives and angles; first image shows the sink, second image shows the refrigerator.",
+      "image1": "074.jpg",
+      "image2": "079.jpg"
+    },
+    {
+      "is_duplicate": true,
+      "confidence": 0.95,
+      "reasoning": "The images show the exact same kitchen scene with identical composition, subject, framing, and perspective. The only noticeable differences are in exposure and brightness, suggesting one might be an HDR version.",
+      "differences_noted": "Exposure and brightness differences.",
+      "image1": "079.jpg",
+      "image2": "084.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show different scenes and perspectives. The first image focuses on a kitchen area with a refrigerator and a 'Chef Wanted' sign, while the second image shows a view from the kitchen into a dining and living area. The framing and subjects are different.",
+      "differences_noted": "Different perspectives, subjects, and framing.",
+      "image1": "084.jpg",
+      "image2": "089.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different scenes. One is a kitchen and dining area, and the other is a laundry room. The subjects, framing, and perspectives are different.",
+      "differences_noted": "Different rooms and subjects; one is a kitchen, the other is a laundry room.",
+      "image1": "089.jpg",
+      "image2": "094.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show entirely different scenes. One is a laundry room with appliances, and the other is an empty room with a window. The subjects, framing, and perspectives are not identical.",
+      "differences_noted": "Different rooms, subjects, and compositions.",
+      "image1": "094.jpg",
+      "image2": "099.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show different perspectives of the same room. The first image focuses on a window and a corner of the room, while the second image shows a different wall with doors and a lamp. The framing and composition are not identical.",
+      "differences_noted": "Different perspectives, framing, and visible elements (e.g., doors and lamp in the second image).",
+      "image1": "099.jpg",
+      "image2": "104.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show different perspectives of the same room. The first image focuses on the corner with the door, while the second image focuses on the window. The framing and angles are different.",
+      "differences_noted": "Different perspectives and angles; one image shows a door, the other focuses on the window.",
+      "image1": "104.jpg",
+      "image2": "109.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different scenes: one is a living room and the other is a bathroom. They have different subjects, compositions, and perspectives.",
+      "differences_noted": "Different rooms, furniture, and fixtures.",
+      "image1": "109.jpg",
+      "image2": "114.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different scenes with different perspectives and elements. The first image shows a bathroom with a shower, while the second image shows a bathroom with a view into an adjacent room.",
+      "differences_noted": "Different room views, perspectives, and elements such as the shower and adjacent room.",
+      "image1": "114.jpg",
+      "image2": "119.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different parts of a bathroom. The first image shows a sink and mirror, while the second image shows a shower. The scenes, subjects, and perspectives are different.",
+      "differences_noted": "Different parts of the bathroom are shown; one image has a sink and mirror, the other has a shower.",
+      "image1": "119.jpg",
+      "image2": "124.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different scenes. The first image is of a bathroom with a shower, while the second image is of a closet with shelves. The subjects, framing, and perspectives are different.",
+      "differences_noted": "Different scenes and subjects; one is a bathroom, the other is a closet.",
+      "image1": "124.jpg",
+      "image2": "129.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different scenes. One is of a closet with wire shelving, and the other is of a room with windows and a plant. The subjects, framing, and perspectives are different.",
+      "differences_noted": "Different scenes, subjects, and compositions.",
+      "image1": "129.jpg",
+      "image2": "134.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.9,
+      "reasoning": "The images show different perspectives of the same room. The first image focuses on the corner with windows, while the second image shows the opposite wall with doors. The subject, framing, and perspective are not identical.",
+      "differences_noted": "Different angles and compositions; one shows windows, the other shows doors.",
+      "image1": "134.jpg",
+      "image2": "139.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different scenes: one is a bedroom and the other is a bathroom. They have different subjects, compositions, and perspectives.",
+      "differences_noted": "Different rooms, subjects, and compositions.",
+      "image1": "139.jpg",
+      "image2": "144.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.95,
+      "reasoning": "The images show different parts of a bathroom. The first image focuses on the sink area with a towel rack and toilet visible, while the second image shows a different angle with a view of the door and hallway. The perspectives and compositions are different.",
+      "differences_noted": "Different angles, different parts of the bathroom visible, different lighting and exposure.",
+      "image1": "144.jpg",
+      "image2": "149_duplicate.jpg"
+    },
+    {
+      "is_duplicate": true,
+      "confidence": 0.95,
+      "reasoning": "The images show the exact same scene with identical subject, framing, and perspective. The only noticeable differences are in the exposure and brightness, suggesting one might be an HDR version.",
+      "differences_noted": "Exposure and brightness differences.",
+      "image1": "149_duplicate.jpg",
+      "image2": "154.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 1.0,
+      "reasoning": "The images show different scenes within a bathroom. The first image is of a sink area with a mirror, while the second image is of a shower area. They have different subjects and compositions.",
+      "differences_noted": "Different scenes: one shows a sink and mirror, the other shows a shower.",
+      "image1": "154.jpg",
+      "image2": "159_duplicate.jpg"
+    },
+    {
+      "is_duplicate": false,
+      "confidence": 0.9,
+      "reasoning": "The images show the same bathroom scene but from slightly different angles and perspectives. The first image is more zoomed in and taken from a lower angle, while the second image is more zoomed out and taken from a higher angle. These differences in framing and perspective indicate they are not duplicates.",
+      "differences_noted": "Different camera angles and framing.",
+      "image1": "159_duplicate.jpg",
+      "image2": "164.jpg"
+    }
+  ],
+  "metrics": {
+    "true_positives": 2,
+    "false_positives": 1,
+    "false_negatives": 1,
+    "precision": 0.6666666666666666,
+    "recall": 0.6666666666666666,
+    "f1_score": 0.6666666666666666,
+    "tp_images": [
+      "044_duplicate.jpg",
+      "149_duplicate.jpg"
+    ],
+    "fp_images": [
+      "079.jpg"
+    ],
+    "fn_images": [
+      "159_duplicate.jpg"
+    ]
+  }
+}

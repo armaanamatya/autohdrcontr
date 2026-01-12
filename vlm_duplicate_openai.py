@@ -32,26 +32,83 @@ def check_duplicates_with_gpt4v(image1_path, image2_path, api_key=None):
     base64_image1 = encode_image(image1_path)
     base64_image2 = encode_image(image2_path)
 
-    prompt = """You are analyzing two photographs to determine if they are duplicates - specifically if they show the exact same scene but one might be an HDR (High Dynamic Range) version and the other an SDR (Standard Dynamic Range) version.
+    prompt = """You are analyzing real estate photographs to find HDR/exposure bracket duplicates. These are photos taken from the SAME spot with different camera settings (exposure, HDR processing).
 
-Two images are considered DUPLICATES if:
-1. They show the exact same scene/composition
-2. They appear to be taken at the same moment (or near-identical moments in a burst)
-3. The subject, framing, and perspective are identical
-4. The only differences might be in exposure, dynamic range, brightness, or color processing
+## YOUR GOAL
+Find photos that are essentially the SAME SHOT with different exposure/processing. Real estate photographers often take multiple exposures to merge into HDR - we want to KEEP only one of these.
 
-Two images are NOT duplicates if:
-- They show different scenes or subjects
-- They have different camera angles or framing
-- They were taken at noticeably different times
-- They show motion or change in the scene
+## MARK AS DUPLICATE IF:
+- The images show the SAME SCENE from approximately the SAME POSITION
+- The main difference is LIGHTING, EXPOSURE, HDR PROCESSING, or BRIGHTNESS
+- Minor camera shake or slight repositioning (a few inches) is OK - still a DUPLICATE
+- One looks brighter/darker than the other but shows the same view = DUPLICATE
+- Same room, same walls visible, same objects in frame = likely DUPLICATE
 
-Analyze these two images and respond in JSON format:
+## MARK AS DIFFERENT (KEEP BOTH) IF:
+- Camera SIGNIFICANTLY moved (different corner of room, different side of house)
+- Showing DIFFERENT WALLS or DIFFERENT PARTS of the room
+- Substantially DIFFERENT ANGLE (more than ~30 degrees)
+- Different ROOMS entirely
+- Clearly DIFFERENT COMPOSITIONS showing different content
+
+## KEY INSIGHT FOR HDR DETECTION
+HDR/exposure bracket pairs often have:
+- One image darker, one brighter
+- Same furniture/objects in same positions
+- Same walls visible
+- Slight color/contrast differences
+- Windows may look very different (blown out vs detailed)
+
+These are DUPLICATES - the photographer intended to merge them.
+
+## FEW-SHOT EXAMPLES
+
+Example 1 - DUPLICATE (HDR pair):
+Image A: Kitchen, normal exposure, windows slightly overexposed
+Image B: Same kitchen, darker exposure, window details visible
+→ DUPLICATE: Same position, same framing, exposure bracket pair
+
+Example 2 - DUPLICATE (slight movement OK):
+Image A: Living room shot
+Image B: Same living room, camera moved 6 inches, slightly brighter
+→ DUPLICATE: Essentially same shot with minor repositioning
+
+Example 3 - NOT DUPLICATE:
+Image A: Bedroom from doorway
+Image B: Same bedroom from window side
+→ DIFFERENT: Camera in completely different position
+
+Example 4 - DUPLICATE (processing difference):
+Image A: Exterior house, flat colors
+Image B: Same exterior, enhanced HDR, vivid colors
+→ DUPLICATE: Same shot, different post-processing
+
+Example 5 - NOT DUPLICATE:
+Image A: Kitchen facing stove
+Image B: Kitchen facing sink
+→ DIFFERENT: Different walls visible, different view
+
+## BE GENEROUS WITH DUPLICATES
+If two images look like they could be from the same photo session, same position, and the main difference is lighting/processing - mark as DUPLICATE.
+
+Photographers don't need 3 shots of the same view with different exposures.
+
+## OUTPUT FORMAT (JSON)
+
 {
     "is_duplicate": true/false,
     "confidence": 0.0-1.0,
-    "reasoning": "brief explanation of your decision",
-    "differences_noted": "any visible differences (exposure, brightness, etc.)"
+    "reasoning": {
+        "camera_position": "same" | "different" | "uncertain",
+        "angle": "same" | "slightly_different" | "very_different",
+        "subject": "identical" | "similar" | "different",
+        "composition": "identical" | "slightly_different" | "different",
+        "main_difference": "lighting_only" | "exposure_only" | "angle" | "position" | "subject" | "composition",
+        "explanation": "Detailed explanation of your decision"
+    },
+    "decision_factors": [
+        "List the key factors that led to this decision"
+    ]
 }"""
 
     response = client.chat.completions.create(
@@ -78,7 +135,7 @@ Analyze these two images and respond in JSON format:
                 ]
             }
         ],
-        max_tokens=500,
+        max_tokens=800,  # Increased for more detailed reasoning
         temperature=0.1  # Low temperature for more consistent results
     )
 
@@ -94,6 +151,17 @@ Analyze these two images and respond in JSON format:
             result_text = result_text.split("```")[1].split("```")[0].strip()
 
         result = json.loads(result_text)
+        
+        # Handle new structured reasoning format while maintaining backward compatibility
+        if isinstance(result.get('reasoning'), dict):
+            # New structured format - extract explanation for backward compatibility
+            reasoning_dict = result['reasoning']
+            explanation = reasoning_dict.get('explanation', str(reasoning_dict))
+            # Keep both structured and simple reasoning
+            result['reasoning'] = explanation
+            result['reasoning_structured'] = reasoning_dict
+        # If reasoning is already a string, keep it as is
+        
     except json.JSONDecodeError:
         # Fallback if JSON parsing fails
         result = {
