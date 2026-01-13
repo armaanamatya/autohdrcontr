@@ -1,0 +1,3825 @@
+{
+  "test_1": {
+    "folder": "test_1",
+    "total_images": 33,
+    "total_comparisons": 32,
+    "compare_distance": 1,
+    "comparisons": [
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the property. Image A shows a wider view of the house and surrounding area, while Image B focuses on a patio area with furniture.",
+        "image_a": "004.jpg",
+        "image_b": "009.jpg",
+        "index_a": 0,
+        "index_b": 1
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the property with distinct compositions and angles.",
+        "image_a": "009.jpg",
+        "image_b": "014.jpg",
+        "index_a": 1,
+        "index_b": 2
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different scenes: one is an exterior shot of a house, and the other is an interior shot of a living room.",
+        "image_a": "014.jpg",
+        "image_b": "019.jpg",
+        "index_a": 2,
+        "index_b": 3
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A shows more of the left side, including a door, while Image B focuses more on the right side, including a window and wall decor.",
+        "image_a": "019.jpg",
+        "image_b": "024.jpg",
+        "index_a": 3,
+        "index_b": 4
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A shows more of the seating area, while Image B focuses on the fireplace and TV area.",
+        "image_a": "024.jpg",
+        "image_b": "029.jpg",
+        "index_a": 4,
+        "index_b": 5
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses on the fireplace and TV area, while Image B shows a wider view including additional furniture and the hallway.",
+        "image_a": "029.jpg",
+        "image_b": "034.jpg",
+        "index_a": 5,
+        "index_b": 6
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the house with distinct furniture and room layouts. The camera positions and angles are different.",
+        "image_a": "034.jpg",
+        "image_b": "039.jpg",
+        "index_a": 6,
+        "index_b": 7
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses on the dining area and kitchen, while Image B shows the dining area and living room.",
+        "image_a": "039.jpg",
+        "image_b": "044_duplicate.jpg",
+        "index_a": 7,
+        "index_b": 8
+      },
+      {
+        "is_duplicate": true,
+        "confidence": "high",
+        "reason": "Both images are taken from the same camera position and angle, showing the same scene composition with only minor differences in brightness and contrast.",
+        "image_a": "044_duplicate.jpg",
+        "image_b": "049.jpg",
+        "index_a": 8,
+        "index_b": 9
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different rooms with distinct features and layouts. Image A shows a dining and living area, while Image B shows a kitchen and hallway.",
+        "image_a": "049.jpg",
+        "image_b": "054.jpg",
+        "index_a": 9,
+        "index_b": 10
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the kitchen and hallway. Image A includes a view of the hallway and mirror, while Image B focuses more on the kitchen area.",
+        "image_a": "054.jpg",
+        "image_b": "059.jpg",
+        "index_a": 10,
+        "index_b": 11
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the kitchen. Image A shows more of the left side and sink area, while Image B shows more of the right side and entrance.",
+        "image_a": "059.jpg",
+        "image_b": "064.jpg",
+        "index_a": 11,
+        "index_b": 12
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the house. Image A focuses on the kitchen area, while Image B shows a dining and living area. The camera positions and angles are different.",
+        "image_a": "064.jpg",
+        "image_b": "069.jpg",
+        "index_a": 12,
+        "index_b": 13
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "Images A and B show different parts of the house. Image A shows a dining and living area, while Image B focuses on the kitchen. The camera positions and angles are different.",
+        "image_a": "069.jpg",
+        "image_b": "074.jpg",
+        "index_a": 13,
+        "index_b": 14
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the kitchen. Image A shows a wider view including the sink area, while Image B focuses more on the appliances and the right side of the kitchen.",
+        "image_a": "074.jpg",
+        "image_b": "079.jpg",
+        "index_a": 14,
+        "index_b": 15
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed slightly, showing different perspectives of the kitchen. Image A shows more of the left side, while Image B shows more of the right side.",
+        "image_a": "079.jpg",
+        "image_b": "084.jpg",
+        "index_a": 15,
+        "index_b": 16
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles and show different parts of the kitchen and adjacent areas. Image A focuses on the kitchen and a wall, while Image B shows the kitchen and extends into the dining area.",
+        "image_a": "084.jpg",
+        "image_b": "089.jpg",
+        "index_a": 16,
+        "index_b": 17
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different rooms entirely; one is a kitchen and the other is a laundry room.",
+        "image_a": "089.jpg",
+        "image_b": "094.jpg",
+        "index_a": 17,
+        "index_b": 18
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms; one is a laundry area and the other is an empty room with a window.",
+        "image_a": "094.jpg",
+        "image_b": "099.jpg",
+        "index_a": 18,
+        "index_b": 19
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles and show different parts of the room. Image A focuses on the window and corner, while Image B shows the hallway and additional furniture.",
+        "image_a": "099.jpg",
+        "image_b": "104.jpg",
+        "index_a": 19,
+        "index_b": 20
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A includes a view of the door and hallway, while Image B focuses more on the window and corner of the room.",
+        "image_a": "104.jpg",
+        "image_b": "109.jpg",
+        "index_a": 20,
+        "index_b": 21
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms; one is a bedroom or living area, and the other is a bathroom.",
+        "image_a": "109.jpg",
+        "image_b": "114.jpg",
+        "index_a": 21,
+        "index_b": 22
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different angles and parts of the bathroom. Image A focuses on the sink and shower area, while Image B shows the sink and an open door leading to another room.",
+        "image_a": "114.jpg",
+        "image_b": "119.jpg",
+        "index_a": 22,
+        "index_b": 23
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the bathroom. Image A focuses on the sink and mirror area, while Image B shows the shower area. The camera positions and angles are different.",
+        "image_a": "119.jpg",
+        "image_b": "124.jpg",
+        "index_a": 23,
+        "index_b": 24
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms; one is a bathroom with a shower, and the other is a closet with shelving.",
+        "image_a": "124.jpg",
+        "image_b": "129.jpg",
+        "index_a": 24,
+        "index_b": 25
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms; one is a closet and the other is a bedroom.",
+        "image_a": "129.jpg",
+        "image_b": "134.jpg",
+        "index_a": 25,
+        "index_b": 26
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses on the corner with windows, while Image B shows the closet and doorway.",
+        "image_a": "134.jpg",
+        "image_b": "139.jpg",
+        "index_a": 26,
+        "index_b": 27
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different rooms entirely; one is a bedroom and the other is a bathroom.",
+        "image_a": "139.jpg",
+        "image_b": "144.jpg",
+        "index_a": 27,
+        "index_b": 28
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles, showing different parts of the bathroom. Image A focuses on the shower area, while Image B shows the sink and doorway.",
+        "image_a": "144.jpg",
+        "image_b": "149_duplicate.jpg",
+        "index_a": 28,
+        "index_b": 29
+      },
+      {
+        "is_duplicate": true,
+        "confidence": "high",
+        "reason": "The images are taken from the same camera position and angle, showing the same scene composition with only minor differences in brightness and contrast.",
+        "image_a": "149_duplicate.jpg",
+        "image_b": "154.jpg",
+        "index_a": 29,
+        "index_b": 30
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "Images A and B show different parts of a bathroom. Image A shows a sink and mirror, while Image B shows a bathtub and shower.",
+        "image_a": "154.jpg",
+        "image_b": "159_duplicate.jpg",
+        "index_a": 30,
+        "index_b": 31
+      },
+      {
+        "is_duplicate": true,
+        "confidence": "high",
+        "reason": "The images show the same bathroom scene with the same camera position and angle. The only noticeable difference is in brightness and contrast, indicating they are duplicates.",
+        "image_a": "159_duplicate.jpg",
+        "image_b": "164.jpg",
+        "index_a": 31,
+        "index_b": 32
+      }
+    ],
+    "duplicate_pairs": [
+      [
+        "044_duplicate.jpg",
+        "049.jpg"
+      ],
+      [
+        "149_duplicate.jpg",
+        "154.jpg"
+      ],
+      [
+        "159_duplicate.jpg",
+        "164.jpg"
+      ]
+    ],
+    "duplicate_chains": [
+      [
+        "044_duplicate.jpg",
+        "049.jpg"
+      ],
+      [
+        "149_duplicate.jpg",
+        "154.jpg"
+      ],
+      [
+        "159_duplicate.jpg",
+        "164.jpg"
+      ]
+    ],
+    "images_to_remove": [
+      "149_duplicate.jpg",
+      "044_duplicate.jpg",
+      "159_duplicate.jpg"
+    ],
+    "images_to_keep": [
+      "004.jpg",
+      "009.jpg",
+      "014.jpg",
+      "019.jpg",
+      "024.jpg",
+      "029.jpg",
+      "034.jpg",
+      "039.jpg",
+      "049.jpg",
+      "054.jpg",
+      "059.jpg",
+      "064.jpg",
+      "069.jpg",
+      "074.jpg",
+      "079.jpg",
+      "084.jpg",
+      "089.jpg",
+      "094.jpg",
+      "099.jpg",
+      "104.jpg",
+      "109.jpg",
+      "114.jpg",
+      "119.jpg",
+      "124.jpg",
+      "129.jpg",
+      "134.jpg",
+      "139.jpg",
+      "144.jpg",
+      "154.jpg",
+      "164.jpg"
+    ],
+    "groundtruth": [
+      "044_duplicate.jpg",
+      "149_duplicate.jpg",
+      "159_duplicate.jpg"
+    ],
+    "metrics": {
+      "true_positives": 3,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "pairs_found": 3,
+      "pair_recall": 1.0,
+      "predicted_duplicates": [
+        "149_duplicate.jpg",
+        "044_duplicate.jpg",
+        "159_duplicate.jpg"
+      ],
+      "actual_duplicates": [
+        "149_duplicate.jpg",
+        "044_duplicate.jpg",
+        "159_duplicate.jpg"
+      ],
+      "correctly_found": [
+        "149_duplicate.jpg",
+        "044_duplicate.jpg",
+        "159_duplicate.jpg"
+      ],
+      "missed": [],
+      "false_alarms": []
+    }
+  },
+  "test_2": {
+    "folder": "test_2",
+    "total_images": 107,
+    "total_comparisons": 106,
+    "compare_distance": 1,
+    "comparisons": [
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different camera positions and angles, showing different parts of the area. Image A shows a wider view including a roundabout and multiple ponds, while Image B focuses on a specific pond and nearby houses.",
+        "image_a": "0004.jpg",
+        "image_b": "0009.jpg",
+        "index_a": 0,
+        "index_b": 1
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles and show different perspectives of the property. Image A is an overhead view showing the entire property including the pond, while Image B is a frontal view focusing on the house and front yard.",
+        "image_a": "0009.jpg",
+        "image_b": "0014.jpg",
+        "index_a": 1,
+        "index_b": 2
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera positions and angles are different, showing different perspectives of the house and surrounding area.",
+        "image_a": "0014.jpg",
+        "image_b": "0019.jpg",
+        "index_a": 2,
+        "index_b": 3
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles and positions. Image A is a front view of the house, while Image B is an aerial view from above. They show different perspectives and parts of the property.",
+        "image_a": "0019.jpg",
+        "image_b": "0024.jpg",
+        "index_a": 3,
+        "index_b": 4
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different scenes: Image A is an aerial view of a residential property, while Image B is an aerial view of a community area with pools and tennis courts.",
+        "image_a": "0024.jpg",
+        "image_b": "0029.jpg",
+        "index_a": 4,
+        "index_b": 5
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different perspectives of the same location. Image A is taken from a more leftward angle, while Image B is more centered. Different parts of the scene are visible in each image.",
+        "image_a": "0029.jpg",
+        "image_b": "0034.jpg",
+        "index_a": 5,
+        "index_b": 6
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles and show different parts of the property. Image A shows a broader view including the building and surrounding area, while Image B focuses on the tennis courts and nearby amenities.",
+        "image_a": "0034.jpg",
+        "image_b": "0039.jpg",
+        "index_a": 6,
+        "index_b": 7
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles and show different parts of the property. Image A focuses on the tennis courts and playground, while Image B includes a broader view with a pool and additional buildings.",
+        "image_a": "0039.jpg",
+        "image_b": "0044.jpg",
+        "index_a": 7,
+        "index_b": 8
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different perspectives of the same area. Image A is taken from a higher angle, while Image B is from a lower angle, showing different parts of the scene.",
+        "image_a": "0044.jpg",
+        "image_b": "0049.jpg",
+        "index_a": 8,
+        "index_b": 9
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images depict entirely different scenes; one shows an outdoor pool area and the other shows a house exterior.",
+        "image_a": "0049.jpg",
+        "image_b": "0054.jpg",
+        "index_a": 9,
+        "index_b": 10
+      },
+      {
+        "is_duplicate": true,
+        "confidence": "high",
+        "reason": "The images show the same house from the same angle and position with only minor differences in brightness and color saturation.",
+        "image_a": "0054.jpg",
+        "image_b": "0059.jpg",
+        "index_a": 10,
+        "index_b": 11
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different angles and parts of the house. Image A shows the entire front facade, while Image B focuses on the entrance area.",
+        "image_a": "0059.jpg",
+        "image_b": "0064.jpg",
+        "index_a": 11,
+        "index_b": 12
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different perspectives of the property. Image A shows the front exterior of the house, while Image B shows the view from the porch. The camera positions and angles are different.",
+        "image_a": "0064.jpg",
+        "image_b": "0069.jpg",
+        "index_a": 12,
+        "index_b": 13
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different scenes; one is an outdoor porch and the other is an indoor living area.",
+        "image_a": "0069.jpg",
+        "image_b": "0074_duplicate.jpg",
+        "index_a": 13,
+        "index_b": 14
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed, showing different parts of the room. Image A includes more of the dining area on the left, while Image B focuses more on the entryway and the right side of the room.",
+        "image_a": "0074_duplicate.jpg",
+        "image_b": "0079.jpg",
+        "index_a": 14,
+        "index_b": 15
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the same room. Image A focuses on the entryway and part of the living area, while Image B shows the staircase and dining area. The camera positions and angles are different.",
+        "image_a": "0079.jpg",
+        "image_b": "0084.jpg",
+        "index_a": 15,
+        "index_b": 16
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different camera positions and angles, showing different parts of the room.",
+        "image_a": "0084.jpg",
+        "image_b": "0089.jpg",
+        "index_a": 16,
+        "index_b": 17
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the house. Image A focuses on the entryway and staircase, while Image B shows the living room and kitchen area.",
+        "image_a": "0089.jpg",
+        "image_b": "0094.jpg",
+        "index_a": 17,
+        "index_b": 18
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different camera positions and angles, showing different parts of the room.",
+        "image_a": "0094.jpg",
+        "image_b": "0099_duplicate.jpg",
+        "index_a": 18,
+        "index_b": 19
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different perspectives of the same room.",
+        "image_a": "0099_duplicate.jpg",
+        "image_b": "0104_duplicate.jpg",
+        "index_a": 19,
+        "index_b": 20
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera positions and angles are different, showing different parts of the room. Image A shows more of the upper level and ceiling, while Image B focuses more on the fireplace and lower level.",
+        "image_a": "0104_duplicate.jpg",
+        "image_b": "0109.jpg",
+        "index_a": 20,
+        "index_b": 21
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different perspectives of the same room. Image A focuses more on the fireplace and the left side of the room, while Image B shows a wider view including more of the ceiling and the right side of the room.",
+        "image_a": "0109.jpg",
+        "image_b": "0114.jpg",
+        "index_a": 21,
+        "index_b": 22
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A is centered on the fireplace and shelves, while Image B is angled more towards the seating area and shows more of the room to the right.",
+        "image_a": "0114.jpg",
+        "image_b": "0119.jpg",
+        "index_a": 22,
+        "index_b": 23
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles and show different parts of the room. Image A focuses on the living area and bookshelf, while Image B includes the kitchen and dining area.",
+        "image_a": "0119.jpg",
+        "image_b": "0124.jpg",
+        "index_a": 23,
+        "index_b": 24
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the house. Image A shows a living room with a couch and open kitchen, while Image B focuses on a fireplace and window. The camera positions and angles are different.",
+        "image_a": "0124.jpg",
+        "image_b": "0129.jpg",
+        "index_a": 24,
+        "index_b": 25
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different rooms with distinct features: one is a living room with a fireplace, and the other is a kitchen with a bar area.",
+        "image_a": "0129.jpg",
+        "image_b": "0134.jpg",
+        "index_a": 25,
+        "index_b": 26
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different camera positions and angles, showing different parts of the kitchen and room layout.",
+        "image_a": "0134.jpg",
+        "image_b": "0139.jpg",
+        "index_a": 26,
+        "index_b": 27
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the kitchen and adjacent areas.",
+        "image_a": "0139.jpg",
+        "image_b": "0144.jpg",
+        "index_a": 27,
+        "index_b": 28
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the kitchen. Image A focuses more on the oven and refrigerator area, while Image B shows more of the island and dining area.",
+        "image_a": "0144.jpg",
+        "image_b": "0149.jpg",
+        "index_a": 28,
+        "index_b": 29
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera positions and angles are different, showing different parts of the kitchen. Image A shows a view towards the dining area, while Image B focuses on the kitchen island and appliances.",
+        "image_a": "0149.jpg",
+        "image_b": "0154.jpg",
+        "index_a": 29,
+        "index_b": 30
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera positions and angles are different, showing different perspectives and parts of the kitchen.",
+        "image_a": "0154.jpg",
+        "image_b": "0159.jpg",
+        "index_a": 30,
+        "index_b": 31
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms with distinct features and compositions.",
+        "image_a": "0159.jpg",
+        "image_b": "0164.jpg",
+        "index_a": 31,
+        "index_b": 32
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different rooms with distinct furniture and layouts. The camera positions and angles are different, capturing separate areas of the house.",
+        "image_a": "0164.jpg",
+        "image_b": "0169.jpg",
+        "index_a": 32,
+        "index_b": 33
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses more on the dining table and windows, while Image B includes additional furniture and a different perspective of the room.",
+        "image_a": "0169.jpg",
+        "image_b": "0174.jpg",
+        "index_a": 33,
+        "index_b": 34
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles, showing different parts of the room. Image A focuses on the dining area with windows, while Image B includes the kitchen area.",
+        "image_a": "0174.jpg",
+        "image_b": "0179.jpg",
+        "index_a": 34,
+        "index_b": 35
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different rooms with distinct furniture, decor, and architectural features.",
+        "image_a": "0179.jpg",
+        "image_b": "0184.jpg",
+        "index_a": 35,
+        "index_b": 36
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A is taken from the side of the table, while Image B is taken from the end of the table, showing more of the room's layout.",
+        "image_a": "0184.jpg",
+        "image_b": "0189.jpg",
+        "index_a": 36,
+        "index_b": 37
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different perspectives of the dining room. Image A shows a side view of the table and chairs, while Image B shows a head-on view of the table and chairs.",
+        "image_a": "0189.jpg",
+        "image_b": "0194.jpg",
+        "index_a": 37,
+        "index_b": 38
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different rooms with distinct furniture and decor. The camera positions and angles are different, capturing separate scenes.",
+        "image_a": "0194.jpg",
+        "image_b": "0199.jpg",
+        "index_a": 38,
+        "index_b": 39
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A shows more of the left side with the window, while Image B shows more of the right side with the wall and lamp.",
+        "image_a": "0199.jpg",
+        "image_b": "0204.jpg",
+        "index_a": 39,
+        "index_b": 40
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses on the seating area, while Image B includes the dining area.",
+        "image_a": "0204.jpg",
+        "image_b": "0209.jpg",
+        "index_a": 40,
+        "index_b": 41
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms with distinct features and purposes. Image A is a living room and dining area, while Image B is a laundry room.",
+        "image_a": "0209.jpg",
+        "image_b": "0214.jpg",
+        "index_a": 41,
+        "index_b": 42
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms with distinct features and compositions.",
+        "image_a": "0214.jpg",
+        "image_b": "0219.jpg",
+        "index_a": 42,
+        "index_b": 43
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms with distinct features and compositions.",
+        "image_a": "0219.jpg",
+        "image_b": "0224_duplicate.jpg",
+        "index_a": 43,
+        "index_b": 44
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A includes a fireplace and seating area, while Image B focuses on the bed and dresser.",
+        "image_a": "0224_duplicate.jpg",
+        "image_b": "0229.jpg",
+        "index_a": 44,
+        "index_b": 45
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A shows more of the left side, while Image B includes more of the right side and additional furniture.",
+        "image_a": "0229.jpg",
+        "image_b": "0234.jpg",
+        "index_a": 45,
+        "index_b": 46
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses more on the bed and the left side of the room, while Image B shows more of the right side, including the wardrobe and bathroom entrance.",
+        "image_a": "0234.jpg",
+        "image_b": "0239.jpg",
+        "index_a": 46,
+        "index_b": 47
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different rooms entirely. Image A shows a bedroom with a bed and wardrobe, while Image B shows a sitting area with chairs and a window.",
+        "image_a": "0239.jpg",
+        "image_b": "0244.jpg",
+        "index_a": 47,
+        "index_b": 48
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles, showing different parts of the room. Image A focuses more on the seating area and window, while Image B includes the fireplace and additional room details.",
+        "image_a": "0244.jpg",
+        "image_b": "0249.jpg",
+        "index_a": 48,
+        "index_b": 49
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different rooms entirely; one is a living area and the other is a bathroom.",
+        "image_a": "0249.jpg",
+        "image_b": "0254.jpg",
+        "index_a": 49,
+        "index_b": 50
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles and show different parts of the bathroom. Image A shows the vanity and part of the bathtub area, while Image B focuses directly on the bathtub with a different perspective.",
+        "image_a": "0254.jpg",
+        "image_b": "0259.jpg",
+        "index_a": 50,
+        "index_b": 51
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles and positions, showing different perspectives of the bathroom. Image A shows a frontal view of the bathtub with surrounding decor, while Image B shows a side view focusing on the bathtub and adjacent room.",
+        "image_a": "0259.jpg",
+        "image_b": "0264.jpg",
+        "index_a": 51,
+        "index_b": 52
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of a bathroom. Image A shows a bathtub, while Image B shows a shower area. The camera positions and angles are different, capturing distinct features of the room.",
+        "image_a": "0264.jpg",
+        "image_b": "0269.jpg",
+        "index_a": 52,
+        "index_b": 53
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the bathroom. Image A shows a corner with a bench and glass blocks, while Image B focuses on a wall with shower fixtures and a window with shutters.",
+        "image_a": "0269.jpg",
+        "image_b": "0274.jpg",
+        "index_a": 53,
+        "index_b": 54
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different camera positions and angles, showing different parts of the bathroom. Image A focuses on the shower wall, while Image B shows a wider view including the bathtub and surrounding area.",
+        "image_a": "0274.jpg",
+        "image_b": "0279.jpg",
+        "index_a": 54,
+        "index_b": 55
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms; one is a bathroom and the other is a closet.",
+        "image_a": "0279.jpg",
+        "image_b": "0284.jpg",
+        "index_a": 55,
+        "index_b": 56
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms with distinct features and compositions.",
+        "image_a": "0284.jpg",
+        "image_b": "0289.jpg",
+        "index_a": 56,
+        "index_b": 57
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A shows more of the left side, while Image B shows more of the right side, including additional elements like the door and windows.",
+        "image_a": "0289.jpg",
+        "image_b": "0293.jpg",
+        "index_a": 57,
+        "index_b": 58
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different camera positions and angles, showing different parts of the room.",
+        "image_a": "0293.jpg",
+        "image_b": "0299.jpg",
+        "index_a": 58,
+        "index_b": 59
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A includes a view of the adjacent room with a pool table, while Image B focuses more on the kitchen area.",
+        "image_a": "0299.jpg",
+        "image_b": "0304.jpg",
+        "index_a": 59,
+        "index_b": 60
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the house: one is a kitchen area and the other is a living room with a pool table. The camera positions and angles are different, capturing distinct scenes.",
+        "image_a": "0304.jpg",
+        "image_b": "0309.jpg",
+        "index_a": 60,
+        "index_b": 61
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses more on the seating area, while Image B shows more of the bar area.",
+        "image_a": "0309.jpg",
+        "image_b": "0314.jpg",
+        "index_a": 61,
+        "index_b": 62
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses more on the fireplace and seating area, while Image B shows more of the pool table and adjacent seating area.",
+        "image_a": "0314.jpg",
+        "image_b": "0319.jpg",
+        "index_a": 62,
+        "index_b": 63
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the house. Image A features a game room with a pool table, while Image B shows a fireplace and a different seating area.",
+        "image_a": "0319.jpg",
+        "image_b": "0324.jpg",
+        "index_a": 63,
+        "index_b": 64
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the room with different furniture and decor visible. The camera positions and angles are different.",
+        "image_a": "0324.jpg",
+        "image_b": "0329.jpg",
+        "index_a": 64,
+        "index_b": 65
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed, showing different parts of the room. Image A includes a door on the left, while Image B does not.",
+        "image_a": "0329.jpg",
+        "image_b": "0334.jpg",
+        "index_a": 65,
+        "index_b": 66
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles and show different parts of the room. Image A focuses on a corner with a cabinet, while Image B shows a wider view including a fireplace and additional seating.",
+        "image_a": "0334.jpg",
+        "image_b": "0339.jpg",
+        "index_a": 66,
+        "index_b": 67
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different rooms entirely; one is a living room and the other is a bedroom.",
+        "image_a": "0339.jpg",
+        "image_b": "0344.jpg",
+        "index_a": 67,
+        "index_b": 68
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses on the bed and corner, while Image B includes the door and more of the room's entrance.",
+        "image_a": "0344.jpg",
+        "image_b": "0349.jpg",
+        "index_a": 68,
+        "index_b": 69
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different rooms with distinct furniture and layouts. Image A is a bedroom, while Image B is a dining area.",
+        "image_a": "0349.jpg",
+        "image_b": "0354.jpg",
+        "index_a": 69,
+        "index_b": 70
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the room with distinct furniture and decor, indicating different camera positions and angles.",
+        "image_a": "0354.jpg",
+        "image_b": "0359.jpg",
+        "index_a": 70,
+        "index_b": 71
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different rooms with distinct furniture and layouts. The camera positions and angles are different, capturing separate areas of the property.",
+        "image_a": "0359.jpg",
+        "image_b": "0364.jpg",
+        "index_a": 71,
+        "index_b": 72
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different rooms with distinct furniture and layouts. Image A shows a room with exercise equipment and a chair, while Image B shows a home theater setup with multiple recliners and a screen.",
+        "image_a": "0364.jpg",
+        "image_b": "0369.jpg",
+        "index_a": 72,
+        "index_b": 73
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A shows more of the left side and the screen, while Image B shows more of the right side and additional seating.",
+        "image_a": "0369.jpg",
+        "image_b": "0374.jpg",
+        "index_a": 73,
+        "index_b": 74
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms; one is a home theater and the other is a bathroom.",
+        "image_a": "0374.jpg",
+        "image_b": "0379.jpg",
+        "index_a": 74,
+        "index_b": 75
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms with distinct furniture and layouts.",
+        "image_a": "0379.jpg",
+        "image_b": "0384.jpg",
+        "index_a": 75,
+        "index_b": 76
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses more on the corner with the desk and chair, while Image B includes a view of the doorway and additional furniture.",
+        "image_a": "0384.jpg",
+        "image_b": "0389.jpg",
+        "index_a": 76,
+        "index_b": 77
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the house with distinct furniture and architectural features, indicating different rooms.",
+        "image_a": "0389.jpg",
+        "image_b": "0394.jpg",
+        "index_a": 77,
+        "index_b": 78
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed, showing different parts of the room. Image A focuses more on the hallway and adjacent room, while Image B shows more of the staircase and chandelier area.",
+        "image_a": "0394.jpg",
+        "image_b": "0399.jpg",
+        "index_a": 78,
+        "index_b": 79
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the house from different angles and positions. Image A shows a hallway with a view of a room, while Image B shows a living room area from above.",
+        "image_a": "0399.jpg",
+        "image_b": "0404.jpg",
+        "index_a": 79,
+        "index_b": 80
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera positions and angles are different, showing different parts of the room. Image A focuses more on the living area and fireplace, while Image B shows more of the kitchen and dining area.",
+        "image_a": "0404.jpg",
+        "image_b": "0409.jpg",
+        "index_a": 80,
+        "index_b": 81
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the house with distinct compositions and angles. Image A is taken from above showing a living area, while Image B shows a hallway with bookshelves.",
+        "image_a": "0409.jpg",
+        "image_b": "0414.jpg",
+        "index_a": 81,
+        "index_b": 82
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the house: Image A shows a hallway with a railing and bookshelf, while Image B shows a room with furniture and a mural. The camera positions and angles are different.",
+        "image_a": "0414.jpg",
+        "image_b": "0419.jpg",
+        "index_a": 82,
+        "index_b": 83
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles and show different parts of the room. Image A focuses on the wall with the mural, while Image B shows the railing and additional room space.",
+        "image_a": "0419.jpg",
+        "image_b": "0424.jpg",
+        "index_a": 83,
+        "index_b": 84
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different camera positions and angles, showing different parts of the room.",
+        "image_a": "0424.jpg",
+        "image_b": "0429.jpg",
+        "index_a": 84,
+        "index_b": 85
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different rooms with distinct furniture and layouts. Image A features a desk and bookshelf, while Image B shows an empty room with windows and a ceiling fan.",
+        "image_a": "0429.jpg",
+        "image_b": "0434.jpg",
+        "index_a": 85,
+        "index_b": 86
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses on the windows, while Image B shows the door and hallway.",
+        "image_a": "0434.jpg",
+        "image_b": "0439.jpg",
+        "index_a": 86,
+        "index_b": 87
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the property. Image A shows a bedroom, while Image B shows a bathroom with a view into the bedroom. The camera positions and angles are different.",
+        "image_a": "0439.jpg",
+        "image_b": "0444.jpg",
+        "index_a": 87,
+        "index_b": 88
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of a bathroom. Image A shows a sink area with a view into another room, while Image B shows a bathtub and toilet. The camera positions and angles are different.",
+        "image_a": "0444.jpg",
+        "image_b": "0449.jpg",
+        "index_a": 88,
+        "index_b": 89
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms; one is a bathroom and the other is a bedroom or living space.",
+        "image_a": "0449.jpg",
+        "image_b": "0454.jpg",
+        "index_a": 89,
+        "index_b": 90
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses on the window and plants, while Image B shows the closet and hallway.",
+        "image_a": "0454.jpg",
+        "image_b": "0459.jpg",
+        "index_a": 90,
+        "index_b": 91
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different rooms with distinct furniture and decor. The camera positions and angles are different, capturing different parts of the house.",
+        "image_a": "0459.jpg",
+        "image_b": "0464.jpg",
+        "index_a": 91,
+        "index_b": 92
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different perspectives of the same room.",
+        "image_a": "0464.jpg",
+        "image_b": "0469.jpg",
+        "index_a": 92,
+        "index_b": 93
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms; one is a bedroom and the other is a bathroom.",
+        "image_a": "0469.jpg",
+        "image_b": "0474.jpg",
+        "index_a": 93,
+        "index_b": 94
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "Images A and B depict entirely different rooms with distinct features and layouts.",
+        "image_a": "0474.jpg",
+        "image_b": "0479.jpg",
+        "index_a": 94,
+        "index_b": 95
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera positions and angles are different, showing different parts of the room. Image A shows the room from one end, while Image B shows it from the opposite end.",
+        "image_a": "0479.jpg",
+        "image_b": "0484.jpg",
+        "index_a": 95,
+        "index_b": 96
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms; one is a living area and the other is a closet.",
+        "image_a": "0484.jpg",
+        "image_b": "0489.jpg",
+        "index_a": 96,
+        "index_b": 97
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images depict entirely different scenes: one is an indoor closet, and the other is an outdoor patio with a fireplace.",
+        "image_a": "0489.jpg",
+        "image_b": "0494.jpg",
+        "index_a": 97,
+        "index_b": 98
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles and show different parts of the outdoor area. Image A focuses on the fire pit area, while Image B highlights the outdoor kitchen and sink area.",
+        "image_a": "0494.jpg",
+        "image_b": "0499.jpg",
+        "index_a": 98,
+        "index_b": 99
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of an outdoor area. Image A focuses on a stone fireplace and grill area, while Image B shows a seating area and the exterior of a house. The camera positions and angles are different.",
+        "image_a": "0499.jpg",
+        "image_b": "0504.jpg",
+        "index_a": 99,
+        "index_b": 100
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different camera positions and angles, showing different parts of the exterior of the house.",
+        "image_a": "0504.jpg",
+        "image_b": "0509.jpg",
+        "index_a": 100,
+        "index_b": 101
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different camera positions and angles, showing different parts of the house and yard.",
+        "image_a": "0509.jpg",
+        "image_b": "0514.jpg",
+        "index_a": 101,
+        "index_b": 102
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles and show different parts of the house and yard.",
+        "image_a": "0514.jpg",
+        "image_b": "0519.jpg",
+        "index_a": 102,
+        "index_b": 103
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different scenes; one is of a house exterior and the other is of a wooded area.",
+        "image_a": "0519.jpg",
+        "image_b": "0524.jpg",
+        "index_a": 103,
+        "index_b": 104
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the yard and different compositions.",
+        "image_a": "0524.jpg",
+        "image_b": "0529.jpg",
+        "index_a": 104,
+        "index_b": 105
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different scenes: one is of a backyard with trees and a pergola, and the other is of a house with a driveway. The camera positions and angles are different, capturing distinct parts of the property.",
+        "image_a": "0529.jpg",
+        "image_b": "0534.jpg",
+        "index_a": 105,
+        "index_b": 106
+      }
+    ],
+    "duplicate_pairs": [
+      [
+        "0054.jpg",
+        "0059.jpg"
+      ]
+    ],
+    "duplicate_chains": [
+      [
+        "0054.jpg",
+        "0059.jpg"
+      ]
+    ],
+    "images_to_remove": [
+      "0054.jpg"
+    ],
+    "images_to_keep": [
+      "0004.jpg",
+      "0009.jpg",
+      "0014.jpg",
+      "0019.jpg",
+      "0024.jpg",
+      "0029.jpg",
+      "0034.jpg",
+      "0039.jpg",
+      "0044.jpg",
+      "0049.jpg",
+      "0059.jpg",
+      "0064.jpg",
+      "0069.jpg",
+      "0074_duplicate.jpg",
+      "0079.jpg",
+      "0084.jpg",
+      "0089.jpg",
+      "0094.jpg",
+      "0099_duplicate.jpg",
+      "0104_duplicate.jpg",
+      "0109.jpg",
+      "0114.jpg",
+      "0119.jpg",
+      "0124.jpg",
+      "0129.jpg",
+      "0134.jpg",
+      "0139.jpg",
+      "0144.jpg",
+      "0149.jpg",
+      "0154.jpg",
+      "0159.jpg",
+      "0164.jpg",
+      "0169.jpg",
+      "0174.jpg",
+      "0179.jpg",
+      "0184.jpg",
+      "0189.jpg",
+      "0194.jpg",
+      "0199.jpg",
+      "0204.jpg",
+      "0209.jpg",
+      "0214.jpg",
+      "0219.jpg",
+      "0224_duplicate.jpg",
+      "0229.jpg",
+      "0234.jpg",
+      "0239.jpg",
+      "0244.jpg",
+      "0249.jpg",
+      "0254.jpg",
+      "0259.jpg",
+      "0264.jpg",
+      "0269.jpg",
+      "0274.jpg",
+      "0279.jpg",
+      "0284.jpg",
+      "0289.jpg",
+      "0293.jpg",
+      "0299.jpg",
+      "0304.jpg",
+      "0309.jpg",
+      "0314.jpg",
+      "0319.jpg",
+      "0324.jpg",
+      "0329.jpg",
+      "0334.jpg",
+      "0339.jpg",
+      "0344.jpg",
+      "0349.jpg",
+      "0354.jpg",
+      "0359.jpg",
+      "0364.jpg",
+      "0369.jpg",
+      "0374.jpg",
+      "0379.jpg",
+      "0384.jpg",
+      "0389.jpg",
+      "0394.jpg",
+      "0399.jpg",
+      "0404.jpg",
+      "0409.jpg",
+      "0414.jpg",
+      "0419.jpg",
+      "0424.jpg",
+      "0429.jpg",
+      "0434.jpg",
+      "0439.jpg",
+      "0444.jpg",
+      "0449.jpg",
+      "0454.jpg",
+      "0459.jpg",
+      "0464.jpg",
+      "0469.jpg",
+      "0474.jpg",
+      "0479.jpg",
+      "0484.jpg",
+      "0489.jpg",
+      "0494.jpg",
+      "0499.jpg",
+      "0504.jpg",
+      "0509.jpg",
+      "0514.jpg",
+      "0519.jpg",
+      "0524.jpg",
+      "0529.jpg",
+      "0534.jpg"
+    ],
+    "groundtruth": [
+      "0074_duplicate.jpg",
+      "0099_duplicate.jpg",
+      "0104_duplicate.jpg",
+      "0224_duplicate.jpg"
+    ],
+    "metrics": {
+      "true_positives": 0,
+      "false_positives": 1,
+      "false_negatives": 4,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0,
+      "pairs_found": 0,
+      "pair_recall": 0.0,
+      "predicted_duplicates": [
+        "0054.jpg"
+      ],
+      "actual_duplicates": [
+        "0099_duplicate.jpg",
+        "0074_duplicate.jpg",
+        "0224_duplicate.jpg",
+        "0104_duplicate.jpg"
+      ],
+      "correctly_found": [],
+      "missed": [
+        "0099_duplicate.jpg",
+        "0074_duplicate.jpg",
+        "0224_duplicate.jpg",
+        "0104_duplicate.jpg"
+      ],
+      "false_alarms": [
+        "0054.jpg"
+      ]
+    }
+  },
+  "test_3": {
+    "folder": "test_3",
+    "total_images": 54,
+    "total_comparisons": 53,
+    "compare_distance": 1,
+    "comparisons": [
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different perspectives of the house and surroundings.",
+        "image_a": "004_duplicate.jpg",
+        "image_b": "009.jpg",
+        "index_a": 0,
+        "index_b": 1
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different perspectives of the house and yard.",
+        "image_a": "009.jpg",
+        "image_b": "014.jpg",
+        "index_a": 1,
+        "index_b": 2
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different perspectives of the house and surroundings.",
+        "image_a": "014.jpg",
+        "image_b": "019.jpg",
+        "index_a": 2,
+        "index_b": 3
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed, showing different perspectives of the house. Image A shows more of the left side and the neighboring house, while Image B is more centered and shows less of the left side.",
+        "image_a": "019.jpg",
+        "image_b": "024.jpg",
+        "index_a": 3,
+        "index_b": 4
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different camera positions and angles, showing different parts of the house and yard.",
+        "image_a": "024.jpg",
+        "image_b": "029.jpg",
+        "index_a": 4,
+        "index_b": 5
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the property: one is an exterior view and the other is an interior view.",
+        "image_a": "029.jpg",
+        "image_b": "034.jpg",
+        "index_a": 5,
+        "index_b": 6
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the house. Image A shows an entryway, while Image B shows a living room with sofas. The camera positions and angles are different.",
+        "image_a": "034.jpg",
+        "image_b": "039.jpg",
+        "index_a": 6,
+        "index_b": 7
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses more on the left side with the wall art, while Image B shows more of the right side with the door and additional wall decor.",
+        "image_a": "039.jpg",
+        "image_b": "044.jpg",
+        "index_a": 7,
+        "index_b": 8
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses on the window and couch area, while Image B shows the TV and staircase.",
+        "image_a": "044.jpg",
+        "image_b": "049.jpg",
+        "index_a": 8,
+        "index_b": 9
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A shows a staircase and entryway, while Image B shows a different wall with a Christmas tree and a different seating arrangement.",
+        "image_a": "049.jpg",
+        "image_b": "054.jpg",
+        "index_a": 9,
+        "index_b": 10
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms; one is a living room and the other is a kitchen.",
+        "image_a": "054.jpg",
+        "image_b": "059.jpg",
+        "index_a": 10,
+        "index_b": 11
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different perspectives of the kitchen. Image A shows more of the left side, while Image B shows more of the right side.",
+        "image_a": "059.jpg",
+        "image_b": "064.jpg",
+        "index_a": 11,
+        "index_b": 12
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the kitchen. Image A focuses on the left side with the refrigerator, while Image B focuses on the right side with the sink and window.",
+        "image_a": "064.jpg",
+        "image_b": "069.jpg",
+        "index_a": 12,
+        "index_b": 13
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles and show different parts of the kitchen. Image A shows a wider view including the stove and cabinets, while Image B focuses on the sink and countertop area.",
+        "image_a": "069.jpg",
+        "image_b": "074.jpg",
+        "index_a": 13,
+        "index_b": 14
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles and show different parts of the kitchen. Image A focuses on the sink area, while Image B shows a wider view including the refrigerator and more of the kitchen layout.",
+        "image_a": "074.jpg",
+        "image_b": "079.jpg",
+        "index_a": 14,
+        "index_b": 15
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles showing different parts of the kitchen. Image A focuses on the refrigerator and sliding door, while Image B focuses on the stove and window.",
+        "image_a": "079.jpg",
+        "image_b": "084.jpg",
+        "index_a": 15,
+        "index_b": 16
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the kitchen area. Image A focuses on the stove and sink area, while Image B shows the dining area and refrigerator. The camera positions and angles are different.",
+        "image_a": "084.jpg",
+        "image_b": "089.jpg",
+        "index_a": 16,
+        "index_b": 17
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A includes the refrigerator and more of the kitchen, while Image B focuses more on the dining area and the sliding door.",
+        "image_a": "089.jpg",
+        "image_b": "094.jpg",
+        "index_a": 17,
+        "index_b": 18
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses on the dining area and sliding door, while Image B includes the kitchen area.",
+        "image_a": "094.jpg",
+        "image_b": "099.jpg",
+        "index_a": 18,
+        "index_b": 19
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A shows a sliding door and wall art, while Image B shows an open doorway and different wall art.",
+        "image_a": "099.jpg",
+        "image_b": "104.jpg",
+        "index_a": 19,
+        "index_b": 20
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms with distinct furniture and layouts.",
+        "image_a": "104.jpg",
+        "image_b": "109.jpg",
+        "index_a": 20,
+        "index_b": 21
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses more on the bed and window, while Image B focuses on the desk and opposite wall.",
+        "image_a": "109.jpg",
+        "image_b": "114.jpg",
+        "index_a": 21,
+        "index_b": 22
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A includes a desk and chair, while Image B shows a dresser and an open door, indicating different perspectives.",
+        "image_a": "114.jpg",
+        "image_b": "119.jpg",
+        "index_a": 22,
+        "index_b": 23
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms; one is a bedroom and the other is a bathroom.",
+        "image_a": "119.jpg",
+        "image_b": "124.jpg",
+        "index_a": 23,
+        "index_b": 24
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the bathroom. Image A shows more of the shower area, while Image B shows more of the entrance and wall.",
+        "image_a": "124.jpg",
+        "image_b": "129.jpg",
+        "index_a": 24,
+        "index_b": 25
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the bathroom. Image A focuses on the sink and mirror, while Image B shows the bathtub and shower area.",
+        "image_a": "129.jpg",
+        "image_b": "134.jpg",
+        "index_a": 25,
+        "index_b": 26
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms; one is a bathroom and the other is a laundry room.",
+        "image_a": "134.jpg",
+        "image_b": "139.jpg",
+        "index_a": 26,
+        "index_b": 27
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed, showing different parts of the room. Image A includes more of the left side, while Image B focuses more on the right side.",
+        "image_a": "139.jpg",
+        "image_b": "144.jpg",
+        "index_a": 27,
+        "index_b": 28
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms; one is a laundry room and the other is a bedroom.",
+        "image_a": "144.jpg",
+        "image_b": "149.jpg",
+        "index_a": 28,
+        "index_b": 29
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed, showing different parts of the room. Image A shows a door on the left, while Image B shows windows on the right.",
+        "image_a": "149.jpg",
+        "image_b": "154.jpg",
+        "index_a": 29,
+        "index_b": 30
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A shows more of the left side, while Image B shows more of the right side, including a door not visible in Image A.",
+        "image_a": "154.jpg",
+        "image_b": "159.jpg",
+        "index_a": 30,
+        "index_b": 31
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses on the windows and bed, while Image B shows the hallway and dresser.",
+        "image_a": "159.jpg",
+        "image_b": "164.jpg",
+        "index_a": 31,
+        "index_b": 32
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different rooms entirely; one is a bedroom and the other is a bathroom.",
+        "image_a": "164.jpg",
+        "image_b": "169.jpg",
+        "index_a": 32,
+        "index_b": 33
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles and show different parts of the bathroom. Image A shows the shower curtain and shelving, while Image B focuses on the sink and wall switch.",
+        "image_a": "169.jpg",
+        "image_b": "174.jpg",
+        "index_a": 33,
+        "index_b": 34
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the bathroom. Image A focuses on the sink and mirror, while Image B shows the bathtub and shelving. The camera positions and angles are different.",
+        "image_a": "174.jpg",
+        "image_b": "179.jpg",
+        "index_a": 34,
+        "index_b": 35
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms; one is a bathroom and the other is a nursery.",
+        "image_a": "179.jpg",
+        "image_b": "184.jpg",
+        "index_a": 35,
+        "index_b": 36
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses on the crib and windows, while Image B shows the dresser and more of the room's layout.",
+        "image_a": "184.jpg",
+        "image_b": "189.jpg",
+        "index_a": 36,
+        "index_b": 37
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles, showing different parts of the room. Image A focuses on the window and dresser, while Image B shows the crib and bookshelf.",
+        "image_a": "189.jpg",
+        "image_b": "194.jpg",
+        "index_a": 37,
+        "index_b": 38
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different scenes; one is an interior room and the other is an exterior view of a house.",
+        "image_a": "194.jpg",
+        "image_b": "197.jpg",
+        "index_a": 38,
+        "index_b": 39
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the house and yard.",
+        "image_a": "197.jpg",
+        "image_b": "204.jpg",
+        "index_a": 39,
+        "index_b": 40
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the yard and house. Image A focuses on the side of the house, while Image B shows more of the yard and a shed.",
+        "image_a": "204.jpg",
+        "image_b": "209.jpg",
+        "index_a": 40,
+        "index_b": 41
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different. Image A shows a portion of the house and steps on the left, while Image B does not. The composition and visible elements differ.",
+        "image_a": "209.jpg",
+        "image_b": "214.jpg",
+        "index_a": 41,
+        "index_b": 42
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the yard. Image B includes a large tree in the foreground that is not visible in Image A.",
+        "image_a": "214.jpg",
+        "image_b": "219.jpg",
+        "index_a": 42,
+        "index_b": 43
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different camera positions and angles, showing different parts of the yard and building.",
+        "image_a": "219.jpg",
+        "image_b": "224.jpg",
+        "index_a": 43,
+        "index_b": 44
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different scenes: one is the exterior of a building, and the other is the interior of a garage.",
+        "image_a": "224.jpg",
+        "image_b": "229.jpg",
+        "index_a": 44,
+        "index_b": 45
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera positions and angles are different, showing different parts of the garage. Image A shows the left side with cabinets and a ladder, while Image B shows the right side with toys and a different door.",
+        "image_a": "229.jpg",
+        "image_b": "234.jpg",
+        "index_a": 45,
+        "index_b": 46
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the garage. Image A shows more of the left side with toys and equipment, while Image B focuses more on the right side with different items visible.",
+        "image_a": "234.jpg",
+        "image_b": "239.jpg",
+        "index_a": 46,
+        "index_b": 47
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different scenes; one is of a garage interior and the other is of a house exterior.",
+        "image_a": "239.jpg",
+        "image_b": "244.jpg",
+        "index_a": 47,
+        "index_b": 48
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed, showing different perspectives of the house and yard. Image B shows more of the right side of the house and additional background elements.",
+        "image_a": "244.jpg",
+        "image_b": "249.jpg",
+        "index_a": 48,
+        "index_b": 49
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the property. Image A focuses on the house and yard, while Image B shows a wooded area and a different side of the property.",
+        "image_a": "249.jpg",
+        "image_b": "252.jpg",
+        "index_a": 49,
+        "index_b": 50
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera positions and angles are different, showing different parts of the yard and house.",
+        "image_a": "252.jpg",
+        "image_b": "259.jpg",
+        "index_a": 50,
+        "index_b": 51
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different scenes; one is of a wooded area and the other is of a yard with a building.",
+        "image_a": "259.jpg",
+        "image_b": "264.jpg",
+        "index_a": 51,
+        "index_b": 52
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different perspectives of the same scene. Image A shows more of the left side of the shed and the fence, while Image B shows more of the right side and the tree. These differences indicate the camera has moved.",
+        "image_a": "264.jpg",
+        "image_b": "267.jpg",
+        "index_a": 52,
+        "index_b": 53
+      }
+    ],
+    "duplicate_pairs": [],
+    "duplicate_chains": [],
+    "images_to_remove": [],
+    "images_to_keep": [
+      "004_duplicate.jpg",
+      "009.jpg",
+      "014.jpg",
+      "019.jpg",
+      "024.jpg",
+      "029.jpg",
+      "034.jpg",
+      "039.jpg",
+      "044.jpg",
+      "049.jpg",
+      "054.jpg",
+      "059.jpg",
+      "064.jpg",
+      "069.jpg",
+      "074.jpg",
+      "079.jpg",
+      "084.jpg",
+      "089.jpg",
+      "094.jpg",
+      "099.jpg",
+      "104.jpg",
+      "109.jpg",
+      "114.jpg",
+      "119.jpg",
+      "124.jpg",
+      "129.jpg",
+      "134.jpg",
+      "139.jpg",
+      "144.jpg",
+      "149.jpg",
+      "154.jpg",
+      "159.jpg",
+      "164.jpg",
+      "169.jpg",
+      "174.jpg",
+      "179.jpg",
+      "184.jpg",
+      "189.jpg",
+      "194.jpg",
+      "197.jpg",
+      "204.jpg",
+      "209.jpg",
+      "214.jpg",
+      "219.jpg",
+      "224.jpg",
+      "229.jpg",
+      "234.jpg",
+      "239.jpg",
+      "244.jpg",
+      "249.jpg",
+      "252.jpg",
+      "259.jpg",
+      "264.jpg",
+      "267.jpg"
+    ],
+    "groundtruth": [
+      "004_duplicate.jpg"
+    ],
+    "metrics": {
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 1,
+      "precision": 0,
+      "recall": 0.0,
+      "f1_score": 0,
+      "pairs_found": 0,
+      "pair_recall": 0.0,
+      "predicted_duplicates": [],
+      "actual_duplicates": [
+        "004_duplicate.jpg"
+      ],
+      "correctly_found": [],
+      "missed": [
+        "004_duplicate.jpg"
+      ],
+      "false_alarms": []
+    }
+  },
+  "test_4": {
+    "folder": "test_4",
+    "total_images": 92,
+    "total_comparisons": 91,
+    "compare_distance": 1,
+    "comparisons": [
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed, showing different perspectives of the house. Image A shows more of the left side, while Image B is more centered on the front.",
+        "image_a": "DJI_20251125160056_0648_D.jpg",
+        "image_b": "DJI_20251125160116_0651_D.jpg",
+        "index_a": 0,
+        "index_b": 1
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different angles and sides of the house, indicating different camera positions and perspectives.",
+        "image_a": "DJI_20251125160116_0651_D.jpg",
+        "image_b": "DJI_20251125160144_0654_D.jpg",
+        "index_a": 1,
+        "index_b": 2
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles and show different lighting conditions and landscaping, indicating different times of day and possibly different scenes.",
+        "image_a": "DJI_20251125160144_0654_D.jpg",
+        "image_b": "DJI_20251125164741_0670_D_re_edit_e6a74749-fafe-47ff-97da-3ff7e673f151.jpg",
+        "index_a": 2,
+        "index_b": 3
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images depict different houses and scenes entirely, with distinct architectural styles and surroundings.",
+        "image_a": "DJI_20251125164741_0670_D_re_edit_e6a74749-fafe-47ff-97da-3ff7e673f151.jpg",
+        "image_b": "DJI_20251125164843_0676_D.jpg",
+        "index_a": 3,
+        "index_b": 4
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different perspectives of the house. Image A shows more of the left side, while Image B is more centered.",
+        "image_a": "DJI_20251125164843_0676_D.jpg",
+        "image_b": "DJI_20251125164906_0679_D.jpg",
+        "index_a": 4,
+        "index_b": 5
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed, showing different sides of the house and different parts of the surrounding landscape.",
+        "image_a": "DJI_20251125164906_0679_D.jpg",
+        "image_b": "DJI_20251125164932_0682_D.jpg",
+        "index_a": 5,
+        "index_b": 6
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different angles and sides of the house, indicating different camera positions and perspectives.",
+        "image_a": "DJI_20251125164932_0682_D.jpg",
+        "image_b": "DJI_20251125171540_0685_D.jpg",
+        "index_a": 6,
+        "index_b": 7
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different perspectives of the house. Image A shows the side and front, while Image B shows a more direct front view.",
+        "image_a": "DJI_20251125171540_0685_D.jpg",
+        "image_b": "DJI_20251125171750_0688_D.jpg",
+        "index_a": 7,
+        "index_b": 8
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different scenes; one is an exterior view of a house, and the other is an interior view of a bathroom.",
+        "image_a": "DJI_20251125171750_0688_D.jpg",
+        "image_b": "DSC05982.jpg",
+        "index_a": 8,
+        "index_b": 9
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A includes more of the vanity area, while Image B focuses more on the bathtub and windows.",
+        "image_a": "DSC05982.jpg",
+        "image_b": "DSC05987.jpg",
+        "index_a": 9,
+        "index_b": 10
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses on the bathtub and windows, while Image B includes additional elements like the vanity and shelving.",
+        "image_a": "DSC05987.jpg",
+        "image_b": "DSC05992.jpg",
+        "index_a": 10,
+        "index_b": 11
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses on the bathtub and windows, while Image B includes more of the vanity and additional elements like the shower area.",
+        "image_a": "DSC05992.jpg",
+        "image_b": "DSC05997.jpg",
+        "index_a": 11,
+        "index_b": 12
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms with distinct furniture and layouts.",
+        "image_a": "DSC05997.jpg",
+        "image_b": "DSC06002_duplicate.jpg",
+        "index_a": 12,
+        "index_b": 13
+      },
+      {
+        "is_duplicate": true,
+        "confidence": "high",
+        "reason": "The images show the same room from the same camera position and angle with identical scene composition. The only differences are in brightness and minor post-processing.",
+        "image_a": "DSC06002_duplicate.jpg",
+        "image_b": "DSC06007.jpg",
+        "index_a": 13,
+        "index_b": 14
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A shows more of the bed and side table, while Image B focuses on the fireplace and plant.",
+        "image_a": "DSC06007.jpg",
+        "image_b": "DSC06012.jpg",
+        "index_a": 14,
+        "index_b": 15
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses on the fireplace and wall, while Image B shows a wider view including the bed and windows.",
+        "image_a": "DSC06012.jpg",
+        "image_b": "DSC06017.jpg",
+        "index_a": 15,
+        "index_b": 16
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms with distinct features and compositions.",
+        "image_a": "DSC06017.jpg",
+        "image_b": "DSC06022_duplicate.jpg",
+        "index_a": 16,
+        "index_b": 17
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed, showing different parts of the room. Image A shows more of the left side, including a window, while Image B is centered on the vanity area.",
+        "image_a": "DSC06022_duplicate.jpg",
+        "image_b": "DSC06027.jpg",
+        "index_a": 17,
+        "index_b": 18
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of a bathroom. Image A shows a vanity area, while Image B focuses on a countertop with sinks. The camera positions and angles are different.",
+        "image_a": "DSC06027.jpg",
+        "image_b": "DSC06032.jpg",
+        "index_a": 18,
+        "index_b": 19
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the room with different furniture and decor, indicating different camera positions and angles.",
+        "image_a": "DSC06032.jpg",
+        "image_b": "DSC06037.jpg",
+        "index_a": 19,
+        "index_b": 20
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of a room or different rooms entirely. The camera positions and angles are distinct, capturing different compositions.",
+        "image_a": "DSC06037.jpg",
+        "image_b": "DSC06042.jpg",
+        "index_a": 20,
+        "index_b": 21
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles, showing different parts of the room. Image A focuses on the sink area, while Image B includes more of the adjacent room and fireplace.",
+        "image_a": "DSC06042.jpg",
+        "image_b": "DSC06047.jpg",
+        "index_a": 21,
+        "index_b": 22
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms with distinct features and compositions.",
+        "image_a": "DSC06047.jpg",
+        "image_b": "DSC06052.jpg",
+        "index_a": 22,
+        "index_b": 23
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles and show different parts of the room. Image A shows the entire laundry area including the window, while Image B focuses on the countertop and backsplash.",
+        "image_a": "DSC06052.jpg",
+        "image_b": "DSC06057.jpg",
+        "index_a": 23,
+        "index_b": 24
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms and scenes. Image A is of a laundry area with a washing machine, while Image B is of a bedroom. The camera positions and angles are different, capturing distinct parts of the house.",
+        "image_a": "DSC06057.jpg",
+        "image_b": "DSC06062.jpg",
+        "index_a": 24,
+        "index_b": 25
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different rooms entirely; one is a bedroom and the other is a bathroom.",
+        "image_a": "DSC06062.jpg",
+        "image_b": "DSC06067_duplicate.jpg",
+        "index_a": 25,
+        "index_b": 26
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different. Image A shows more of the left side of the room, while Image B is centered and closer to the sink area.",
+        "image_a": "DSC06067_duplicate.jpg",
+        "image_b": "DSC06072.jpg",
+        "index_a": 26,
+        "index_b": 27
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms with different compositions and perspectives.",
+        "image_a": "DSC06072.jpg",
+        "image_b": "DSC06077_duplicate.jpg",
+        "index_a": 27,
+        "index_b": 28
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed, showing different parts of the room and a different perspective.",
+        "image_a": "DSC06077_duplicate.jpg",
+        "image_b": "DSC06082.jpg",
+        "index_a": 28,
+        "index_b": 29
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the house. Image A shows an upper floor with a railing and a view of the lower level, while Image B shows a staircase and a different section of the house.",
+        "image_a": "DSC06082.jpg",
+        "image_b": "DSC06087_duplicate.jpg",
+        "index_a": 29,
+        "index_b": 30
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A shows more of the left side, while Image B shows more of the right side.",
+        "image_a": "DSC06087_duplicate.jpg",
+        "image_b": "DSC06092.jpg",
+        "index_a": 30,
+        "index_b": 31
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles and show different parts of the room. Image A focuses on the staircase and a wall with shelves, while Image B includes a view of the living area with a fireplace and a Christmas tree.",
+        "image_a": "DSC06092.jpg",
+        "image_b": "DSC06097.jpg",
+        "index_a": 31,
+        "index_b": 32
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the house. Image A includes a view of the living area with a Christmas tree and TV, while Image B focuses on the staircase and entryway. The camera positions and angles are different.",
+        "image_a": "DSC06097.jpg",
+        "image_b": "DSC06107_duplicate.jpg",
+        "index_a": 32,
+        "index_b": 33
+      },
+      {
+        "is_duplicate": true,
+        "confidence": "high",
+        "reason": "The images have the same camera position and angle, showing the same scene composition with only minor differences in brightness and contrast.",
+        "image_a": "DSC06107_duplicate.jpg",
+        "image_b": "DSC06112.jpg",
+        "index_a": 33,
+        "index_b": 34
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the house with distinct features and compositions. Image A focuses on an entryway with a staircase, while Image B shows a living area with a fireplace and shelving.",
+        "image_a": "DSC06112.jpg",
+        "image_b": "DSC06117.jpg",
+        "index_a": 34,
+        "index_b": 35
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different camera positions and angles, showing different parts of the room. Image A focuses on the fireplace and shelving, while Image B shows a wider view including windows and additional furniture.",
+        "image_a": "DSC06117.jpg",
+        "image_b": "DSC06122.jpg",
+        "index_a": 35,
+        "index_b": 36
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the room. Image A shows a wide view of the living room, while Image B focuses on a specific section of shelving. The camera positions and angles are different.",
+        "image_a": "DSC06122.jpg",
+        "image_b": "DSC06127.jpg",
+        "index_a": 36,
+        "index_b": 37
+      },
+      {
+        "is_duplicate": true,
+        "confidence": "high",
+        "reason": "The images have the same camera position and angle, and the scene composition is identical. The only noticeable difference is in brightness and post-processing.",
+        "image_a": "DSC06127.jpg",
+        "image_b": "DSC06127_duplicate.jpg",
+        "index_a": 37,
+        "index_b": 38
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed, showing different parts of the scene. Image A shows more of the right side, while Image B shows more of the left side.",
+        "image_a": "DSC06127_duplicate.jpg",
+        "image_b": "DSC06132.jpg",
+        "index_a": 38,
+        "index_b": 39
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the room. Image A focuses on a shelf with decorations, while Image B shows a wider view of the room including a Christmas tree, TV, and seating area.",
+        "image_a": "DSC06132.jpg",
+        "image_b": "DSC06137.jpg",
+        "index_a": 39,
+        "index_b": 40
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A shows more of the left side and the staircase, while Image B focuses more on the fireplace and shelves.",
+        "image_a": "DSC06137.jpg",
+        "image_b": "DSC06142.jpg",
+        "index_a": 40,
+        "index_b": 41
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different camera positions and angles, showing different parts of the room. Image A focuses on the fireplace and shelves, while Image B includes more of the living room and additional furniture.",
+        "image_a": "DSC06142.jpg",
+        "image_b": "DSC06147.jpg",
+        "index_a": 41,
+        "index_b": 42
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different parts of the house. Image A shows a living room with a fireplace and Christmas tree, while Image B shows a mudroom or entryway with a bench and storage.",
+        "image_a": "DSC06147.jpg",
+        "image_b": "DSC06152.jpg",
+        "index_a": 42,
+        "index_b": 43
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms with distinct features and compositions.",
+        "image_a": "DSC06152.jpg",
+        "image_b": "DSC06157_duplicate.jpg",
+        "index_a": 43,
+        "index_b": 44
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed slightly, showing different parts of the sink and countertop. The composition is not identical.",
+        "image_a": "DSC06157_duplicate.jpg",
+        "image_b": "DSC06162.jpg",
+        "index_a": 44,
+        "index_b": 45
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of a property: one is a bathroom sink area, and the other is a seating nook with cushions and hooks. The camera positions and angles are different, capturing distinct scenes.",
+        "image_a": "DSC06162.jpg",
+        "image_b": "DSC06167.jpg",
+        "index_a": 45,
+        "index_b": 46
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different scenes: Image A is of a seating nook with pillows, while Image B is of a kitchen area. They are not duplicates.",
+        "image_a": "DSC06167.jpg",
+        "image_b": "DSC06172.jpg",
+        "index_a": 46,
+        "index_b": 47
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the kitchen and varying perspectives.",
+        "image_a": "DSC06172.jpg",
+        "image_b": "DSC06177.jpg",
+        "index_a": 47,
+        "index_b": 48
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the kitchen. Image A shows more of the left side, including a doorway, while Image B focuses more on the right side with a different view of the cabinetry.",
+        "image_a": "DSC06177.jpg",
+        "image_b": "DSC06182.jpg",
+        "index_a": 48,
+        "index_b": 49
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different perspectives of the kitchen. Image A shows more of the island and left side, while Image B focuses on the right side and appliances.",
+        "image_a": "DSC06182.jpg",
+        "image_b": "DSC06189.jpg",
+        "index_a": 49,
+        "index_b": 50
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the kitchen. Image A shows more of the left side with the sink, while Image B focuses on the right side with the stove and countertop.",
+        "image_a": "DSC06189.jpg",
+        "image_b": "DSC06194.jpg",
+        "index_a": 50,
+        "index_b": 51
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles and show different parts of the kitchen. Image A shows more of the countertop and left side, while Image B shows a wider view including the floor and windows.",
+        "image_a": "DSC06194.jpg",
+        "image_b": "DSC06199.jpg",
+        "index_a": 51,
+        "index_b": 52
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different camera positions and angles, showing different parts of the kitchen. Image A shows a view towards the windows, while Image B focuses on the cabinetry and appliances.",
+        "image_a": "DSC06199.jpg",
+        "image_b": "DSC06204_duplicate.jpg",
+        "index_a": 52,
+        "index_b": 53
+      },
+      {
+        "is_duplicate": true,
+        "confidence": "high",
+        "reason": "The images are taken from the same camera position and angle, showing the same scene composition with only minor differences in brightness and contrast.",
+        "image_a": "DSC06204_duplicate.jpg",
+        "image_b": "DSC06209.jpg",
+        "index_a": 53,
+        "index_b": 54
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles and show different parts of the kitchen. Image A shows a frontal view of the kitchen island, while Image B shows a side view focusing on the stove and countertop.",
+        "image_a": "DSC06209.jpg",
+        "image_b": "DSC06214.jpg",
+        "index_a": 54,
+        "index_b": 55
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of a kitchen with distinct features and compositions. Image A focuses on a stove area with a backsplash, while Image B shows a sink and shelving area. The camera positions and angles are different.",
+        "image_a": "DSC06214.jpg",
+        "image_b": "DSC06219.jpg",
+        "index_a": 55,
+        "index_b": 56
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses on the cabinetry and sink area, while Image B includes a view down the hallway and additional cabinetry.",
+        "image_a": "DSC06219.jpg",
+        "image_b": "DSC06224.jpg",
+        "index_a": 56,
+        "index_b": 57
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the kitchen with different angles and compositions. Image A focuses on a countertop with cabinets, while Image B shows a broader view of the kitchen island and living area.",
+        "image_a": "DSC06224.jpg",
+        "image_b": "DSC06231.jpg",
+        "index_a": 57,
+        "index_b": 58
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different camera positions and angles, showing different parts of the room. Image A focuses on the kitchen area, while Image B focuses on the living room area.",
+        "image_a": "DSC06231.jpg",
+        "image_b": "DSC06236.jpg",
+        "index_a": 58,
+        "index_b": 59
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed, showing different parts of the room. Image A focuses more on the kitchen area, while Image B includes a view of the fireplace and Christmas tree.",
+        "image_a": "DSC06236.jpg",
+        "image_b": "DSC06241.jpg",
+        "index_a": 59,
+        "index_b": 60
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different rooms with distinct features and compositions. Image A shows a living room with a Christmas tree and a TV, while Image B shows a kitchen with a large island and different cabinetry.",
+        "image_a": "DSC06241.jpg",
+        "image_b": "DSC06246.jpg",
+        "index_a": 60,
+        "index_b": 61
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different rooms with distinct features and layouts. Image A is a kitchen, while Image B is a bedroom.",
+        "image_a": "DSC06246.jpg",
+        "image_b": "DSC06251.jpg",
+        "index_a": 61,
+        "index_b": 62
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A shows more of the left side including the sliding door, while Image B focuses on the fireplace and windows.",
+        "image_a": "DSC06251.jpg",
+        "image_b": "DSC06256.jpg",
+        "index_a": 62,
+        "index_b": 63
+      },
+      {
+        "is_duplicate": true,
+        "confidence": "high",
+        "reason": "The images are taken from the same camera position and angle, showing the same scene composition. The only noticeable difference is in brightness and contrast, indicating they are duplicates.",
+        "image_a": "DSC06256.jpg",
+        "image_b": "DSC06256_duplicate.jpg",
+        "index_a": 63,
+        "index_b": 64
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed, showing different parts of the room. Image A focuses more on the windows, while Image B includes more of the fireplace and door.",
+        "image_a": "DSC06256_duplicate.jpg",
+        "image_b": "DSC06261.jpg",
+        "index_a": 64,
+        "index_b": 65
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different rooms entirely; one is a bedroom and the other is a bathroom.",
+        "image_a": "DSC06261.jpg",
+        "image_b": "DSC06266.jpg",
+        "index_a": 65,
+        "index_b": 66
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the bathroom. Image A focuses on the vanity and shower area, while Image B focuses on the bathtub and window area.",
+        "image_a": "DSC06266.jpg",
+        "image_b": "DSC06271.jpg",
+        "index_a": 66,
+        "index_b": 67
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A shows more of the adjacent room, while Image B focuses more on the bathtub and window area.",
+        "image_a": "DSC06271.jpg",
+        "image_b": "DSC06276.jpg",
+        "index_a": 67,
+        "index_b": 68
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of a house: one is a bathroom with a bathtub, and the other is a bathroom with a vanity and a view into a bedroom.",
+        "image_a": "DSC06276.jpg",
+        "image_b": "DSC06281.jpg",
+        "index_a": 68,
+        "index_b": 69
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the bathroom with distinct compositions and angles. Image A focuses on the vanity area, while Image B shows the shower and bathtub area.",
+        "image_a": "DSC06281.jpg",
+        "image_b": "DSC06286.jpg",
+        "index_a": 69,
+        "index_b": 70
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms; one is a bathroom and the other is a kitchen.",
+        "image_a": "DSC06286.jpg",
+        "image_b": "DSC06291.jpg",
+        "index_a": 70,
+        "index_b": 71
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the kitchen. Image A focuses more on the countertop and stove area, while Image B includes more of the cabinetry and oven.",
+        "image_a": "DSC06291.jpg",
+        "image_b": "DSC06296.jpg",
+        "index_a": 71,
+        "index_b": 72
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms with distinct features and compositions.",
+        "image_a": "DSC06296.jpg",
+        "image_b": "DSC06301.jpg",
+        "index_a": 72,
+        "index_b": 73
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses on the fireplace and shelves, while Image B shows more of the living area and kitchen.",
+        "image_a": "DSC06301.jpg",
+        "image_b": "DSC06306.jpg",
+        "index_a": 73,
+        "index_b": 74
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A shows more of the kitchen area, while Image B focuses on the fireplace and TV wall.",
+        "image_a": "DSC06306.jpg",
+        "image_b": "DSC06311_duplicate.jpg",
+        "index_a": 74,
+        "index_b": 75
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed slightly, showing different parts of the room. The composition is not identical.",
+        "image_a": "DSC06311_duplicate.jpg",
+        "image_b": "DSC06316.jpg",
+        "index_a": 75,
+        "index_b": 76
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different rooms entirely; one is a living room and the other is a kitchen.",
+        "image_a": "DSC06316.jpg",
+        "image_b": "DSC06321.jpg",
+        "index_a": 76,
+        "index_b": 77
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms; one is a kitchen and the other is a bathroom.",
+        "image_a": "DSC06321.jpg",
+        "image_b": "DSC06326.jpg",
+        "index_a": 77,
+        "index_b": 78
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images depict entirely different rooms; one is a bathroom and the other is a kitchen.",
+        "image_a": "DSC06326.jpg",
+        "image_b": "DSC06331.jpg",
+        "index_a": 78,
+        "index_b": 79
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different scenes; one is an interior kitchen, and the other is an exterior view of a house.",
+        "image_a": "DSC06331.jpg",
+        "image_b": "DSC06336.jpg",
+        "index_a": 79,
+        "index_b": 80
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different perspectives of the house. Image A shows a side view with the garage, while Image B shows a more frontal view.",
+        "image_a": "DSC06336.jpg",
+        "image_b": "DSC06341.jpg",
+        "index_a": 80,
+        "index_b": 81
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the property. Image A shows the entire front of the house, while Image B focuses on a close-up of the entrance area.",
+        "image_a": "DSC06341.jpg",
+        "image_b": "DSC06346.jpg",
+        "index_a": 81,
+        "index_b": 82
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different perspectives of the house. Image A focuses on a close-up of the entrance area, while Image B shows the entire front of the house from a distance.",
+        "image_a": "DSC06346.jpg",
+        "image_b": "DSC06351.jpg",
+        "index_a": 82,
+        "index_b": 83
+      },
+      {
+        "is_duplicate": true,
+        "confidence": "high",
+        "reason": "The images show the same house from the same camera position and angle. The only differences are in exposure and brightness, indicating they are duplicates.",
+        "image_a": "DSC06351.jpg",
+        "image_b": "DSC06356_duplicate.jpg",
+        "index_a": 83,
+        "index_b": 84
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles, showing different perspectives of the house. Image A shows the front facade directly, while Image B shows a side angle with more of the garage visible.",
+        "image_a": "DSC06356_duplicate.jpg",
+        "image_b": "DSC06361.jpg",
+        "index_a": 84,
+        "index_b": 85
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images depict entirely different scenes: one is an exterior shot of a house, and the other is an interior shot of a staircase.",
+        "image_a": "DSC06361.jpg",
+        "image_b": "DSC06366.jpg",
+        "index_a": 85,
+        "index_b": 86
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the staircase and railing.",
+        "image_a": "DSC06366.jpg",
+        "image_b": "DSC06371_duplicate.jpg",
+        "index_a": 86,
+        "index_b": 87
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed, showing different parts of the staircase and surrounding area.",
+        "image_a": "DSC06371_duplicate.jpg",
+        "image_b": "DSC06376.jpg",
+        "index_a": 87,
+        "index_b": 88
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed slightly, showing different parts of the stairs and railing.",
+        "image_a": "DSC06376.jpg",
+        "image_b": "DSC06381.jpg",
+        "index_a": 88,
+        "index_b": 89
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "Images A and B depict entirely different scenes; one is of a staircase and the other is of a house exterior.",
+        "image_a": "DSC06381.jpg",
+        "image_b": "DSC06391.jpg",
+        "index_a": 89,
+        "index_b": 90
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles, showing different perspectives of the house. Image A shows the front view, while Image B shows a side view with the garage.",
+        "image_a": "DSC06391.jpg",
+        "image_b": "DSC06409.jpg",
+        "index_a": 90,
+        "index_b": 91
+      }
+    ],
+    "duplicate_pairs": [
+      [
+        "DSC06002_duplicate.jpg",
+        "DSC06007.jpg"
+      ],
+      [
+        "DSC06107_duplicate.jpg",
+        "DSC06112.jpg"
+      ],
+      [
+        "DSC06127.jpg",
+        "DSC06127_duplicate.jpg"
+      ],
+      [
+        "DSC06204_duplicate.jpg",
+        "DSC06209.jpg"
+      ],
+      [
+        "DSC06256.jpg",
+        "DSC06256_duplicate.jpg"
+      ],
+      [
+        "DSC06351.jpg",
+        "DSC06356_duplicate.jpg"
+      ]
+    ],
+    "duplicate_chains": [
+      [
+        "DSC06002_duplicate.jpg",
+        "DSC06007.jpg"
+      ],
+      [
+        "DSC06107_duplicate.jpg",
+        "DSC06112.jpg"
+      ],
+      [
+        "DSC06127.jpg",
+        "DSC06127_duplicate.jpg"
+      ],
+      [
+        "DSC06204_duplicate.jpg",
+        "DSC06209.jpg"
+      ],
+      [
+        "DSC06256.jpg",
+        "DSC06256_duplicate.jpg"
+      ],
+      [
+        "DSC06351.jpg",
+        "DSC06356_duplicate.jpg"
+      ]
+    ],
+    "images_to_remove": [
+      "DSC06107_duplicate.jpg",
+      "DSC06002_duplicate.jpg",
+      "DSC06127.jpg",
+      "DSC06256.jpg",
+      "DSC06351.jpg",
+      "DSC06204_duplicate.jpg"
+    ],
+    "images_to_keep": [
+      "DJI_20251125160056_0648_D.jpg",
+      "DJI_20251125160116_0651_D.jpg",
+      "DJI_20251125160144_0654_D.jpg",
+      "DJI_20251125164741_0670_D_re_edit_e6a74749-fafe-47ff-97da-3ff7e673f151.jpg",
+      "DJI_20251125164843_0676_D.jpg",
+      "DJI_20251125164906_0679_D.jpg",
+      "DJI_20251125164932_0682_D.jpg",
+      "DJI_20251125171540_0685_D.jpg",
+      "DJI_20251125171750_0688_D.jpg",
+      "DSC05982.jpg",
+      "DSC05987.jpg",
+      "DSC05992.jpg",
+      "DSC05997.jpg",
+      "DSC06007.jpg",
+      "DSC06012.jpg",
+      "DSC06017.jpg",
+      "DSC06022_duplicate.jpg",
+      "DSC06027.jpg",
+      "DSC06032.jpg",
+      "DSC06037.jpg",
+      "DSC06042.jpg",
+      "DSC06047.jpg",
+      "DSC06052.jpg",
+      "DSC06057.jpg",
+      "DSC06062.jpg",
+      "DSC06067_duplicate.jpg",
+      "DSC06072.jpg",
+      "DSC06077_duplicate.jpg",
+      "DSC06082.jpg",
+      "DSC06087_duplicate.jpg",
+      "DSC06092.jpg",
+      "DSC06097.jpg",
+      "DSC06112.jpg",
+      "DSC06117.jpg",
+      "DSC06122.jpg",
+      "DSC06127_duplicate.jpg",
+      "DSC06132.jpg",
+      "DSC06137.jpg",
+      "DSC06142.jpg",
+      "DSC06147.jpg",
+      "DSC06152.jpg",
+      "DSC06157_duplicate.jpg",
+      "DSC06162.jpg",
+      "DSC06167.jpg",
+      "DSC06172.jpg",
+      "DSC06177.jpg",
+      "DSC06182.jpg",
+      "DSC06189.jpg",
+      "DSC06194.jpg",
+      "DSC06199.jpg",
+      "DSC06209.jpg",
+      "DSC06214.jpg",
+      "DSC06219.jpg",
+      "DSC06224.jpg",
+      "DSC06231.jpg",
+      "DSC06236.jpg",
+      "DSC06241.jpg",
+      "DSC06246.jpg",
+      "DSC06251.jpg",
+      "DSC06256_duplicate.jpg",
+      "DSC06261.jpg",
+      "DSC06266.jpg",
+      "DSC06271.jpg",
+      "DSC06276.jpg",
+      "DSC06281.jpg",
+      "DSC06286.jpg",
+      "DSC06291.jpg",
+      "DSC06296.jpg",
+      "DSC06301.jpg",
+      "DSC06306.jpg",
+      "DSC06311_duplicate.jpg",
+      "DSC06316.jpg",
+      "DSC06321.jpg",
+      "DSC06326.jpg",
+      "DSC06331.jpg",
+      "DSC06336.jpg",
+      "DSC06341.jpg",
+      "DSC06346.jpg",
+      "DSC06356_duplicate.jpg",
+      "DSC06361.jpg",
+      "DSC06366.jpg",
+      "DSC06371_duplicate.jpg",
+      "DSC06376.jpg",
+      "DSC06381.jpg",
+      "DSC06391.jpg",
+      "DSC06409.jpg"
+    ],
+    "groundtruth": [
+      "DSC06002_duplicate.jpg",
+      "DSC06022_duplicate.jpg",
+      "DSC06067_duplicate.jpg",
+      "DSC06077_duplicate.jpg",
+      "DSC06087_duplicate.jpg",
+      "DSC06107_duplicate.jpg",
+      "DSC06127_duplicate.jpg",
+      "DSC06157_duplicate.jpg",
+      "DSC06204_duplicate.jpg",
+      "DSC06256_duplicate.jpg",
+      "DSC06311_duplicate.jpg",
+      "DSC06356_duplicate.jpg",
+      "DSC06371_duplicate.jpg"
+    ],
+    "metrics": {
+      "true_positives": 3,
+      "false_positives": 3,
+      "false_negatives": 10,
+      "precision": 0.5,
+      "recall": 0.23076923076923078,
+      "f1_score": 0.3157894736842105,
+      "pairs_found": 6,
+      "pair_recall": 0.46153846153846156,
+      "predicted_duplicates": [
+        "DSC06107_duplicate.jpg",
+        "DSC06002_duplicate.jpg",
+        "DSC06127.jpg",
+        "DSC06256.jpg",
+        "DSC06351.jpg",
+        "DSC06204_duplicate.jpg"
+      ],
+      "actual_duplicates": [
+        "DSC06107_duplicate.jpg",
+        "DSC06002_duplicate.jpg",
+        "DSC06087_duplicate.jpg",
+        "DSC06371_duplicate.jpg",
+        "DSC06127_duplicate.jpg",
+        "DSC06356_duplicate.jpg",
+        "DSC06311_duplicate.jpg",
+        "DSC06256_duplicate.jpg",
+        "DSC06204_duplicate.jpg",
+        "DSC06077_duplicate.jpg",
+        "DSC06157_duplicate.jpg",
+        "DSC06022_duplicate.jpg",
+        "DSC06067_duplicate.jpg"
+      ],
+      "correctly_found": [
+        "DSC06107_duplicate.jpg",
+        "DSC06002_duplicate.jpg",
+        "DSC06204_duplicate.jpg"
+      ],
+      "missed": [
+        "DSC06087_duplicate.jpg",
+        "DSC06371_duplicate.jpg",
+        "DSC06127_duplicate.jpg",
+        "DSC06356_duplicate.jpg",
+        "DSC06311_duplicate.jpg",
+        "DSC06256_duplicate.jpg",
+        "DSC06077_duplicate.jpg",
+        "DSC06157_duplicate.jpg",
+        "DSC06022_duplicate.jpg",
+        "DSC06067_duplicate.jpg"
+      ],
+      "false_alarms": [
+        "DSC06127.jpg",
+        "DSC06256.jpg",
+        "DSC06351.jpg"
+      ]
+    }
+  },
+  "test_5": {
+    "folder": "test_5",
+    "total_images": 59,
+    "total_comparisons": 58,
+    "compare_distance": 1,
+    "comparisons": [
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed, showing different parts of the room. Image A includes a view of the window and part of the living area, while Image B focuses more on the dining area and wall.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_001.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_002.jpg",
+        "index_a": 0,
+        "index_b": 1
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses on the dining area, while Image B includes more of the kitchen area.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_002.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_003.jpg",
+        "index_a": 1,
+        "index_b": 2
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the house. Image A focuses on the dining area, while Image B shows the living room. The camera positions and angles are different, capturing distinct scenes.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_003.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_004.jpg",
+        "index_a": 2,
+        "index_b": 3
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A includes the kitchen area, while Image B focuses more on the living room and windows.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_004.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_005.jpg",
+        "index_a": 3,
+        "index_b": 4
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed, showing different parts of the room. Image A shows more of the left side, including a TV stand, while Image B shows more of the right side, including a dining area.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_005.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_006.jpg",
+        "index_a": 4,
+        "index_b": 5
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses more on the living area, while Image B includes more of the dining area and kitchen.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_006.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_007.jpg",
+        "index_a": 5,
+        "index_b": 6
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different rooms; Image A shows a living and dining area, while Image B shows a kitchen. The camera positions and angles are different, capturing distinct parts of the property.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_007.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_008_duplicate.jpg",
+        "index_a": 6,
+        "index_b": 7
+      },
+      {
+        "is_duplicate": true,
+        "confidence": "high",
+        "reason": "The images are taken from the same camera position and angle, showing the same scene composition with only minor differences in brightness and post-processing.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_008_duplicate.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_009.jpg",
+        "index_a": 7,
+        "index_b": 8
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed, showing different parts of the kitchen. Image A shows more of the left side, including the dining area, while Image B focuses more on the right side, including the stove and window.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_009.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_010.jpg",
+        "index_a": 8,
+        "index_b": 9
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles, showing different parts of the kitchen. Image A shows more of the left side, including the refrigerator, while Image B focuses on the right side, including the stove and sink area.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_010.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_011.jpg",
+        "index_a": 9,
+        "index_b": 10
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different camera positions and angles, showing different parts of the kitchen and surrounding area.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_011.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_012.jpg",
+        "index_a": 10,
+        "index_b": 11
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses more on the kitchen area, while Image B includes more of the adjacent room and hallway.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_012.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_013.jpg",
+        "index_a": 11,
+        "index_b": 12
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "Images A and B show different parts of the house: A is a kitchen, B is a staircase area. The camera positions and angles are different.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_013.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_014.jpg",
+        "index_a": 12,
+        "index_b": 13
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms; one is a staircase area and the other is a bedroom.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_014.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_015.jpg",
+        "index_a": 13,
+        "index_b": 14
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles, showing different parts of the room. Image A focuses on the bed and wardrobe, while Image B shows the door, stairs, and additional furniture.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_015.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_016.jpg",
+        "index_a": 14,
+        "index_b": 15
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different rooms entirely; one is a bedroom and the other is a bathroom.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_016.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_017_duplicate.jpg",
+        "index_a": 15,
+        "index_b": 16
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different perspectives of the bathroom. Image A shows more of the shower area, while Image B focuses more on the vanity and mirror.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_017_duplicate.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_018.jpg",
+        "index_a": 16,
+        "index_b": 17
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms; one is a bathroom and the other is an office space.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_018.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_019_duplicate.jpg",
+        "index_a": 17,
+        "index_b": 18
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed, showing different parts of the room. Image A focuses more on the bookshelf, while Image B shows more of the desk and wall art.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_019_duplicate.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_020.jpg",
+        "index_a": 18,
+        "index_b": 19
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different angles of the same room, with different parts of the room visible. Image A focuses on the desk and window, while Image B shows the door and bookshelf.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_020.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_021.jpg",
+        "index_a": 19,
+        "index_b": 20
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms with distinct features and furniture. Image A shows a room with a bookshelf and a door, while Image B shows a room with a couch, treadmill, and TV.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_021.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_022_duplicate.jpg",
+        "index_a": 20,
+        "index_b": 21
+      },
+      {
+        "is_duplicate": true,
+        "confidence": "high",
+        "reason": "The images are taken from the same camera position and angle, showing the same scene composition with only minor differences in brightness and contrast.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_022_duplicate.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_023_duplicate.jpg",
+        "index_a": 21,
+        "index_b": 22
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed slightly, showing different parts of the room. Image B shows more of the left side of the couch and the wall, while Image A shows more of the right side and the play area.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_023_duplicate.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_024.jpg",
+        "index_a": 22,
+        "index_b": 23
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A shows more of the left side, while Image B shows more of the right side and the stairs.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_024.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_025.jpg",
+        "index_a": 23,
+        "index_b": 24
+      },
+      {
+        "is_duplicate": true,
+        "confidence": "high",
+        "reason": "The images are taken from the same camera position and angle, showing the same scene composition with only minor differences in brightness and contrast.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_025.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_026.jpg",
+        "index_a": 24,
+        "index_b": 25
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the room with distinct furniture and equipment, indicating different scenes.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_026.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_027.jpg",
+        "index_a": 25,
+        "index_b": 26
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different scenes; one is an indoor gym and the other is an outdoor area.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_027.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_028.jpg",
+        "index_a": 26,
+        "index_b": 27
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different camera positions and angles, showing different parts of the property. Image A focuses on the side entrance, while Image B shows the driveway and front of the house.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_028.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_029.jpg",
+        "index_a": 27,
+        "index_b": 28
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from slightly different angles, showing different perspectives of the house and driveway. The camera position has moved, revealing different parts of the scene.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_029.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_030.jpg",
+        "index_a": 28,
+        "index_b": 29
+      },
+      {
+        "is_duplicate": true,
+        "confidence": "high",
+        "reason": "Both images are taken from the same camera position and angle, showing the same scene composition with only minor differences in brightness and contrast.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_030.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_031_duplicate.jpg",
+        "index_a": 29,
+        "index_b": 30
+      },
+      {
+        "is_duplicate": true,
+        "confidence": "high",
+        "reason": "The images have the same camera position and angle, showing the same scene composition with only minor differences in brightness and contrast.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_031_duplicate.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_032.jpg",
+        "index_a": 30,
+        "index_b": 31
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera positions and angles are different, showing different parts of the driveway and surroundings.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_032.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_033.jpg",
+        "index_a": 31,
+        "index_b": 32
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles and show different perspectives of the house, with different parts of the driveway and surroundings visible.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_033.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_034.jpg",
+        "index_a": 32,
+        "index_b": 33
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the property: one is the front of the house and the other is the backyard.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_034.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_035.jpg",
+        "index_a": 33,
+        "index_b": 34
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the yard and house. Image A focuses more on the yard, while Image B includes part of the house.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_035.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_036.jpg",
+        "index_a": 34,
+        "index_b": 35
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera positions and angles are different, showing different parts of the yard. Image A focuses on the side of the house and a table, while Image B shows a wider view of the backyard with a shed.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_036.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_037.jpg",
+        "index_a": 35,
+        "index_b": 36
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the property. Image A focuses on the backyard area, while Image B shows the side of the house and part of the backyard. The camera positions and angles are different.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_037.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_038.jpg",
+        "index_a": 36,
+        "index_b": 37
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed, showing different parts of the house and yard. Image A shows more of the side of the house and fence, while Image B focuses more on the backyard area.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_038.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_039.jpg",
+        "index_a": 37,
+        "index_b": 38
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the property. Image A focuses on the side of the house and a table, while Image B shows a wider view of the backyard with a shed. The camera positions and angles are different.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_039.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_040_duplicate.jpg",
+        "index_a": 38,
+        "index_b": 39
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed, showing different parts of the yard. Image A is centered on the shed, while Image B shows more of the left side of the yard.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_040_duplicate.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_041.jpg",
+        "index_a": 39,
+        "index_b": 40
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles and show different parts of the yard. Image A focuses on a shed and fence, while Image B shows the back of a house and a different section of the fence.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_041.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_042.jpg",
+        "index_a": 40,
+        "index_b": 41
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle have changed, showing different parts of the yard and fence lines.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_042.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_043.jpg",
+        "index_a": 41,
+        "index_b": 42
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the yard. Image A focuses more on the open snow area, while Image B includes a structure and more of the fence line.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_043.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_044.jpg",
+        "index_a": 42,
+        "index_b": 43
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different camera positions and angles, showing different perspectives of the same area.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_044.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_045.jpg",
+        "index_a": 43,
+        "index_b": 44
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the property. Image A focuses on a wooden structure, while Image B shows the back of a house. The camera positions and angles are different.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_045.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_046.jpg",
+        "index_a": 44,
+        "index_b": 45
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different scenes; one is an exterior view of a house, and the other is an interior view of a bedroom.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_046.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_047_duplicate.jpg",
+        "index_a": 45,
+        "index_b": 46
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses more on the bed and side table, while Image B includes the closet and a different perspective of the room.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_047_duplicate.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_048.jpg",
+        "index_a": 46,
+        "index_b": 47
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses on the bed and window, while Image B shows more of the closet and door area.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_048.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_049.jpg",
+        "index_a": 47,
+        "index_b": 48
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles showing different parts of the room. Image A focuses on the closet and door, while Image B focuses on the bed and side tables.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_049.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_050.jpg",
+        "index_a": 48,
+        "index_b": 49
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms; one is a bedroom and the other is a bathroom.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_050.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_051_duplicate.jpg",
+        "index_a": 49,
+        "index_b": 50
+      },
+      {
+        "is_duplicate": true,
+        "confidence": "high",
+        "reason": "The images show the same bathroom from the same camera position and angle. The composition is identical, with only minor differences in lighting and exposure.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_051_duplicate.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_052.jpg",
+        "index_a": 50,
+        "index_b": 51
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different rooms: one is a bathroom and the other is a bedroom.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_052.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_053.jpg",
+        "index_a": 51,
+        "index_b": 52
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The camera position and angle are different, showing different parts of the room. Image A focuses more on the bed and window, while Image B includes the door and more of the floor area.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_053.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_054.jpg",
+        "index_a": 52,
+        "index_b": 53
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different angles showing different parts of the room. Image A focuses on the bed and closet, while Image B shows the bed and a view into another room.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_054.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_055.jpg",
+        "index_a": 53,
+        "index_b": 54
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images are taken from different camera positions and angles, showing different parts of the house. Image A shows a bedroom with a bed and mirror, while Image B shows a hallway and staircase leading to a different room.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_055.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_056.jpg",
+        "index_a": 54,
+        "index_b": 55
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show different parts of the house: Image A shows a hallway leading to a bedroom, while Image B shows a dining and living area. The camera positions and angles are different.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_056.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_057.jpg",
+        "index_a": 55,
+        "index_b": 56
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different parts of the house; one is a dining/living area and the other is an entryway.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_057.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_058.jpg",
+        "index_a": 56,
+        "index_b": 57
+      },
+      {
+        "is_duplicate": false,
+        "confidence": "high",
+        "reason": "The images show entirely different parts of the house; one is an entryway and the other is a kitchen and living area.",
+        "image_a": "95-chilton-dr--stoney-creek---lisa-baxter_058.jpg",
+        "image_b": "95-chilton-dr--stoney-creek---lisa-baxter_059.jpg",
+        "index_a": 57,
+        "index_b": 58
+      }
+    ],
+    "duplicate_pairs": [
+      [
+        "95-chilton-dr--stoney-creek---lisa-baxter_008_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_009.jpg"
+      ],
+      [
+        "95-chilton-dr--stoney-creek---lisa-baxter_022_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_023_duplicate.jpg"
+      ],
+      [
+        "95-chilton-dr--stoney-creek---lisa-baxter_025.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_026.jpg"
+      ],
+      [
+        "95-chilton-dr--stoney-creek---lisa-baxter_030.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_031_duplicate.jpg"
+      ],
+      [
+        "95-chilton-dr--stoney-creek---lisa-baxter_031_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_032.jpg"
+      ],
+      [
+        "95-chilton-dr--stoney-creek---lisa-baxter_051_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_052.jpg"
+      ]
+    ],
+    "duplicate_chains": [
+      [
+        "95-chilton-dr--stoney-creek---lisa-baxter_008_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_009.jpg"
+      ],
+      [
+        "95-chilton-dr--stoney-creek---lisa-baxter_022_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_023_duplicate.jpg"
+      ],
+      [
+        "95-chilton-dr--stoney-creek---lisa-baxter_025.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_026.jpg"
+      ],
+      [
+        "95-chilton-dr--stoney-creek---lisa-baxter_030.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_031_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_032.jpg"
+      ],
+      [
+        "95-chilton-dr--stoney-creek---lisa-baxter_051_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_052.jpg"
+      ]
+    ],
+    "images_to_remove": [
+      "95-chilton-dr--stoney-creek---lisa-baxter_022_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_008_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_031_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_025.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_051_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_030.jpg"
+    ],
+    "images_to_keep": [
+      "95-chilton-dr--stoney-creek---lisa-baxter_001.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_002.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_003.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_004.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_005.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_006.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_007.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_009.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_010.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_011.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_012.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_013.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_014.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_015.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_016.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_017_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_018.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_019_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_020.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_021.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_023_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_024.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_026.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_027.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_028.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_029.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_032.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_033.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_034.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_035.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_036.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_037.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_038.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_039.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_040_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_041.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_042.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_043.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_044.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_045.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_046.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_047_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_048.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_049.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_050.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_052.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_053.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_054.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_055.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_056.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_057.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_058.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_059.jpg"
+    ],
+    "groundtruth": [
+      "95-chilton-dr--stoney-creek---lisa-baxter_008_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_017_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_019_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_022_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_023_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_031_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_040_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_047_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_051_duplicate.jpg"
+    ],
+    "metrics": {
+      "true_positives": 4,
+      "false_positives": 2,
+      "false_negatives": 5,
+      "precision": 0.6666666666666666,
+      "recall": 0.4444444444444444,
+      "f1_score": 0.5333333333333333,
+      "pairs_found": 5,
+      "pair_recall": 0.5555555555555556,
+      "predicted_duplicates": [
+        "95-chilton-dr--stoney-creek---lisa-baxter_022_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_008_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_030.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_031_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_025.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_051_duplicate.jpg"
+      ],
+      "actual_duplicates": [
+        "95-chilton-dr--stoney-creek---lisa-baxter_022_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_008_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_017_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_023_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_019_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_040_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_031_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_047_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_051_duplicate.jpg"
+      ],
+      "correctly_found": [
+        "95-chilton-dr--stoney-creek---lisa-baxter_022_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_008_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_031_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_051_duplicate.jpg"
+      ],
+      "missed": [
+        "95-chilton-dr--stoney-creek---lisa-baxter_017_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_023_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_019_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_040_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_047_duplicate.jpg"
+      ],
+      "false_alarms": [
+        "95-chilton-dr--stoney-creek---lisa-baxter_030.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_025.jpg"
+      ]
+    }
+  }
+}
