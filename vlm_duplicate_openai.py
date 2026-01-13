@@ -9,6 +9,13 @@ from pathlib import Path
 from openai import OpenAI
 import json
 
+# Load environment variables from .env file if available
+try:
+    from dotenv import load_dotenv
+    load_dotenv()
+except ImportError:
+    pass  # dotenv not installed, will rely on system environment variables
+
 def encode_image(image_path):
     """Encode image to base64 string."""
     with open(image_path, "rb") as image_file:
@@ -222,7 +229,11 @@ if __name__ == "__main__":
     # Check if API key is available
     api_key = args.api_key or os.getenv('OPENAI_API_KEY')
     if not api_key:
-        print("Error: OpenAI API key required. Set OPENAI_API_KEY environment variable or use --api-key")
+        print("Error: OpenAI API key required.")
+        print("\nSet your API key using one of these methods:")
+        print("  1. Create a .env file: OPENAI_API_KEY=sk-your-key-here")
+        print("  2. Set environment variable: export OPENAI_API_KEY='sk-your-key-here'")
+        print("  3. Use --api-key option")
         exit(1)
 
     # Check if images exist
