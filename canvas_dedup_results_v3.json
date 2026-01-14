@@ -1,0 +1,3884 @@
+{
+  "test_1": {
+    "folder": "test_1",
+    "total_images": 33,
+    "total_canvases": 8,
+    "window_size": 5,
+    "overlap": 1,
+    "canvas_results": [
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              4,
+              5
+            ],
+            "reason": "Same composition with only minor differences in framing",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          2,
+          3
+        ],
+        "analysis": "Images 4 and 5 show the same room from nearly the same position with minor framing differences. Images 1, 2, and 3 depict different views or parts of the property.",
+        "window_idx": 0,
+        "image_mapping": {
+          "1": "test_1\\004.jpg",
+          "2": "test_1\\009.jpg",
+          "3": "test_1\\014.jpg",
+          "4": "test_1\\019.jpg",
+          "5": "test_1\\024.jpg"
+        },
+        "image_names": {
+          "1": "004.jpg",
+          "2": "009.jpg",
+          "3": "014.jpg",
+          "4": "019.jpg",
+          "5": "024.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions",
+        "window_idx": 1,
+        "image_mapping": {
+          "1": "test_1\\024.jpg",
+          "2": "test_1\\029.jpg",
+          "3": "test_1\\034.jpg",
+          "4": "test_1\\039.jpg",
+          "5": "test_1\\044_duplicate.jpg"
+        },
+        "image_names": {
+          "1": "024.jpg",
+          "2": "029.jpg",
+          "3": "034.jpg",
+          "4": "039.jpg",
+          "5": "044_duplicate.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "reason": "Same composition with only exposure/brightness difference",
+            "confidence": "high"
+          },
+          {
+            "indices": [
+              4,
+              5
+            ],
+            "reason": "Same composition with only minor post-processing differences",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          3
+        ],
+        "analysis": "Images 1 and 2 show the same dining room scene with slight exposure differences. Images 4 and 5 show the same kitchen scene with minor post-processing differences. Image 3 is unique, showing a different angle of the kitchen.",
+        "window_idx": 2,
+        "image_mapping": {
+          "1": "test_1\\044_duplicate.jpg",
+          "2": "test_1\\049.jpg",
+          "3": "test_1\\054.jpg",
+          "4": "test_1\\059.jpg",
+          "5": "test_1\\064.jpg"
+        },
+        "image_names": {
+          "1": "044_duplicate.jpg",
+          "2": "049.jpg",
+          "3": "054.jpg",
+          "4": "059.jpg",
+          "5": "064.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              4,
+              5
+            ],
+            "reason": "Same composition with only minor framing differences",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          2,
+          3
+        ],
+        "analysis": "Images 4 and 5 show the same kitchen scene from nearly identical angles with only slight framing differences. Images 1, 2, and 3 are distinct in composition and angle.",
+        "window_idx": 3,
+        "image_mapping": {
+          "1": "test_1\\064.jpg",
+          "2": "test_1\\069.jpg",
+          "3": "test_1\\074.jpg",
+          "4": "test_1\\079.jpg",
+          "5": "test_1\\084.jpg"
+        },
+        "image_names": {
+          "1": "064.jpg",
+          "2": "069.jpg",
+          "3": "074.jpg",
+          "4": "079.jpg",
+          "5": "084.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions, with different angles or rooms.",
+        "window_idx": 4,
+        "image_mapping": {
+          "1": "test_1\\084.jpg",
+          "2": "test_1\\089.jpg",
+          "3": "test_1\\094.jpg",
+          "4": "test_1\\099.jpg",
+          "5": "test_1\\104.jpg"
+        },
+        "image_names": {
+          "1": "084.jpg",
+          "2": "089.jpg",
+          "3": "094.jpg",
+          "4": "099.jpg",
+          "5": "104.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions. Each image captures a different angle or part of the rooms, providing unique perspectives.",
+        "window_idx": 5,
+        "image_mapping": {
+          "1": "test_1\\104.jpg",
+          "2": "test_1\\109.jpg",
+          "3": "test_1\\114.jpg",
+          "4": "test_1\\119.jpg",
+          "5": "test_1\\124.jpg"
+        },
+        "image_names": {
+          "1": "104.jpg",
+          "2": "109.jpg",
+          "3": "114.jpg",
+          "4": "119.jpg",
+          "5": "124.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions",
+        "window_idx": 6,
+        "image_mapping": {
+          "1": "test_1\\124.jpg",
+          "2": "test_1\\129.jpg",
+          "3": "test_1\\134.jpg",
+          "4": "test_1\\139.jpg",
+          "5": "test_1\\144.jpg"
+        },
+        "image_names": {
+          "1": "124.jpg",
+          "2": "129.jpg",
+          "3": "134.jpg",
+          "4": "139.jpg",
+          "5": "144.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "reason": "Same composition with only minor post-processing differences",
+            "confidence": "high"
+          },
+          {
+            "indices": [
+              4,
+              5
+            ],
+            "reason": "Same composition with only minor post-processing differences",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1
+        ],
+        "analysis": "Images 2 and 3 show the same bathroom vanity from nearly identical angles with slight processing differences. Images 4 and 5 show the same shower area with minor differences. Image 1 is unique.",
+        "window_idx": 7,
+        "image_mapping": {
+          "1": "test_1\\144.jpg",
+          "2": "test_1\\149_duplicate.jpg",
+          "3": "test_1\\154.jpg",
+          "4": "test_1\\159_duplicate.jpg",
+          "5": "test_1\\164.jpg"
+        },
+        "image_names": {
+          "1": "144.jpg",
+          "2": "149_duplicate.jpg",
+          "3": "154.jpg",
+          "4": "159_duplicate.jpg",
+          "5": "164.jpg"
+        }
+      }
+    ],
+    "duplicate_chains": [
+      [
+        "019.jpg",
+        "024.jpg"
+      ],
+      [
+        "044_duplicate.jpg",
+        "049.jpg"
+      ],
+      [
+        "059.jpg",
+        "064.jpg"
+      ],
+      [
+        "079.jpg",
+        "084.jpg"
+      ],
+      [
+        "149_duplicate.jpg",
+        "154.jpg"
+      ],
+      [
+        "159_duplicate.jpg",
+        "164.jpg"
+      ]
+    ],
+    "images_to_remove": [
+      "019.jpg",
+      "044_duplicate.jpg",
+      "059.jpg",
+      "079.jpg",
+      "149_duplicate.jpg",
+      "159_duplicate.jpg"
+    ],
+    "images_to_keep": [
+      "004.jpg",
+      "009.jpg",
+      "014.jpg",
+      "024.jpg",
+      "029.jpg",
+      "034.jpg",
+      "039.jpg",
+      "049.jpg",
+      "054.jpg",
+      "064.jpg",
+      "069.jpg",
+      "074.jpg",
+      "084.jpg",
+      "089.jpg",
+      "094.jpg",
+      "099.jpg",
+      "104.jpg",
+      "109.jpg",
+      "114.jpg",
+      "119.jpg",
+      "124.jpg",
+      "129.jpg",
+      "134.jpg",
+      "139.jpg",
+      "144.jpg",
+      "154.jpg",
+      "164.jpg"
+    ],
+    "groundtruth": [
+      "044_duplicate.jpg",
+      "149_duplicate.jpg",
+      "159_duplicate.jpg"
+    ],
+    "metrics": {
+      "true_positives": 3,
+      "false_positives": 3,
+      "false_negatives": 0,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1_score": 0.6666666666666666,
+      "pairs_found": 3,
+      "pairs_missed": 0,
+      "false_chains": 3,
+      "total_chains": 6,
+      "pair_precision": 0.5,
+      "pair_recall": 1.0,
+      "pair_f1": 0.6666666666666666,
+      "predicted_duplicates": [
+        "149_duplicate.jpg",
+        "079.jpg",
+        "019.jpg",
+        "044_duplicate.jpg",
+        "059.jpg",
+        "159_duplicate.jpg"
+      ],
+      "actual_duplicates": [
+        "149_duplicate.jpg",
+        "159_duplicate.jpg",
+        "044_duplicate.jpg"
+      ],
+      "correctly_found": [
+        "149_duplicate.jpg",
+        "159_duplicate.jpg",
+        "044_duplicate.jpg"
+      ],
+      "missed": [],
+      "false_alarms": [
+        "019.jpg",
+        "079.jpg",
+        "059.jpg"
+      ],
+      "duplicate_chains": [
+        [
+          "019.jpg",
+          "024.jpg"
+        ],
+        [
+          "044_duplicate.jpg",
+          "049.jpg"
+        ],
+        [
+          "059.jpg",
+          "064.jpg"
+        ],
+        [
+          "079.jpg",
+          "084.jpg"
+        ],
+        [
+          "149_duplicate.jpg",
+          "154.jpg"
+        ],
+        [
+          "159_duplicate.jpg",
+          "164.jpg"
+        ]
+      ]
+    }
+  },
+  "test_2": {
+    "folder": "test_2",
+    "total_images": 107,
+    "total_canvases": 27,
+    "window_size": 5,
+    "overlap": 1,
+    "canvas_results": [
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions",
+        "window_idx": 0,
+        "image_mapping": {
+          "1": "test_2\\0004.jpg",
+          "2": "test_2\\0009.jpg",
+          "3": "test_2\\0014.jpg",
+          "4": "test_2\\0019.jpg",
+          "5": "test_2\\0024.jpg"
+        },
+        "image_names": {
+          "1": "0004.jpg",
+          "2": "0009.jpg",
+          "3": "0014.jpg",
+          "4": "0019.jpg",
+          "5": "0024.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions",
+        "window_idx": 1,
+        "image_mapping": {
+          "1": "test_2\\0024.jpg",
+          "2": "test_2\\0029.jpg",
+          "3": "test_2\\0034.jpg",
+          "4": "test_2\\0039.jpg",
+          "5": "test_2\\0044.jpg"
+        },
+        "image_names": {
+          "1": "0024.jpg",
+          "2": "0029.jpg",
+          "3": "0034.jpg",
+          "4": "0039.jpg",
+          "5": "0044.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions",
+        "window_idx": 2,
+        "image_mapping": {
+          "1": "test_2\\0044.jpg",
+          "2": "test_2\\0049.jpg",
+          "3": "test_2\\0054.jpg",
+          "4": "test_2\\0059.jpg",
+          "5": "test_2\\0064.jpg"
+        },
+        "image_names": {
+          "1": "0044.jpg",
+          "2": "0049.jpg",
+          "3": "0054.jpg",
+          "4": "0059.jpg",
+          "5": "0064.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              3,
+              4
+            ],
+            "reason": "Same composition with only slight framing differences",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          2,
+          5
+        ],
+        "analysis": "Images 3 and 4 show the same scene with minor framing differences. Images 1, 2, and 5 are distinct.",
+        "window_idx": 3,
+        "image_mapping": {
+          "1": "test_2\\0064.jpg",
+          "2": "test_2\\0069.jpg",
+          "3": "test_2\\0074_duplicate.jpg",
+          "4": "test_2\\0079.jpg",
+          "5": "test_2\\0084.jpg"
+        },
+        "image_names": {
+          "1": "0064.jpg",
+          "2": "0069.jpg",
+          "3": "0074_duplicate.jpg",
+          "4": "0079.jpg",
+          "5": "0084.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions",
+        "window_idx": 4,
+        "image_mapping": {
+          "1": "test_2\\0084.jpg",
+          "2": "test_2\\0089.jpg",
+          "3": "test_2\\0094.jpg",
+          "4": "test_2\\0099_duplicate.jpg",
+          "5": "test_2\\0104_duplicate.jpg"
+        },
+        "image_names": {
+          "1": "0084.jpg",
+          "2": "0089.jpg",
+          "3": "0094.jpg",
+          "4": "0099_duplicate.jpg",
+          "5": "0104_duplicate.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              2,
+              4
+            ],
+            "reason": "Same composition with only minor differences in framing and exposure",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          3,
+          5
+        ],
+        "analysis": "Images 2 and 4 are duplicates showing the same scene with minor differences. Images 1, 3, and 5 show distinct compositions or angles.",
+        "window_idx": 5,
+        "image_mapping": {
+          "1": "test_2\\0104_duplicate.jpg",
+          "2": "test_2\\0109.jpg",
+          "3": "test_2\\0114.jpg",
+          "4": "test_2\\0119.jpg",
+          "5": "test_2\\0124.jpg"
+        },
+        "image_names": {
+          "1": "0104_duplicate.jpg",
+          "2": "0109.jpg",
+          "3": "0114.jpg",
+          "4": "0119.jpg",
+          "5": "0124.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              3,
+              5
+            ],
+            "reason": "Same composition with only slight angle difference",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          2,
+          4
+        ],
+        "analysis": "Images 3 and 5 show the kitchen from nearly the same position with only a slight angle difference. Images 1, 2, and 4 are distinct in composition.",
+        "window_idx": 6,
+        "image_mapping": {
+          "1": "test_2\\0124.jpg",
+          "2": "test_2\\0129.jpg",
+          "3": "test_2\\0134.jpg",
+          "4": "test_2\\0139.jpg",
+          "5": "test_2\\0144.jpg"
+        },
+        "image_names": {
+          "1": "0124.jpg",
+          "2": "0129.jpg",
+          "3": "0134.jpg",
+          "4": "0139.jpg",
+          "5": "0144.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "reason": "Same composition with only exposure/brightness difference",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          2,
+          4,
+          5
+        ],
+        "analysis": "Images 1 and 3 are duplicates showing the same kitchen scene with minor differences in brightness. Images 2, 4, and 5 show distinct compositions.",
+        "window_idx": 7,
+        "image_mapping": {
+          "1": "test_2\\0144.jpg",
+          "2": "test_2\\0149.jpg",
+          "3": "test_2\\0154.jpg",
+          "4": "test_2\\0159.jpg",
+          "5": "test_2\\0164.jpg"
+        },
+        "image_names": {
+          "1": "0144.jpg",
+          "2": "0149.jpg",
+          "3": "0154.jpg",
+          "4": "0159.jpg",
+          "5": "0164.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "reason": "Same composition with only minor differences in decor and angle",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          4,
+          5
+        ],
+        "analysis": "Images 2 and 3 show the same dining area from nearly the same angle with minor decor differences. Images 1, 4, and 5 depict different rooms or significantly different angles.",
+        "window_idx": 8,
+        "image_mapping": {
+          "1": "test_2\\0164.jpg",
+          "2": "test_2\\0169.jpg",
+          "3": "test_2\\0174.jpg",
+          "4": "test_2\\0179.jpg",
+          "5": "test_2\\0184.jpg"
+        },
+        "image_names": {
+          "1": "0164.jpg",
+          "2": "0169.jpg",
+          "3": "0174.jpg",
+          "4": "0179.jpg",
+          "5": "0184.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "reason": "Same composition with only minor differences in framing and exposure",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          2,
+          4,
+          5
+        ],
+        "analysis": "Images 1 and 3 show the same dining room from nearly the same angle with minor differences. Image 2 shows the dining room from a different angle, and images 4 and 5 show a different room.",
+        "window_idx": 9,
+        "image_mapping": {
+          "1": "test_2\\0184.jpg",
+          "2": "test_2\\0189.jpg",
+          "3": "test_2\\0194.jpg",
+          "4": "test_2\\0199.jpg",
+          "5": "test_2\\0204.jpg"
+        },
+        "image_names": {
+          "1": "0184.jpg",
+          "2": "0189.jpg",
+          "3": "0194.jpg",
+          "4": "0199.jpg",
+          "5": "0204.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions",
+        "window_idx": 10,
+        "image_mapping": {
+          "1": "test_2\\0204.jpg",
+          "2": "test_2\\0209.jpg",
+          "3": "test_2\\0214.jpg",
+          "4": "test_2\\0219.jpg",
+          "5": "test_2\\0224_duplicate.jpg"
+        },
+        "image_names": {
+          "1": "0204.jpg",
+          "2": "0209.jpg",
+          "3": "0214.jpg",
+          "4": "0219.jpg",
+          "5": "0224_duplicate.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "reason": "Same composition with only minor differences in angle and framing",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          4,
+          5
+        ],
+        "analysis": "Images 2 and 3 show the same bedroom from a very similar angle with only slight differences in framing. Images 1, 4, and 5 show distinct compositions.",
+        "window_idx": 11,
+        "image_mapping": {
+          "1": "test_2\\0224_duplicate.jpg",
+          "2": "test_2\\0229.jpg",
+          "3": "test_2\\0234.jpg",
+          "4": "test_2\\0239.jpg",
+          "5": "test_2\\0244.jpg"
+        },
+        "image_names": {
+          "1": "0224_duplicate.jpg",
+          "2": "0229.jpg",
+          "3": "0234.jpg",
+          "4": "0239.jpg",
+          "5": "0244.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions. Each image captures a different angle or part of the rooms, providing unique perspectives.",
+        "window_idx": 12,
+        "image_mapping": {
+          "1": "test_2\\0244.jpg",
+          "2": "test_2\\0249.jpg",
+          "3": "test_2\\0254.jpg",
+          "4": "test_2\\0259.jpg",
+          "5": "test_2\\0264.jpg"
+        },
+        "image_names": {
+          "1": "0244.jpg",
+          "2": "0249.jpg",
+          "3": "0254.jpg",
+          "4": "0259.jpg",
+          "5": "0264.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions. Each image captures a different angle or part of the rooms, providing unique perspectives.",
+        "window_idx": 13,
+        "image_mapping": {
+          "1": "test_2\\0264.jpg",
+          "2": "test_2\\0269.jpg",
+          "3": "test_2\\0274.jpg",
+          "4": "test_2\\0279.jpg",
+          "5": "test_2\\0284.jpg"
+        },
+        "image_names": {
+          "1": "0264.jpg",
+          "2": "0269.jpg",
+          "3": "0274.jpg",
+          "4": "0279.jpg",
+          "5": "0284.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "reason": "Same composition with only minor differences in angle and exposure",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          4,
+          5
+        ],
+        "analysis": "Images 2 and 3 show the same bar area from nearly the same position with slight differences in angle and lighting. Images 1, 4, and 5 depict different areas or perspectives.",
+        "window_idx": 14,
+        "image_mapping": {
+          "1": "test_2\\0284.jpg",
+          "2": "test_2\\0289.jpg",
+          "3": "test_2\\0293.jpg",
+          "4": "test_2\\0299.jpg",
+          "5": "test_2\\0304.jpg"
+        },
+        "image_names": {
+          "1": "0284.jpg",
+          "2": "0289.jpg",
+          "3": "0293.jpg",
+          "4": "0299.jpg",
+          "5": "0304.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions. Each image captures different angles or parts of the rooms, providing unique perspectives.",
+        "window_idx": 15,
+        "image_mapping": {
+          "1": "test_2\\0304.jpg",
+          "2": "test_2\\0309.jpg",
+          "3": "test_2\\0314.jpg",
+          "4": "test_2\\0319.jpg",
+          "5": "test_2\\0324.jpg"
+        },
+        "image_names": {
+          "1": "0304.jpg",
+          "2": "0309.jpg",
+          "3": "0314.jpg",
+          "4": "0319.jpg",
+          "5": "0324.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "reason": "Same composition with only minor differences in angle and framing",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          4,
+          5
+        ],
+        "analysis": "Images 2 and 3 show the same room from nearly the same position with slight differences. Other images are distinct.",
+        "window_idx": 16,
+        "image_mapping": {
+          "1": "test_2\\0324.jpg",
+          "2": "test_2\\0329.jpg",
+          "3": "test_2\\0334.jpg",
+          "4": "test_2\\0339.jpg",
+          "5": "test_2\\0344.jpg"
+        },
+        "image_names": {
+          "1": "0324.jpg",
+          "2": "0329.jpg",
+          "3": "0334.jpg",
+          "4": "0339.jpg",
+          "5": "0344.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions",
+        "window_idx": 17,
+        "image_mapping": {
+          "1": "test_2\\0344.jpg",
+          "2": "test_2\\0349.jpg",
+          "3": "test_2\\0354.jpg",
+          "4": "test_2\\0359.jpg",
+          "5": "test_2\\0364.jpg"
+        },
+        "image_names": {
+          "1": "0344.jpg",
+          "2": "0349.jpg",
+          "3": "0354.jpg",
+          "4": "0359.jpg",
+          "5": "0364.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "reason": "Same composition with only minor angle difference",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          4,
+          5
+        ],
+        "analysis": "Images 2 and 3 show the same room with very similar composition, while images 1, 4, and 5 depict different scenes.",
+        "window_idx": 18,
+        "image_mapping": {
+          "1": "test_2\\0364.jpg",
+          "2": "test_2\\0369.jpg",
+          "3": "test_2\\0374.jpg",
+          "4": "test_2\\0379.jpg",
+          "5": "test_2\\0384.jpg"
+        },
+        "image_names": {
+          "1": "0364.jpg",
+          "2": "0369.jpg",
+          "3": "0374.jpg",
+          "4": "0379.jpg",
+          "5": "0384.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              3,
+              4
+            ],
+            "reason": "Same composition with only slight angle difference",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          2,
+          5
+        ],
+        "analysis": "Images 3 and 4 show the same hallway from a very similar angle, making them duplicates. Images 1, 2, and 5 are unique in composition and angle.",
+        "window_idx": 19,
+        "image_mapping": {
+          "1": "test_2\\0384.jpg",
+          "2": "test_2\\0389.jpg",
+          "3": "test_2\\0394.jpg",
+          "4": "test_2\\0399.jpg",
+          "5": "test_2\\0404.jpg"
+        },
+        "image_names": {
+          "1": "0384.jpg",
+          "2": "0389.jpg",
+          "3": "0394.jpg",
+          "4": "0399.jpg",
+          "5": "0404.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "reason": "Same composition with only exposure/brightness difference",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          3,
+          4,
+          5
+        ],
+        "analysis": "Images 1 and 2 show the same scene from nearly the same position with minor differences in exposure. Images 3, 4, and 5 depict different areas or angles.",
+        "window_idx": 20,
+        "image_mapping": {
+          "1": "test_2\\0404.jpg",
+          "2": "test_2\\0409.jpg",
+          "3": "test_2\\0414.jpg",
+          "4": "test_2\\0419.jpg",
+          "5": "test_2\\0424.jpg"
+        },
+        "image_names": {
+          "1": "0404.jpg",
+          "2": "0409.jpg",
+          "3": "0414.jpg",
+          "4": "0419.jpg",
+          "5": "0424.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              3,
+              4
+            ],
+            "reason": "Same room with very similar composition and angle",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          2,
+          5
+        ],
+        "analysis": "Images 3 and 4 show the same room from nearly the same angle with minimal differences. Images 1, 2, and 5 are distinct in composition and angle.",
+        "window_idx": 21,
+        "image_mapping": {
+          "1": "test_2\\0424.jpg",
+          "2": "test_2\\0429.jpg",
+          "3": "test_2\\0434.jpg",
+          "4": "test_2\\0439.jpg",
+          "5": "test_2\\0444.jpg"
+        },
+        "image_names": {
+          "1": "0424.jpg",
+          "2": "0429.jpg",
+          "3": "0434.jpg",
+          "4": "0439.jpg",
+          "5": "0444.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              3,
+              4
+            ],
+            "reason": "Same room and composition with minor differences in angle and framing",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          2,
+          5
+        ],
+        "analysis": "Images 3 and 4 show the same room with very similar composition, while images 1, 2, and 5 depict distinct scenes.",
+        "window_idx": 22,
+        "image_mapping": {
+          "1": "test_2\\0444.jpg",
+          "2": "test_2\\0449.jpg",
+          "3": "test_2\\0454.jpg",
+          "4": "test_2\\0459.jpg",
+          "5": "test_2\\0464.jpg"
+        },
+        "image_names": {
+          "1": "0444.jpg",
+          "2": "0449.jpg",
+          "3": "0454.jpg",
+          "4": "0459.jpg",
+          "5": "0464.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions",
+        "window_idx": 23,
+        "image_mapping": {
+          "1": "test_2\\0464.jpg",
+          "2": "test_2\\0469.jpg",
+          "3": "test_2\\0474.jpg",
+          "4": "test_2\\0479.jpg",
+          "5": "test_2\\0484.jpg"
+        },
+        "image_names": {
+          "1": "0464.jpg",
+          "2": "0469.jpg",
+          "3": "0474.jpg",
+          "4": "0479.jpg",
+          "5": "0484.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions",
+        "window_idx": 24,
+        "image_mapping": {
+          "1": "test_2\\0484.jpg",
+          "2": "test_2\\0489.jpg",
+          "3": "test_2\\0494.jpg",
+          "4": "test_2\\0499.jpg",
+          "5": "test_2\\0504.jpg"
+        },
+        "image_names": {
+          "1": "0484.jpg",
+          "2": "0489.jpg",
+          "3": "0494.jpg",
+          "4": "0499.jpg",
+          "5": "0504.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              2,
+              4
+            ],
+            "reason": "Same composition with only minor differences in framing and exposure",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          3,
+          5
+        ],
+        "analysis": "Images 2 and 4 show the same view of the house with slight differences in framing and exposure. Images 1, 3, and 5 are distinct in composition and angle.",
+        "window_idx": 25,
+        "image_mapping": {
+          "1": "test_2\\0504.jpg",
+          "2": "test_2\\0509.jpg",
+          "3": "test_2\\0514.jpg",
+          "4": "test_2\\0519.jpg",
+          "5": "test_2\\0524.jpg"
+        },
+        "image_names": {
+          "1": "0504.jpg",
+          "2": "0509.jpg",
+          "3": "0514.jpg",
+          "4": "0519.jpg",
+          "5": "0524.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3
+        ],
+        "analysis": "All images show distinct compositions. Image 1 and 2 depict different angles of the same outdoor area, while Image 3 shows a different scene entirely.",
+        "window_idx": 26,
+        "image_mapping": {
+          "1": "test_2\\0524.jpg",
+          "2": "test_2\\0529.jpg",
+          "3": "test_2\\0534.jpg"
+        },
+        "image_names": {
+          "1": "0524.jpg",
+          "2": "0529.jpg",
+          "3": "0534.jpg"
+        }
+      }
+    ],
+    "duplicate_chains": [
+      [
+        "0074_duplicate.jpg",
+        "0079.jpg"
+      ],
+      [
+        "0109.jpg",
+        "0119.jpg"
+      ],
+      [
+        "0134.jpg",
+        "0144.jpg",
+        "0154.jpg"
+      ],
+      [
+        "0169.jpg",
+        "0174.jpg"
+      ],
+      [
+        "0184.jpg",
+        "0194.jpg"
+      ],
+      [
+        "0229.jpg",
+        "0234.jpg"
+      ],
+      [
+        "0289.jpg",
+        "0293.jpg"
+      ],
+      [
+        "0329.jpg",
+        "0334.jpg"
+      ],
+      [
+        "0369.jpg",
+        "0374.jpg"
+      ],
+      [
+        "0394.jpg",
+        "0399.jpg"
+      ],
+      [
+        "0404.jpg",
+        "0409.jpg"
+      ],
+      [
+        "0434.jpg",
+        "0439.jpg"
+      ],
+      [
+        "0454.jpg",
+        "0459.jpg"
+      ],
+      [
+        "0509.jpg",
+        "0519.jpg"
+      ]
+    ],
+    "images_to_remove": [
+      "0074_duplicate.jpg",
+      "0109.jpg",
+      "0134.jpg",
+      "0169.jpg",
+      "0184.jpg",
+      "0229.jpg",
+      "0289.jpg",
+      "0329.jpg",
+      "0369.jpg",
+      "0394.jpg",
+      "0404.jpg",
+      "0434.jpg",
+      "0454.jpg",
+      "0509.jpg"
+    ],
+    "images_to_keep": [
+      "0004.jpg",
+      "0009.jpg",
+      "0014.jpg",
+      "0019.jpg",
+      "0024.jpg",
+      "0029.jpg",
+      "0034.jpg",
+      "0039.jpg",
+      "0044.jpg",
+      "0049.jpg",
+      "0054.jpg",
+      "0059.jpg",
+      "0064.jpg",
+      "0069.jpg",
+      "0079.jpg",
+      "0084.jpg",
+      "0089.jpg",
+      "0094.jpg",
+      "0099_duplicate.jpg",
+      "0104_duplicate.jpg",
+      "0114.jpg",
+      "0119.jpg",
+      "0124.jpg",
+      "0129.jpg",
+      "0139.jpg",
+      "0144.jpg",
+      "0149.jpg",
+      "0154.jpg",
+      "0159.jpg",
+      "0164.jpg",
+      "0174.jpg",
+      "0179.jpg",
+      "0189.jpg",
+      "0194.jpg",
+      "0199.jpg",
+      "0204.jpg",
+      "0209.jpg",
+      "0214.jpg",
+      "0219.jpg",
+      "0224_duplicate.jpg",
+      "0234.jpg",
+      "0239.jpg",
+      "0244.jpg",
+      "0249.jpg",
+      "0254.jpg",
+      "0259.jpg",
+      "0264.jpg",
+      "0269.jpg",
+      "0274.jpg",
+      "0279.jpg",
+      "0284.jpg",
+      "0293.jpg",
+      "0299.jpg",
+      "0304.jpg",
+      "0309.jpg",
+      "0314.jpg",
+      "0319.jpg",
+      "0324.jpg",
+      "0334.jpg",
+      "0339.jpg",
+      "0344.jpg",
+      "0349.jpg",
+      "0354.jpg",
+      "0359.jpg",
+      "0364.jpg",
+      "0374.jpg",
+      "0379.jpg",
+      "0384.jpg",
+      "0389.jpg",
+      "0399.jpg",
+      "0409.jpg",
+      "0414.jpg",
+      "0419.jpg",
+      "0424.jpg",
+      "0429.jpg",
+      "0439.jpg",
+      "0444.jpg",
+      "0449.jpg",
+      "0459.jpg",
+      "0464.jpg",
+      "0469.jpg",
+      "0474.jpg",
+      "0479.jpg",
+      "0484.jpg",
+      "0489.jpg",
+      "0494.jpg",
+      "0499.jpg",
+      "0504.jpg",
+      "0514.jpg",
+      "0519.jpg",
+      "0524.jpg",
+      "0529.jpg",
+      "0534.jpg"
+    ],
+    "groundtruth": [
+      "0074_duplicate.jpg",
+      "0099_duplicate.jpg",
+      "0104_duplicate.jpg",
+      "0224_duplicate.jpg"
+    ],
+    "metrics": {
+      "true_positives": 1,
+      "false_positives": 13,
+      "false_negatives": 3,
+      "precision": 0.07142857142857142,
+      "recall": 0.25,
+      "f1_score": 0.11111111111111112,
+      "pairs_found": 1,
+      "pairs_missed": 3,
+      "false_chains": 13,
+      "total_chains": 14,
+      "pair_precision": 0.07142857142857142,
+      "pair_recall": 0.25,
+      "pair_f1": 0.11111111111111112,
+      "predicted_duplicates": [
+        "0329.jpg",
+        "0509.jpg",
+        "0454.jpg",
+        "0229.jpg",
+        "0134.jpg",
+        "0184.jpg",
+        "0404.jpg",
+        "0169.jpg",
+        "0074_duplicate.jpg",
+        "0109.jpg",
+        "0434.jpg",
+        "0394.jpg",
+        "0369.jpg",
+        "0289.jpg"
+      ],
+      "actual_duplicates": [
+        "0224_duplicate.jpg",
+        "0099_duplicate.jpg",
+        "0074_duplicate.jpg",
+        "0104_duplicate.jpg"
+      ],
+      "correctly_found": [
+        "0074_duplicate.jpg"
+      ],
+      "missed": [
+        "0224_duplicate.jpg",
+        "0099_duplicate.jpg",
+        "0104_duplicate.jpg"
+      ],
+      "false_alarms": [
+        "0329.jpg",
+        "0509.jpg",
+        "0454.jpg",
+        "0229.jpg",
+        "0134.jpg",
+        "0184.jpg",
+        "0404.jpg",
+        "0169.jpg",
+        "0109.jpg",
+        "0434.jpg",
+        "0394.jpg",
+        "0369.jpg",
+        "0289.jpg"
+      ],
+      "duplicate_chains": [
+        [
+          "0074_duplicate.jpg",
+          "0079.jpg"
+        ],
+        [
+          "0109.jpg",
+          "0119.jpg"
+        ],
+        [
+          "0134.jpg",
+          "0144.jpg",
+          "0154.jpg"
+        ],
+        [
+          "0169.jpg",
+          "0174.jpg"
+        ],
+        [
+          "0184.jpg",
+          "0194.jpg"
+        ],
+        [
+          "0229.jpg",
+          "0234.jpg"
+        ],
+        [
+          "0289.jpg",
+          "0293.jpg"
+        ],
+        [
+          "0329.jpg",
+          "0334.jpg"
+        ],
+        [
+          "0369.jpg",
+          "0374.jpg"
+        ],
+        [
+          "0394.jpg",
+          "0399.jpg"
+        ],
+        [
+          "0404.jpg",
+          "0409.jpg"
+        ],
+        [
+          "0434.jpg",
+          "0439.jpg"
+        ],
+        [
+          "0454.jpg",
+          "0459.jpg"
+        ],
+        [
+          "0509.jpg",
+          "0519.jpg"
+        ]
+      ]
+    }
+  },
+  "test_3": {
+    "folder": "test_3",
+    "total_images": 54,
+    "total_canvases": 14,
+    "window_size": 5,
+    "overlap": 1,
+    "canvas_results": [
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              1,
+              5
+            ],
+            "reason": "Same composition with only exposure/brightness difference",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          2,
+          3,
+          4
+        ],
+        "analysis": "Images 1 and 5 are duplicates with only exposure differences. Images 2, 3, and 4 show distinct compositions or angles.",
+        "window_idx": 0,
+        "image_mapping": {
+          "1": "test_3\\004_duplicate.jpg",
+          "2": "test_3\\009.jpg",
+          "3": "test_3\\014.jpg",
+          "4": "test_3\\019.jpg",
+          "5": "test_3\\024.jpg"
+        },
+        "image_names": {
+          "1": "004_duplicate.jpg",
+          "2": "009.jpg",
+          "3": "014.jpg",
+          "4": "019.jpg",
+          "5": "024.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions. Each image captures a different angle or part of the property, providing unique perspectives.",
+        "window_idx": 1,
+        "image_mapping": {
+          "1": "test_3\\024.jpg",
+          "2": "test_3\\029.jpg",
+          "3": "test_3\\034.jpg",
+          "4": "test_3\\039.jpg",
+          "5": "test_3\\044.jpg"
+        },
+        "image_names": {
+          "1": "024.jpg",
+          "2": "029.jpg",
+          "3": "034.jpg",
+          "4": "039.jpg",
+          "5": "044.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions",
+        "window_idx": 2,
+        "image_mapping": {
+          "1": "test_3\\044.jpg",
+          "2": "test_3\\049.jpg",
+          "3": "test_3\\054.jpg",
+          "4": "test_3\\059.jpg",
+          "5": "test_3\\064.jpg"
+        },
+        "image_names": {
+          "1": "044.jpg",
+          "2": "049.jpg",
+          "3": "054.jpg",
+          "4": "059.jpg",
+          "5": "064.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              2,
+              5
+            ],
+            "reason": "Same composition with only minor differences in lighting and framing",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          3,
+          4
+        ],
+        "analysis": "Images 2 and 5 show the same kitchen corner with very similar composition. Other images show distinct views or angles.",
+        "window_idx": 3,
+        "image_mapping": {
+          "1": "test_3\\064.jpg",
+          "2": "test_3\\069.jpg",
+          "3": "test_3\\074.jpg",
+          "4": "test_3\\079.jpg",
+          "5": "test_3\\084.jpg"
+        },
+        "image_names": {
+          "1": "064.jpg",
+          "2": "069.jpg",
+          "3": "074.jpg",
+          "4": "079.jpg",
+          "5": "084.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "reason": "Same composition with only minor differences in angle and exposure",
+            "confidence": "high"
+          },
+          {
+            "indices": [
+              4,
+              5
+            ],
+            "reason": "Same composition with only minor differences in angle and exposure",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1
+        ],
+        "analysis": "Images 2 and 3, as well as 4 and 5, show the same dining area with slight variations in angle and exposure. Image 1 is unique, showing a different part of the kitchen.",
+        "window_idx": 4,
+        "image_mapping": {
+          "1": "test_3\\084.jpg",
+          "2": "test_3\\089.jpg",
+          "3": "test_3\\094.jpg",
+          "4": "test_3\\099.jpg",
+          "5": "test_3\\104.jpg"
+        },
+        "image_names": {
+          "1": "084.jpg",
+          "2": "089.jpg",
+          "3": "094.jpg",
+          "4": "099.jpg",
+          "5": "104.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "reason": "Same room with very similar composition and angle",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          4,
+          5
+        ],
+        "analysis": "Images 2 and 3 show the same room from a very similar angle, making them duplicates. Images 1, 4, and 5 are distinct.",
+        "window_idx": 5,
+        "image_mapping": {
+          "1": "test_3\\104.jpg",
+          "2": "test_3\\109.jpg",
+          "3": "test_3\\114.jpg",
+          "4": "test_3\\119.jpg",
+          "5": "test_3\\124.jpg"
+        },
+        "image_names": {
+          "1": "104.jpg",
+          "2": "109.jpg",
+          "3": "114.jpg",
+          "4": "119.jpg",
+          "5": "124.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions",
+        "window_idx": 6,
+        "image_mapping": {
+          "1": "test_3\\124.jpg",
+          "2": "test_3\\129.jpg",
+          "3": "test_3\\134.jpg",
+          "4": "test_3\\139.jpg",
+          "5": "test_3\\144.jpg"
+        },
+        "image_names": {
+          "1": "124.jpg",
+          "2": "129.jpg",
+          "3": "134.jpg",
+          "4": "139.jpg",
+          "5": "144.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "reason": "Same composition with only minor differences in lighting and angle",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          4,
+          5
+        ],
+        "analysis": "Images 2 and 3 show the same bedroom from nearly the same angle with minor differences. Images 1, 4, and 5 are distinct in composition and angle.",
+        "window_idx": 7,
+        "image_mapping": {
+          "1": "test_3\\144.jpg",
+          "2": "test_3\\149.jpg",
+          "3": "test_3\\154.jpg",
+          "4": "test_3\\159.jpg",
+          "5": "test_3\\164.jpg"
+        },
+        "image_names": {
+          "1": "144.jpg",
+          "2": "149.jpg",
+          "3": "154.jpg",
+          "4": "159.jpg",
+          "5": "164.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "reason": "Same composition with only minor differences in angle and exposure",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          4,
+          5
+        ],
+        "analysis": "Images 2 and 3 show the same bathroom from nearly the same position with minor differences. Images 1, 4, and 5 are distinct.",
+        "window_idx": 8,
+        "image_mapping": {
+          "1": "test_3\\164.jpg",
+          "2": "test_3\\169.jpg",
+          "3": "test_3\\174.jpg",
+          "4": "test_3\\179.jpg",
+          "5": "test_3\\184.jpg"
+        },
+        "image_names": {
+          "1": "164.jpg",
+          "2": "169.jpg",
+          "3": "174.jpg",
+          "4": "179.jpg",
+          "5": "184.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions",
+        "window_idx": 9,
+        "image_mapping": {
+          "1": "test_3\\184.jpg",
+          "2": "test_3\\189.jpg",
+          "3": "test_3\\194.jpg",
+          "4": "test_3\\197.jpg",
+          "5": "test_3\\204.jpg"
+        },
+        "image_names": {
+          "1": "184.jpg",
+          "2": "189.jpg",
+          "3": "194.jpg",
+          "4": "197.jpg",
+          "5": "204.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions",
+        "window_idx": 10,
+        "image_mapping": {
+          "1": "test_3\\204.jpg",
+          "2": "test_3\\209.jpg",
+          "3": "test_3\\214.jpg",
+          "4": "test_3\\219.jpg",
+          "5": "test_3\\224.jpg"
+        },
+        "image_names": {
+          "1": "204.jpg",
+          "2": "209.jpg",
+          "3": "214.jpg",
+          "4": "219.jpg",
+          "5": "224.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions. Each photo captures a different angle or part of the property, with no duplicates present.",
+        "window_idx": 11,
+        "image_mapping": {
+          "1": "test_3\\224.jpg",
+          "2": "test_3\\229.jpg",
+          "3": "test_3\\234.jpg",
+          "4": "test_3\\239.jpg",
+          "5": "test_3\\244.jpg"
+        },
+        "image_names": {
+          "1": "224.jpg",
+          "2": "229.jpg",
+          "3": "234.jpg",
+          "4": "239.jpg",
+          "5": "244.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "reason": "Same composition with only exposure/brightness difference",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          3,
+          4,
+          5
+        ],
+        "analysis": "Images 1 and 2 show the same scene with minor differences in brightness. Images 3, 4, and 5 depict different angles or parts of the property.",
+        "window_idx": 12,
+        "image_mapping": {
+          "1": "test_3\\244.jpg",
+          "2": "test_3\\249.jpg",
+          "3": "test_3\\252.jpg",
+          "4": "test_3\\259.jpg",
+          "5": "test_3\\264.jpg"
+        },
+        "image_names": {
+          "1": "244.jpg",
+          "2": "249.jpg",
+          "3": "252.jpg",
+          "4": "259.jpg",
+          "5": "264.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2
+        ],
+        "analysis": "All images show distinct compositions with different angles and perspectives.",
+        "window_idx": 13,
+        "image_mapping": {
+          "1": "test_3\\264.jpg",
+          "2": "test_3\\267.jpg"
+        },
+        "image_names": {
+          "1": "264.jpg",
+          "2": "267.jpg"
+        }
+      }
+    ],
+    "duplicate_chains": [
+      [
+        "004_duplicate.jpg",
+        "024.jpg"
+      ],
+      [
+        "069.jpg",
+        "084.jpg"
+      ],
+      [
+        "089.jpg",
+        "094.jpg"
+      ],
+      [
+        "099.jpg",
+        "104.jpg"
+      ],
+      [
+        "109.jpg",
+        "114.jpg"
+      ],
+      [
+        "149.jpg",
+        "154.jpg"
+      ],
+      [
+        "169.jpg",
+        "174.jpg"
+      ],
+      [
+        "244.jpg",
+        "249.jpg"
+      ]
+    ],
+    "images_to_remove": [
+      "004_duplicate.jpg",
+      "069.jpg",
+      "089.jpg",
+      "099.jpg",
+      "109.jpg",
+      "149.jpg",
+      "169.jpg",
+      "244.jpg"
+    ],
+    "images_to_keep": [
+      "009.jpg",
+      "014.jpg",
+      "019.jpg",
+      "024.jpg",
+      "029.jpg",
+      "034.jpg",
+      "039.jpg",
+      "044.jpg",
+      "049.jpg",
+      "054.jpg",
+      "059.jpg",
+      "064.jpg",
+      "074.jpg",
+      "079.jpg",
+      "084.jpg",
+      "094.jpg",
+      "104.jpg",
+      "114.jpg",
+      "119.jpg",
+      "124.jpg",
+      "129.jpg",
+      "134.jpg",
+      "139.jpg",
+      "144.jpg",
+      "154.jpg",
+      "159.jpg",
+      "164.jpg",
+      "174.jpg",
+      "179.jpg",
+      "184.jpg",
+      "189.jpg",
+      "194.jpg",
+      "197.jpg",
+      "204.jpg",
+      "209.jpg",
+      "214.jpg",
+      "219.jpg",
+      "224.jpg",
+      "229.jpg",
+      "234.jpg",
+      "239.jpg",
+      "249.jpg",
+      "252.jpg",
+      "259.jpg",
+      "264.jpg",
+      "267.jpg"
+    ],
+    "groundtruth": [
+      "004_duplicate.jpg"
+    ],
+    "metrics": {
+      "true_positives": 1,
+      "false_positives": 7,
+      "false_negatives": 0,
+      "precision": 0.125,
+      "recall": 1.0,
+      "f1_score": 0.2222222222222222,
+      "pairs_found": 1,
+      "pairs_missed": 0,
+      "false_chains": 7,
+      "total_chains": 8,
+      "pair_precision": 0.125,
+      "pair_recall": 1.0,
+      "pair_f1": 0.2222222222222222,
+      "predicted_duplicates": [
+        "069.jpg",
+        "109.jpg",
+        "004_duplicate.jpg",
+        "244.jpg",
+        "149.jpg",
+        "089.jpg",
+        "099.jpg",
+        "169.jpg"
+      ],
+      "actual_duplicates": [
+        "004_duplicate.jpg"
+      ],
+      "correctly_found": [
+        "004_duplicate.jpg"
+      ],
+      "missed": [],
+      "false_alarms": [
+        "069.jpg",
+        "109.jpg",
+        "244.jpg",
+        "149.jpg",
+        "089.jpg",
+        "099.jpg",
+        "169.jpg"
+      ],
+      "duplicate_chains": [
+        [
+          "004_duplicate.jpg",
+          "024.jpg"
+        ],
+        [
+          "069.jpg",
+          "084.jpg"
+        ],
+        [
+          "089.jpg",
+          "094.jpg"
+        ],
+        [
+          "099.jpg",
+          "104.jpg"
+        ],
+        [
+          "109.jpg",
+          "114.jpg"
+        ],
+        [
+          "149.jpg",
+          "154.jpg"
+        ],
+        [
+          "169.jpg",
+          "174.jpg"
+        ],
+        [
+          "244.jpg",
+          "249.jpg"
+        ]
+      ]
+    }
+  },
+  "test_4": {
+    "folder": "test_4",
+    "total_images": 92,
+    "total_canvases": 23,
+    "window_size": 5,
+    "overlap": 1,
+    "canvas_results": [
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions. Each image captures the property from a different angle or lighting condition, providing unique perspectives.",
+        "window_idx": 0,
+        "image_mapping": {
+          "1": "test_4\\DJI_20251125160056_0648_D.jpg",
+          "2": "test_4\\DJI_20251125160116_0651_D.jpg",
+          "3": "test_4\\DJI_20251125160144_0654_D.jpg",
+          "4": "test_4\\DJI_20251125164741_0670_D_re_edit_e6a74749-fafe-47ff-97da-3ff7e673f151.jpg",
+          "5": "test_4\\DJI_20251125164843_0676_D.jpg"
+        },
+        "image_names": {
+          "1": "DJI_20251125160056_0648_D.jpg",
+          "2": "DJI_20251125160116_0651_D.jpg",
+          "3": "DJI_20251125160144_0654_D.jpg",
+          "4": "DJI_20251125164741_0670_D_re_edit_e6a74749-fafe-47ff-97da-3ff7e673f151.jpg",
+          "5": "DJI_20251125164843_0676_D.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "reason": "Same composition with only exposure/brightness difference",
+            "confidence": "high"
+          },
+          {
+            "indices": [
+              4,
+              5
+            ],
+            "reason": "Same composition with only exposure/brightness difference",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          2
+        ],
+        "analysis": "Images 1 and 3, as well as 4 and 5, are duplicates due to identical compositions with only exposure differences. Image 2 is unique.",
+        "window_idx": 1,
+        "image_mapping": {
+          "1": "test_4\\DJI_20251125164843_0676_D.jpg",
+          "2": "test_4\\DJI_20251125164906_0679_D.jpg",
+          "3": "test_4\\DJI_20251125164932_0682_D.jpg",
+          "4": "test_4\\DJI_20251125171540_0685_D.jpg",
+          "5": "test_4\\DJI_20251125171750_0688_D.jpg"
+        },
+        "image_names": {
+          "1": "DJI_20251125164843_0676_D.jpg",
+          "2": "DJI_20251125164906_0679_D.jpg",
+          "3": "DJI_20251125164932_0682_D.jpg",
+          "4": "DJI_20251125171540_0685_D.jpg",
+          "5": "DJI_20251125171750_0688_D.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              2,
+              4
+            ],
+            "reason": "Same composition with only minor differences in lighting and angle",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          3,
+          5
+        ],
+        "analysis": "Images 2 and 4 show the same bathroom scene with very similar composition, while images 1, 3, and 5 are distinct.",
+        "window_idx": 2,
+        "image_mapping": {
+          "1": "test_4\\DJI_20251125171750_0688_D.jpg",
+          "2": "test_4\\DSC05982.jpg",
+          "3": "test_4\\DSC05987.jpg",
+          "4": "test_4\\DSC05992.jpg",
+          "5": "test_4\\DSC05997.jpg"
+        },
+        "image_names": {
+          "1": "DJI_20251125171750_0688_D.jpg",
+          "2": "DSC05982.jpg",
+          "3": "DSC05987.jpg",
+          "4": "DSC05992.jpg",
+          "5": "DSC05997.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "reason": "Same composition with only minor differences in lighting and angle",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          4,
+          5
+        ],
+        "analysis": "Images 2 and 3 show the same bedroom scene with very similar composition, while images 1, 4, and 5 depict different views or rooms.",
+        "window_idx": 3,
+        "image_mapping": {
+          "1": "test_4\\DSC05997.jpg",
+          "2": "test_4\\DSC06002_duplicate.jpg",
+          "3": "test_4\\DSC06007.jpg",
+          "4": "test_4\\DSC06012.jpg",
+          "5": "test_4\\DSC06017.jpg"
+        },
+        "image_names": {
+          "1": "DSC05997.jpg",
+          "2": "DSC06002_duplicate.jpg",
+          "3": "DSC06007.jpg",
+          "4": "DSC06012.jpg",
+          "5": "DSC06017.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "reason": "Same composition with only minor framing differences",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          4,
+          5
+        ],
+        "analysis": "Images 2 and 3 show the same scene with minor differences in framing. Images 1, 4, and 5 are distinct in composition.",
+        "window_idx": 4,
+        "image_mapping": {
+          "1": "test_4\\DSC06017.jpg",
+          "2": "test_4\\DSC06022_duplicate.jpg",
+          "3": "test_4\\DSC06027.jpg",
+          "4": "test_4\\DSC06032.jpg",
+          "5": "test_4\\DSC06037.jpg"
+        },
+        "image_names": {
+          "1": "DSC06017.jpg",
+          "2": "DSC06022_duplicate.jpg",
+          "3": "DSC06027.jpg",
+          "4": "DSC06032.jpg",
+          "5": "DSC06037.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions",
+        "window_idx": 5,
+        "image_mapping": {
+          "1": "test_4\\DSC06037.jpg",
+          "2": "test_4\\DSC06042.jpg",
+          "3": "test_4\\DSC06047.jpg",
+          "4": "test_4\\DSC06052.jpg",
+          "5": "test_4\\DSC06057.jpg"
+        },
+        "image_names": {
+          "1": "DSC06037.jpg",
+          "2": "DSC06042.jpg",
+          "3": "DSC06047.jpg",
+          "4": "DSC06052.jpg",
+          "5": "DSC06057.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              3,
+              4
+            ],
+            "reason": "Same composition with only minor post-processing differences",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          2,
+          5
+        ],
+        "analysis": "Images 3 and 4 show the same bathroom vanity from the same angle with slight differences in lighting or post-processing. The other images depict different rooms or angles.",
+        "window_idx": 6,
+        "image_mapping": {
+          "1": "test_4\\DSC06057.jpg",
+          "2": "test_4\\DSC06062.jpg",
+          "3": "test_4\\DSC06067_duplicate.jpg",
+          "4": "test_4\\DSC06072.jpg",
+          "5": "test_4\\DSC06077_duplicate.jpg"
+        },
+        "image_names": {
+          "1": "DSC06057.jpg",
+          "2": "DSC06062.jpg",
+          "3": "DSC06067_duplicate.jpg",
+          "4": "DSC06072.jpg",
+          "5": "DSC06077_duplicate.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              3,
+              4
+            ],
+            "reason": "Same composition with only minor differences in lighting and angle",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          2,
+          5
+        ],
+        "analysis": "Images 3 and 4 show the same staircase from nearly the same position with slight lighting differences. Images 1, 2, and 5 are distinct in composition and angle.",
+        "window_idx": 7,
+        "image_mapping": {
+          "1": "test_4\\DSC06077_duplicate.jpg",
+          "2": "test_4\\DSC06082.jpg",
+          "3": "test_4\\DSC06087_duplicate.jpg",
+          "4": "test_4\\DSC06092.jpg",
+          "5": "test_4\\DSC06097.jpg"
+        },
+        "image_names": {
+          "1": "DSC06077_duplicate.jpg",
+          "2": "DSC06082.jpg",
+          "3": "DSC06087_duplicate.jpg",
+          "4": "DSC06092.jpg",
+          "5": "DSC06097.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "reason": "Same composition with only minor post-processing differences",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          4,
+          5
+        ],
+        "analysis": "Images 2 and 3 are duplicates showing the same scene with minor differences. Images 1, 4, and 5 show distinct compositions.",
+        "window_idx": 8,
+        "image_mapping": {
+          "1": "test_4\\DSC06097.jpg",
+          "2": "test_4\\DSC06107_duplicate.jpg",
+          "3": "test_4\\DSC06112.jpg",
+          "4": "test_4\\DSC06117.jpg",
+          "5": "test_4\\DSC06122.jpg"
+        },
+        "image_names": {
+          "1": "DSC06097.jpg",
+          "2": "DSC06107_duplicate.jpg",
+          "3": "DSC06112.jpg",
+          "4": "DSC06117.jpg",
+          "5": "DSC06122.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "reason": "Same composition with only minor post-processing differences",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          4,
+          5
+        ],
+        "analysis": "Images 2 and 3 are duplicates showing the same shelf with minor differences. Images 1, 4, and 5 show distinct compositions.",
+        "window_idx": 9,
+        "image_mapping": {
+          "1": "test_4\\DSC06122.jpg",
+          "2": "test_4\\DSC06127.jpg",
+          "3": "test_4\\DSC06127_duplicate.jpg",
+          "4": "test_4\\DSC06132.jpg",
+          "5": "test_4\\DSC06137.jpg"
+        },
+        "image_names": {
+          "1": "DSC06122.jpg",
+          "2": "DSC06127.jpg",
+          "3": "DSC06127_duplicate.jpg",
+          "4": "DSC06132.jpg",
+          "5": "DSC06137.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "reason": "Same composition with only exposure/brightness difference",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          2,
+          4,
+          5
+        ],
+        "analysis": "Images 1 and 3 are duplicates with only exposure differences. Image 2 is a similar scene but from a slightly different angle. Images 4 and 5 are of different areas.",
+        "window_idx": 10,
+        "image_mapping": {
+          "1": "test_4\\DSC06137.jpg",
+          "2": "test_4\\DSC06142.jpg",
+          "3": "test_4\\DSC06147.jpg",
+          "4": "test_4\\DSC06152.jpg",
+          "5": "test_4\\DSC06157_duplicate.jpg"
+        },
+        "image_names": {
+          "1": "DSC06137.jpg",
+          "2": "DSC06142.jpg",
+          "3": "DSC06147.jpg",
+          "4": "DSC06152.jpg",
+          "5": "DSC06157_duplicate.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "reason": "Same composition with only exposure/brightness difference",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          3,
+          4,
+          5
+        ],
+        "analysis": "Images 1 and 2 are duplicates due to identical composition with only exposure differences. Images 3, 4, and 5 show distinct scenes.",
+        "window_idx": 11,
+        "image_mapping": {
+          "1": "test_4\\DSC06157_duplicate.jpg",
+          "2": "test_4\\DSC06162.jpg",
+          "3": "test_4\\DSC06167.jpg",
+          "4": "test_4\\DSC06172.jpg",
+          "5": "test_4\\DSC06177.jpg"
+        },
+        "image_names": {
+          "1": "DSC06157_duplicate.jpg",
+          "2": "DSC06162.jpg",
+          "3": "DSC06167.jpg",
+          "4": "DSC06172.jpg",
+          "5": "DSC06177.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "reason": "Same composition with only exposure/brightness difference",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          3,
+          4,
+          5
+        ],
+        "analysis": "Images 1 and 2 are duplicates due to similar composition and angle with only exposure differences. Images 3, 4, and 5 show distinct compositions and angles.",
+        "window_idx": 12,
+        "image_mapping": {
+          "1": "test_4\\DSC06177.jpg",
+          "2": "test_4\\DSC06182.jpg",
+          "3": "test_4\\DSC06189.jpg",
+          "4": "test_4\\DSC06194.jpg",
+          "5": "test_4\\DSC06199.jpg"
+        },
+        "image_names": {
+          "1": "DSC06177.jpg",
+          "2": "DSC06182.jpg",
+          "3": "DSC06189.jpg",
+          "4": "DSC06194.jpg",
+          "5": "DSC06199.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "reason": "Same composition with only minor framing differences",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          4,
+          5
+        ],
+        "analysis": "Images 2 and 3 show the same kitchen scene from nearly the same position with only slight framing differences. Images 1, 4, and 5 show distinct compositions.",
+        "window_idx": 13,
+        "image_mapping": {
+          "1": "test_4\\DSC06199.jpg",
+          "2": "test_4\\DSC06204_duplicate.jpg",
+          "3": "test_4\\DSC06209.jpg",
+          "4": "test_4\\DSC06214.jpg",
+          "5": "test_4\\DSC06219.jpg"
+        },
+        "image_names": {
+          "1": "DSC06199.jpg",
+          "2": "DSC06204_duplicate.jpg",
+          "3": "DSC06209.jpg",
+          "4": "DSC06214.jpg",
+          "5": "DSC06219.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions. Each photograph captures a different angle or part of the rooms, providing unique perspectives.",
+        "window_idx": 14,
+        "image_mapping": {
+          "1": "test_4\\DSC06219.jpg",
+          "2": "test_4\\DSC06224.jpg",
+          "3": "test_4\\DSC06231.jpg",
+          "4": "test_4\\DSC06236.jpg",
+          "5": "test_4\\DSC06241.jpg"
+        },
+        "image_names": {
+          "1": "DSC06219.jpg",
+          "2": "DSC06224.jpg",
+          "3": "DSC06231.jpg",
+          "4": "DSC06236.jpg",
+          "5": "DSC06241.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              4,
+              5
+            ],
+            "reason": "Same composition with only minor differences in framing and exposure",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          2,
+          3
+        ],
+        "analysis": "Images 4 and 5 are duplicates showing the same scene with minor differences. Images 1, 2, and 3 are unique, showing different rooms or angles.",
+        "window_idx": 15,
+        "image_mapping": {
+          "1": "test_4\\DSC06241.jpg",
+          "2": "test_4\\DSC06246.jpg",
+          "3": "test_4\\DSC06251.jpg",
+          "4": "test_4\\DSC06256.jpg",
+          "5": "test_4\\DSC06256_duplicate.jpg"
+        },
+        "image_names": {
+          "1": "DSC06241.jpg",
+          "2": "DSC06246.jpg",
+          "3": "DSC06251.jpg",
+          "4": "DSC06256.jpg",
+          "5": "DSC06256_duplicate.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              4,
+              5
+            ],
+            "reason": "Same composition with only minor differences in framing and exposure",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          2,
+          3
+        ],
+        "analysis": "Images 4 and 5 are duplicates showing the same bathroom scene with slight differences. Images 1, 2, and 3 are unique, showing different rooms or angles.",
+        "window_idx": 16,
+        "image_mapping": {
+          "1": "test_4\\DSC06256_duplicate.jpg",
+          "2": "test_4\\DSC06261.jpg",
+          "3": "test_4\\DSC06266.jpg",
+          "4": "test_4\\DSC06271.jpg",
+          "5": "test_4\\DSC06276.jpg"
+        },
+        "image_names": {
+          "1": "DSC06256_duplicate.jpg",
+          "2": "DSC06261.jpg",
+          "3": "DSC06266.jpg",
+          "4": "DSC06271.jpg",
+          "5": "DSC06276.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions",
+        "window_idx": 17,
+        "image_mapping": {
+          "1": "test_4\\DSC06276.jpg",
+          "2": "test_4\\DSC06281.jpg",
+          "3": "test_4\\DSC06286.jpg",
+          "4": "test_4\\DSC06291.jpg",
+          "5": "test_4\\DSC06296.jpg"
+        },
+        "image_names": {
+          "1": "DSC06276.jpg",
+          "2": "DSC06281.jpg",
+          "3": "DSC06286.jpg",
+          "4": "DSC06291.jpg",
+          "5": "DSC06296.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              4,
+              5
+            ],
+            "reason": "Same composition with only minor framing differences",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          2,
+          3
+        ],
+        "analysis": "Images 4 and 5 show the same scene with very similar composition. Images 1, 2, and 3 are distinct in terms of angle and content.",
+        "window_idx": 18,
+        "image_mapping": {
+          "1": "test_4\\DSC06296.jpg",
+          "2": "test_4\\DSC06301.jpg",
+          "3": "test_4\\DSC06306.jpg",
+          "4": "test_4\\DSC06311_duplicate.jpg",
+          "5": "test_4\\DSC06316.jpg"
+        },
+        "image_names": {
+          "1": "DSC06296.jpg",
+          "2": "DSC06301.jpg",
+          "3": "DSC06306.jpg",
+          "4": "DSC06311_duplicate.jpg",
+          "5": "DSC06316.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions",
+        "window_idx": 19,
+        "image_mapping": {
+          "1": "test_4\\DSC06316.jpg",
+          "2": "test_4\\DSC06321.jpg",
+          "3": "test_4\\DSC06326.jpg",
+          "4": "test_4\\DSC06331.jpg",
+          "5": "test_4\\DSC06336.jpg"
+        },
+        "image_names": {
+          "1": "DSC06316.jpg",
+          "2": "DSC06321.jpg",
+          "3": "DSC06326.jpg",
+          "4": "DSC06331.jpg",
+          "5": "DSC06336.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              2,
+              4,
+              5
+            ],
+            "reason": "Same composition with only minor differences in lighting and framing",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          3
+        ],
+        "analysis": "Images 2, 4, and 5 show the same view of the house with slight variations in lighting and framing, making them duplicates. Image 1 shows a different angle, and Image 3 shows a different part of the house.",
+        "window_idx": 20,
+        "image_mapping": {
+          "1": "test_4\\DSC06336.jpg",
+          "2": "test_4\\DSC06341.jpg",
+          "3": "test_4\\DSC06346.jpg",
+          "4": "test_4\\DSC06351.jpg",
+          "5": "test_4\\DSC06356_duplicate.jpg"
+        },
+        "image_names": {
+          "1": "DSC06336.jpg",
+          "2": "DSC06341.jpg",
+          "3": "DSC06346.jpg",
+          "4": "DSC06351.jpg",
+          "5": "DSC06356_duplicate.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions. Images 1 and 2 depict the same house but from different angles. Images 3, 4, and 5 show different parts of a staircase.",
+        "window_idx": 21,
+        "image_mapping": {
+          "1": "test_4\\DSC06356_duplicate.jpg",
+          "2": "test_4\\DSC06361.jpg",
+          "3": "test_4\\DSC06366.jpg",
+          "4": "test_4\\DSC06371_duplicate.jpg",
+          "5": "test_4\\DSC06376.jpg"
+        },
+        "image_names": {
+          "1": "DSC06356_duplicate.jpg",
+          "2": "DSC06361.jpg",
+          "3": "DSC06366.jpg",
+          "4": "DSC06371_duplicate.jpg",
+          "5": "DSC06376.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "reason": "Same composition with only exposure/brightness difference",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          3,
+          4
+        ],
+        "analysis": "Images 1 and 2 are duplicates showing the same staircase from the same angle with minor exposure differences. Images 3 and 4 are unique, showing different views of the exterior of the house.",
+        "window_idx": 22,
+        "image_mapping": {
+          "1": "test_4\\DSC06376.jpg",
+          "2": "test_4\\DSC06381.jpg",
+          "3": "test_4\\DSC06391.jpg",
+          "4": "test_4\\DSC06409.jpg"
+        },
+        "image_names": {
+          "1": "DSC06376.jpg",
+          "2": "DSC06381.jpg",
+          "3": "DSC06391.jpg",
+          "4": "DSC06409.jpg"
+        }
+      }
+    ],
+    "duplicate_chains": [
+      [
+        "DJI_20251125164843_0676_D.jpg",
+        "DJI_20251125164932_0682_D.jpg"
+      ],
+      [
+        "DJI_20251125171540_0685_D.jpg",
+        "DJI_20251125171750_0688_D.jpg"
+      ],
+      [
+        "DSC05982.jpg",
+        "DSC05992.jpg"
+      ],
+      [
+        "DSC06002_duplicate.jpg",
+        "DSC06007.jpg"
+      ],
+      [
+        "DSC06022_duplicate.jpg",
+        "DSC06027.jpg"
+      ],
+      [
+        "DSC06067_duplicate.jpg",
+        "DSC06072.jpg"
+      ],
+      [
+        "DSC06087_duplicate.jpg",
+        "DSC06092.jpg"
+      ],
+      [
+        "DSC06107_duplicate.jpg",
+        "DSC06112.jpg"
+      ],
+      [
+        "DSC06127.jpg",
+        "DSC06127_duplicate.jpg"
+      ],
+      [
+        "DSC06137.jpg",
+        "DSC06147.jpg"
+      ],
+      [
+        "DSC06157_duplicate.jpg",
+        "DSC06162.jpg"
+      ],
+      [
+        "DSC06177.jpg",
+        "DSC06182.jpg"
+      ],
+      [
+        "DSC06204_duplicate.jpg",
+        "DSC06209.jpg"
+      ],
+      [
+        "DSC06256.jpg",
+        "DSC06256_duplicate.jpg"
+      ],
+      [
+        "DSC06271.jpg",
+        "DSC06276.jpg"
+      ],
+      [
+        "DSC06311_duplicate.jpg",
+        "DSC06316.jpg"
+      ],
+      [
+        "DSC06341.jpg",
+        "DSC06351.jpg",
+        "DSC06356_duplicate.jpg"
+      ],
+      [
+        "DSC06376.jpg",
+        "DSC06381.jpg"
+      ]
+    ],
+    "images_to_remove": [
+      "DJI_20251125164843_0676_D.jpg",
+      "DJI_20251125171540_0685_D.jpg",
+      "DSC05982.jpg",
+      "DSC06002_duplicate.jpg",
+      "DSC06022_duplicate.jpg",
+      "DSC06067_duplicate.jpg",
+      "DSC06087_duplicate.jpg",
+      "DSC06107_duplicate.jpg",
+      "DSC06127.jpg",
+      "DSC06137.jpg",
+      "DSC06157_duplicate.jpg",
+      "DSC06177.jpg",
+      "DSC06204_duplicate.jpg",
+      "DSC06256.jpg",
+      "DSC06271.jpg",
+      "DSC06311_duplicate.jpg",
+      "DSC06341.jpg",
+      "DSC06376.jpg"
+    ],
+    "images_to_keep": [
+      "DJI_20251125160056_0648_D.jpg",
+      "DJI_20251125160116_0651_D.jpg",
+      "DJI_20251125160144_0654_D.jpg",
+      "DJI_20251125164741_0670_D_re_edit_e6a74749-fafe-47ff-97da-3ff7e673f151.jpg",
+      "DJI_20251125164906_0679_D.jpg",
+      "DJI_20251125164932_0682_D.jpg",
+      "DJI_20251125171750_0688_D.jpg",
+      "DSC05987.jpg",
+      "DSC05992.jpg",
+      "DSC05997.jpg",
+      "DSC06007.jpg",
+      "DSC06012.jpg",
+      "DSC06017.jpg",
+      "DSC06027.jpg",
+      "DSC06032.jpg",
+      "DSC06037.jpg",
+      "DSC06042.jpg",
+      "DSC06047.jpg",
+      "DSC06052.jpg",
+      "DSC06057.jpg",
+      "DSC06062.jpg",
+      "DSC06072.jpg",
+      "DSC06077_duplicate.jpg",
+      "DSC06082.jpg",
+      "DSC06092.jpg",
+      "DSC06097.jpg",
+      "DSC06112.jpg",
+      "DSC06117.jpg",
+      "DSC06122.jpg",
+      "DSC06127_duplicate.jpg",
+      "DSC06132.jpg",
+      "DSC06142.jpg",
+      "DSC06147.jpg",
+      "DSC06152.jpg",
+      "DSC06162.jpg",
+      "DSC06167.jpg",
+      "DSC06172.jpg",
+      "DSC06182.jpg",
+      "DSC06189.jpg",
+      "DSC06194.jpg",
+      "DSC06199.jpg",
+      "DSC06209.jpg",
+      "DSC06214.jpg",
+      "DSC06219.jpg",
+      "DSC06224.jpg",
+      "DSC06231.jpg",
+      "DSC06236.jpg",
+      "DSC06241.jpg",
+      "DSC06246.jpg",
+      "DSC06251.jpg",
+      "DSC06256_duplicate.jpg",
+      "DSC06261.jpg",
+      "DSC06266.jpg",
+      "DSC06276.jpg",
+      "DSC06281.jpg",
+      "DSC06286.jpg",
+      "DSC06291.jpg",
+      "DSC06296.jpg",
+      "DSC06301.jpg",
+      "DSC06306.jpg",
+      "DSC06316.jpg",
+      "DSC06321.jpg",
+      "DSC06326.jpg",
+      "DSC06331.jpg",
+      "DSC06336.jpg",
+      "DSC06346.jpg",
+      "DSC06351.jpg",
+      "DSC06356_duplicate.jpg",
+      "DSC06361.jpg",
+      "DSC06366.jpg",
+      "DSC06371_duplicate.jpg",
+      "DSC06381.jpg",
+      "DSC06391.jpg",
+      "DSC06409.jpg"
+    ],
+    "groundtruth": [
+      "DSC06002_duplicate.jpg",
+      "DSC06022_duplicate.jpg",
+      "DSC06067_duplicate.jpg",
+      "DSC06077_duplicate.jpg",
+      "DSC06087_duplicate.jpg",
+      "DSC06107_duplicate.jpg",
+      "DSC06127_duplicate.jpg",
+      "DSC06157_duplicate.jpg",
+      "DSC06204_duplicate.jpg",
+      "DSC06256_duplicate.jpg",
+      "DSC06311_duplicate.jpg",
+      "DSC06356_duplicate.jpg",
+      "DSC06371_duplicate.jpg"
+    ],
+    "metrics": {
+      "true_positives": 8,
+      "false_positives": 10,
+      "false_negatives": 5,
+      "precision": 0.4444444444444444,
+      "recall": 0.6153846153846154,
+      "f1_score": 0.5161290322580646,
+      "pairs_found": 11,
+      "pairs_missed": 2,
+      "false_chains": 7,
+      "total_chains": 18,
+      "pair_precision": 0.6111111111111112,
+      "pair_recall": 0.8461538461538461,
+      "pair_f1": 0.7096774193548387,
+      "predicted_duplicates": [
+        "DSC06177.jpg",
+        "DSC06137.jpg",
+        "DSC06107_duplicate.jpg",
+        "DSC06341.jpg",
+        "DSC06256.jpg",
+        "DSC06002_duplicate.jpg",
+        "DSC06157_duplicate.jpg",
+        "DSC06311_duplicate.jpg",
+        "DSC06087_duplicate.jpg",
+        "DSC06271.jpg",
+        "DSC06022_duplicate.jpg",
+        "DSC06067_duplicate.jpg",
+        "DSC06127.jpg",
+        "DSC06376.jpg",
+        "DJI_20251125171540_0685_D.jpg",
+        "DSC06204_duplicate.jpg",
+        "DSC05982.jpg",
+        "DJI_20251125164843_0676_D.jpg"
+      ],
+      "actual_duplicates": [
+        "DSC06107_duplicate.jpg",
+        "DSC06371_duplicate.jpg",
+        "DSC06311_duplicate.jpg",
+        "DSC06002_duplicate.jpg",
+        "DSC06157_duplicate.jpg",
+        "DSC06087_duplicate.jpg",
+        "DSC06077_duplicate.jpg",
+        "DSC06256_duplicate.jpg",
+        "DSC06356_duplicate.jpg",
+        "DSC06127_duplicate.jpg",
+        "DSC06022_duplicate.jpg",
+        "DSC06067_duplicate.jpg",
+        "DSC06204_duplicate.jpg"
+      ],
+      "correctly_found": [
+        "DSC06107_duplicate.jpg",
+        "DSC06002_duplicate.jpg",
+        "DSC06157_duplicate.jpg",
+        "DSC06087_duplicate.jpg",
+        "DSC06022_duplicate.jpg",
+        "DSC06067_duplicate.jpg",
+        "DSC06204_duplicate.jpg",
+        "DSC06311_duplicate.jpg"
+      ],
+      "missed": [
+        "DSC06371_duplicate.jpg",
+        "DSC06256_duplicate.jpg",
+        "DSC06077_duplicate.jpg",
+        "DSC06356_duplicate.jpg",
+        "DSC06127_duplicate.jpg"
+      ],
+      "false_alarms": [
+        "DSC06137.jpg",
+        "DSC06341.jpg",
+        "DSC06256.jpg",
+        "DSC06127.jpg",
+        "DSC06271.jpg",
+        "DSC06177.jpg",
+        "DSC06376.jpg",
+        "DJI_20251125171540_0685_D.jpg",
+        "DSC05982.jpg",
+        "DJI_20251125164843_0676_D.jpg"
+      ],
+      "duplicate_chains": [
+        [
+          "DJI_20251125164843_0676_D.jpg",
+          "DJI_20251125164932_0682_D.jpg"
+        ],
+        [
+          "DJI_20251125171540_0685_D.jpg",
+          "DJI_20251125171750_0688_D.jpg"
+        ],
+        [
+          "DSC05982.jpg",
+          "DSC05992.jpg"
+        ],
+        [
+          "DSC06002_duplicate.jpg",
+          "DSC06007.jpg"
+        ],
+        [
+          "DSC06022_duplicate.jpg",
+          "DSC06027.jpg"
+        ],
+        [
+          "DSC06067_duplicate.jpg",
+          "DSC06072.jpg"
+        ],
+        [
+          "DSC06087_duplicate.jpg",
+          "DSC06092.jpg"
+        ],
+        [
+          "DSC06107_duplicate.jpg",
+          "DSC06112.jpg"
+        ],
+        [
+          "DSC06127.jpg",
+          "DSC06127_duplicate.jpg"
+        ],
+        [
+          "DSC06137.jpg",
+          "DSC06147.jpg"
+        ],
+        [
+          "DSC06157_duplicate.jpg",
+          "DSC06162.jpg"
+        ],
+        [
+          "DSC06177.jpg",
+          "DSC06182.jpg"
+        ],
+        [
+          "DSC06204_duplicate.jpg",
+          "DSC06209.jpg"
+        ],
+        [
+          "DSC06256.jpg",
+          "DSC06256_duplicate.jpg"
+        ],
+        [
+          "DSC06271.jpg",
+          "DSC06276.jpg"
+        ],
+        [
+          "DSC06311_duplicate.jpg",
+          "DSC06316.jpg"
+        ],
+        [
+          "DSC06341.jpg",
+          "DSC06351.jpg",
+          "DSC06356_duplicate.jpg"
+        ],
+        [
+          "DSC06376.jpg",
+          "DSC06381.jpg"
+        ]
+      ]
+    }
+  },
+  "test_5": {
+    "folder": "test_5",
+    "total_images": 59,
+    "total_canvases": 15,
+    "window_size": 5,
+    "overlap": 1,
+    "canvas_results": [
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "reason": "Same composition with only slight angle and exposure differences",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          3,
+          4,
+          5
+        ],
+        "analysis": "Images 1 and 2 are duplicates with minor differences in angle and exposure. Images 3, 4, and 5 show distinct compositions.",
+        "window_idx": 0,
+        "image_mapping": {
+          "1": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_001.jpg",
+          "2": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_002.jpg",
+          "3": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_003.jpg",
+          "4": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_004.jpg",
+          "5": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_005.jpg"
+        },
+        "image_names": {
+          "1": "95-chilton-dr--stoney-creek---lisa-baxter_001.jpg",
+          "2": "95-chilton-dr--stoney-creek---lisa-baxter_002.jpg",
+          "3": "95-chilton-dr--stoney-creek---lisa-baxter_003.jpg",
+          "4": "95-chilton-dr--stoney-creek---lisa-baxter_004.jpg",
+          "5": "95-chilton-dr--stoney-creek---lisa-baxter_005.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              4,
+              5
+            ],
+            "reason": "Same composition with only minor differences in angle and exposure",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          2,
+          3
+        ],
+        "analysis": "Images 4 and 5 show the same kitchen from nearly the same position with minor differences. Images 1, 2, and 3 show different angles or parts of the living area.",
+        "window_idx": 1,
+        "image_mapping": {
+          "1": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_005.jpg",
+          "2": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_006.jpg",
+          "3": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_007.jpg",
+          "4": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_008_duplicate.jpg",
+          "5": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_009.jpg"
+        },
+        "image_names": {
+          "1": "95-chilton-dr--stoney-creek---lisa-baxter_005.jpg",
+          "2": "95-chilton-dr--stoney-creek---lisa-baxter_006.jpg",
+          "3": "95-chilton-dr--stoney-creek---lisa-baxter_007.jpg",
+          "4": "95-chilton-dr--stoney-creek---lisa-baxter_008_duplicate.jpg",
+          "5": "95-chilton-dr--stoney-creek---lisa-baxter_009.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              4,
+              5
+            ],
+            "reason": "Same composition with only minor angle difference",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          2,
+          3
+        ],
+        "analysis": "Images 4 and 5 show the same scene with a very similar composition, while images 1, 2, and 3 capture different angles or parts of the kitchen.",
+        "window_idx": 2,
+        "image_mapping": {
+          "1": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_009.jpg",
+          "2": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_010.jpg",
+          "3": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_011.jpg",
+          "4": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_012.jpg",
+          "5": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_013.jpg"
+        },
+        "image_names": {
+          "1": "95-chilton-dr--stoney-creek---lisa-baxter_009.jpg",
+          "2": "95-chilton-dr--stoney-creek---lisa-baxter_010.jpg",
+          "3": "95-chilton-dr--stoney-creek---lisa-baxter_011.jpg",
+          "4": "95-chilton-dr--stoney-creek---lisa-baxter_012.jpg",
+          "5": "95-chilton-dr--stoney-creek---lisa-baxter_013.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions",
+        "window_idx": 3,
+        "image_mapping": {
+          "1": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_013.jpg",
+          "2": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_014.jpg",
+          "3": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_015.jpg",
+          "4": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_016.jpg",
+          "5": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_017_duplicate.jpg"
+        },
+        "image_names": {
+          "1": "95-chilton-dr--stoney-creek---lisa-baxter_013.jpg",
+          "2": "95-chilton-dr--stoney-creek---lisa-baxter_014.jpg",
+          "3": "95-chilton-dr--stoney-creek---lisa-baxter_015.jpg",
+          "4": "95-chilton-dr--stoney-creek---lisa-baxter_016.jpg",
+          "5": "95-chilton-dr--stoney-creek---lisa-baxter_017_duplicate.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "reason": "Same composition with only exposure/brightness difference",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          3,
+          4,
+          5
+        ],
+        "analysis": "Images 1 and 2 are duplicates showing the same bathroom scene with minor exposure differences. Images 3, 4, and 5 show different angles or rooms.",
+        "window_idx": 4,
+        "image_mapping": {
+          "1": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_017_duplicate.jpg",
+          "2": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_018.jpg",
+          "3": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_019_duplicate.jpg",
+          "4": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_020.jpg",
+          "5": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_021.jpg"
+        },
+        "image_names": {
+          "1": "95-chilton-dr--stoney-creek---lisa-baxter_017_duplicate.jpg",
+          "2": "95-chilton-dr--stoney-creek---lisa-baxter_018.jpg",
+          "3": "95-chilton-dr--stoney-creek---lisa-baxter_019_duplicate.jpg",
+          "4": "95-chilton-dr--stoney-creek---lisa-baxter_020.jpg",
+          "5": "95-chilton-dr--stoney-creek---lisa-baxter_021.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "reason": "Same composition with only minor differences in framing and exposure",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          4,
+          5
+        ],
+        "analysis": "Images 2 and 3 show the same room from nearly the same angle with minor differences. Images 1, 4, and 5 are distinct in composition and angle.",
+        "window_idx": 5,
+        "image_mapping": {
+          "1": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_021.jpg",
+          "2": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_022_duplicate.jpg",
+          "3": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_023_duplicate.jpg",
+          "4": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_024.jpg",
+          "5": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_025.jpg"
+        },
+        "image_names": {
+          "1": "95-chilton-dr--stoney-creek---lisa-baxter_021.jpg",
+          "2": "95-chilton-dr--stoney-creek---lisa-baxter_022_duplicate.jpg",
+          "3": "95-chilton-dr--stoney-creek---lisa-baxter_023_duplicate.jpg",
+          "4": "95-chilton-dr--stoney-creek---lisa-baxter_024.jpg",
+          "5": "95-chilton-dr--stoney-creek---lisa-baxter_025.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "reason": "Same composition with only exposure/brightness difference",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          3,
+          4,
+          5
+        ],
+        "analysis": "Images 1 and 2 are duplicates showing the same room from the same angle with minor exposure differences. Images 3, 4, and 5 depict different scenes or angles.",
+        "window_idx": 6,
+        "image_mapping": {
+          "1": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_025.jpg",
+          "2": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_026.jpg",
+          "3": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_027.jpg",
+          "4": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_028.jpg",
+          "5": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_029.jpg"
+        },
+        "image_names": {
+          "1": "95-chilton-dr--stoney-creek---lisa-baxter_025.jpg",
+          "2": "95-chilton-dr--stoney-creek---lisa-baxter_026.jpg",
+          "3": "95-chilton-dr--stoney-creek---lisa-baxter_027.jpg",
+          "4": "95-chilton-dr--stoney-creek---lisa-baxter_028.jpg",
+          "5": "95-chilton-dr--stoney-creek---lisa-baxter_029.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "reason": "Same composition with only exposure/brightness difference",
+            "confidence": "high"
+          },
+          {
+            "indices": [
+              2,
+              5
+            ],
+            "reason": "Same composition with only exposure/brightness difference",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          4
+        ],
+        "analysis": "Images 1 and 3, as well as 2 and 5, are duplicates due to identical compositions with only exposure differences. Image 4 is unique.",
+        "window_idx": 7,
+        "image_mapping": {
+          "1": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_029.jpg",
+          "2": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_030.jpg",
+          "3": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_031_duplicate.jpg",
+          "4": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_032.jpg",
+          "5": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_033.jpg"
+        },
+        "image_names": {
+          "1": "95-chilton-dr--stoney-creek---lisa-baxter_029.jpg",
+          "2": "95-chilton-dr--stoney-creek---lisa-baxter_030.jpg",
+          "3": "95-chilton-dr--stoney-creek---lisa-baxter_031_duplicate.jpg",
+          "4": "95-chilton-dr--stoney-creek---lisa-baxter_032.jpg",
+          "5": "95-chilton-dr--stoney-creek---lisa-baxter_033.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "analysis": "All images show distinct compositions. Each image captures a different angle or part of the property.",
+        "window_idx": 8,
+        "image_mapping": {
+          "1": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_033.jpg",
+          "2": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_034.jpg",
+          "3": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_035.jpg",
+          "4": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_036.jpg",
+          "5": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_037.jpg"
+        },
+        "image_names": {
+          "1": "95-chilton-dr--stoney-creek---lisa-baxter_033.jpg",
+          "2": "95-chilton-dr--stoney-creek---lisa-baxter_034.jpg",
+          "3": "95-chilton-dr--stoney-creek---lisa-baxter_035.jpg",
+          "4": "95-chilton-dr--stoney-creek---lisa-baxter_036.jpg",
+          "5": "95-chilton-dr--stoney-creek---lisa-baxter_037.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              1,
+              4
+            ],
+            "reason": "Same composition with only exposure/brightness difference",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          2,
+          3,
+          5
+        ],
+        "analysis": "Images 1 and 4 show the same scene with minor exposure differences. Images 2, 3, and 5 show different angles or parts of the property.",
+        "window_idx": 9,
+        "image_mapping": {
+          "1": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_037.jpg",
+          "2": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_038.jpg",
+          "3": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_039.jpg",
+          "4": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_040_duplicate.jpg",
+          "5": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_041.jpg"
+        },
+        "image_names": {
+          "1": "95-chilton-dr--stoney-creek---lisa-baxter_037.jpg",
+          "2": "95-chilton-dr--stoney-creek---lisa-baxter_038.jpg",
+          "3": "95-chilton-dr--stoney-creek---lisa-baxter_039.jpg",
+          "4": "95-chilton-dr--stoney-creek---lisa-baxter_040_duplicate.jpg",
+          "5": "95-chilton-dr--stoney-creek---lisa-baxter_041.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "reason": "Same composition with only minor differences in angle and exposure",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          4,
+          5
+        ],
+        "analysis": "Images 2 and 3 show the same scene with very similar composition and angle, making them duplicates. Images 1, 4, and 5 show distinct compositions or different parts of the scene.",
+        "window_idx": 10,
+        "image_mapping": {
+          "1": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_041.jpg",
+          "2": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_042.jpg",
+          "3": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_043.jpg",
+          "4": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_044.jpg",
+          "5": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_045.jpg"
+        },
+        "image_names": {
+          "1": "95-chilton-dr--stoney-creek---lisa-baxter_041.jpg",
+          "2": "95-chilton-dr--stoney-creek---lisa-baxter_042.jpg",
+          "3": "95-chilton-dr--stoney-creek---lisa-baxter_043.jpg",
+          "4": "95-chilton-dr--stoney-creek---lisa-baxter_044.jpg",
+          "5": "95-chilton-dr--stoney-creek---lisa-baxter_045.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              3,
+              4
+            ],
+            "reason": "Same composition with only minor differences in angle and framing",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          2,
+          5
+        ],
+        "analysis": "Images 3 and 4 show the same bedroom from a very similar angle with only slight differences. Images 1, 2, and 5 are distinct in composition and angle.",
+        "window_idx": 11,
+        "image_mapping": {
+          "1": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_045.jpg",
+          "2": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_046.jpg",
+          "3": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_047_duplicate.jpg",
+          "4": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_048.jpg",
+          "5": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_049.jpg"
+        },
+        "image_names": {
+          "1": "95-chilton-dr--stoney-creek---lisa-baxter_045.jpg",
+          "2": "95-chilton-dr--stoney-creek---lisa-baxter_046.jpg",
+          "3": "95-chilton-dr--stoney-creek---lisa-baxter_047_duplicate.jpg",
+          "4": "95-chilton-dr--stoney-creek---lisa-baxter_048.jpg",
+          "5": "95-chilton-dr--stoney-creek---lisa-baxter_049.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              3,
+              4
+            ],
+            "reason": "Same composition with only minor differences in angle and exposure",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          1,
+          2,
+          5
+        ],
+        "analysis": "Images 3 and 4 show the same bathroom scene with only slight differences in angle and exposure. Images 1, 2, and 5 are unique as they depict different rooms or perspectives.",
+        "window_idx": 12,
+        "image_mapping": {
+          "1": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_049.jpg",
+          "2": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_050.jpg",
+          "3": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_051_duplicate.jpg",
+          "4": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_052.jpg",
+          "5": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_053.jpg"
+        },
+        "image_names": {
+          "1": "95-chilton-dr--stoney-creek---lisa-baxter_049.jpg",
+          "2": "95-chilton-dr--stoney-creek---lisa-baxter_050.jpg",
+          "3": "95-chilton-dr--stoney-creek---lisa-baxter_051_duplicate.jpg",
+          "4": "95-chilton-dr--stoney-creek---lisa-baxter_052.jpg",
+          "5": "95-chilton-dr--stoney-creek---lisa-baxter_053.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "reason": "Same composition with only exposure/brightness difference",
+            "confidence": "high"
+          }
+        ],
+        "unique_images": [
+          3,
+          4,
+          5
+        ],
+        "analysis": "Images 1 and 2 show the same bedroom from nearly the same angle with only minor differences in lighting. Image 3 shows a different angle of the same room, while images 4 and 5 depict different areas of the house.",
+        "window_idx": 13,
+        "image_mapping": {
+          "1": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_053.jpg",
+          "2": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_054.jpg",
+          "3": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_055.jpg",
+          "4": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_056.jpg",
+          "5": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_057.jpg"
+        },
+        "image_names": {
+          "1": "95-chilton-dr--stoney-creek---lisa-baxter_053.jpg",
+          "2": "95-chilton-dr--stoney-creek---lisa-baxter_054.jpg",
+          "3": "95-chilton-dr--stoney-creek---lisa-baxter_055.jpg",
+          "4": "95-chilton-dr--stoney-creek---lisa-baxter_056.jpg",
+          "5": "95-chilton-dr--stoney-creek---lisa-baxter_057.jpg"
+        }
+      },
+      {
+        "duplicate_groups": [],
+        "unique_images": [
+          1,
+          2,
+          3
+        ],
+        "analysis": "All images show distinct compositions. Image 1 shows a dining and living area, Image 2 shows an entryway, and Image 3 shows a kitchen and living area from a different angle.",
+        "window_idx": 14,
+        "image_mapping": {
+          "1": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_057.jpg",
+          "2": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_058.jpg",
+          "3": "test_5\\95-chilton-dr--stoney-creek---lisa-baxter_059.jpg"
+        },
+        "image_names": {
+          "1": "95-chilton-dr--stoney-creek---lisa-baxter_057.jpg",
+          "2": "95-chilton-dr--stoney-creek---lisa-baxter_058.jpg",
+          "3": "95-chilton-dr--stoney-creek---lisa-baxter_059.jpg"
+        }
+      }
+    ],
+    "duplicate_chains": [
+      [
+        "95-chilton-dr--stoney-creek---lisa-baxter_001.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_002.jpg"
+      ],
+      [
+        "95-chilton-dr--stoney-creek---lisa-baxter_008_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_009.jpg"
+      ],
+      [
+        "95-chilton-dr--stoney-creek---lisa-baxter_012.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_013.jpg"
+      ],
+      [
+        "95-chilton-dr--stoney-creek---lisa-baxter_017_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_018.jpg"
+      ],
+      [
+        "95-chilton-dr--stoney-creek---lisa-baxter_022_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_023_duplicate.jpg"
+      ],
+      [
+        "95-chilton-dr--stoney-creek---lisa-baxter_025.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_026.jpg"
+      ],
+      [
+        "95-chilton-dr--stoney-creek---lisa-baxter_029.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_031_duplicate.jpg"
+      ],
+      [
+        "95-chilton-dr--stoney-creek---lisa-baxter_030.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_033.jpg"
+      ],
+      [
+        "95-chilton-dr--stoney-creek---lisa-baxter_037.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_040_duplicate.jpg"
+      ],
+      [
+        "95-chilton-dr--stoney-creek---lisa-baxter_042.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_043.jpg"
+      ],
+      [
+        "95-chilton-dr--stoney-creek---lisa-baxter_047_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_048.jpg"
+      ],
+      [
+        "95-chilton-dr--stoney-creek---lisa-baxter_051_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_052.jpg"
+      ],
+      [
+        "95-chilton-dr--stoney-creek---lisa-baxter_053.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_054.jpg"
+      ]
+    ],
+    "images_to_remove": [
+      "95-chilton-dr--stoney-creek---lisa-baxter_001.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_008_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_012.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_017_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_022_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_025.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_029.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_030.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_037.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_042.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_047_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_051_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_053.jpg"
+    ],
+    "images_to_keep": [
+      "95-chilton-dr--stoney-creek---lisa-baxter_002.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_003.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_004.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_005.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_006.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_007.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_009.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_010.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_011.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_013.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_014.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_015.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_016.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_018.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_019_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_020.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_021.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_023_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_024.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_026.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_027.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_028.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_031_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_032.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_033.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_034.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_035.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_036.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_038.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_039.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_040_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_041.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_043.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_044.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_045.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_046.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_048.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_049.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_050.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_052.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_054.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_055.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_056.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_057.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_058.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_059.jpg"
+    ],
+    "groundtruth": [
+      "95-chilton-dr--stoney-creek---lisa-baxter_008_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_017_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_019_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_022_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_023_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_031_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_040_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_047_duplicate.jpg",
+      "95-chilton-dr--stoney-creek---lisa-baxter_051_duplicate.jpg"
+    ],
+    "metrics": {
+      "true_positives": 5,
+      "false_positives": 8,
+      "false_negatives": 4,
+      "precision": 0.38461538461538464,
+      "recall": 0.5555555555555556,
+      "f1_score": 0.4545454545454546,
+      "pairs_found": 8,
+      "pairs_missed": 1,
+      "false_chains": 6,
+      "total_chains": 13,
+      "pair_precision": 0.6153846153846154,
+      "pair_recall": 0.8888888888888888,
+      "pair_f1": 0.7272727272727274,
+      "predicted_duplicates": [
+        "95-chilton-dr--stoney-creek---lisa-baxter_025.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_051_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_030.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_017_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_029.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_008_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_042.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_012.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_001.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_047_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_053.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_037.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_022_duplicate.jpg"
+      ],
+      "actual_duplicates": [
+        "95-chilton-dr--stoney-creek---lisa-baxter_051_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_017_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_019_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_008_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_031_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_047_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_023_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_022_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_040_duplicate.jpg"
+      ],
+      "correctly_found": [
+        "95-chilton-dr--stoney-creek---lisa-baxter_051_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_017_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_008_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_047_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_022_duplicate.jpg"
+      ],
+      "missed": [
+        "95-chilton-dr--stoney-creek---lisa-baxter_019_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_031_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_040_duplicate.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_023_duplicate.jpg"
+      ],
+      "false_alarms": [
+        "95-chilton-dr--stoney-creek---lisa-baxter_025.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_030.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_029.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_042.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_012.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_001.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_053.jpg",
+        "95-chilton-dr--stoney-creek---lisa-baxter_037.jpg"
+      ],
+      "duplicate_chains": [
+        [
+          "95-chilton-dr--stoney-creek---lisa-baxter_001.jpg",
+          "95-chilton-dr--stoney-creek---lisa-baxter_002.jpg"
+        ],
+        [
+          "95-chilton-dr--stoney-creek---lisa-baxter_008_duplicate.jpg",
+          "95-chilton-dr--stoney-creek---lisa-baxter_009.jpg"
+        ],
+        [
+          "95-chilton-dr--stoney-creek---lisa-baxter_012.jpg",
+          "95-chilton-dr--stoney-creek---lisa-baxter_013.jpg"
+        ],
+        [
+          "95-chilton-dr--stoney-creek---lisa-baxter_017_duplicate.jpg",
+          "95-chilton-dr--stoney-creek---lisa-baxter_018.jpg"
+        ],
+        [
+          "95-chilton-dr--stoney-creek---lisa-baxter_022_duplicate.jpg",
+          "95-chilton-dr--stoney-creek---lisa-baxter_023_duplicate.jpg"
+        ],
+        [
+          "95-chilton-dr--stoney-creek---lisa-baxter_025.jpg",
+          "95-chilton-dr--stoney-creek---lisa-baxter_026.jpg"
+        ],
+        [
+          "95-chilton-dr--stoney-creek---lisa-baxter_029.jpg",
+          "95-chilton-dr--stoney-creek---lisa-baxter_031_duplicate.jpg"
+        ],
+        [
+          "95-chilton-dr--stoney-creek---lisa-baxter_030.jpg",
+          "95-chilton-dr--stoney-creek---lisa-baxter_033.jpg"
+        ],
+        [
+          "95-chilton-dr--stoney-creek---lisa-baxter_037.jpg",
+          "95-chilton-dr--stoney-creek---lisa-baxter_040_duplicate.jpg"
+        ],
+        [
+          "95-chilton-dr--stoney-creek---lisa-baxter_042.jpg",
+          "95-chilton-dr--stoney-creek---lisa-baxter_043.jpg"
+        ],
+        [
+          "95-chilton-dr--stoney-creek---lisa-baxter_047_duplicate.jpg",
+          "95-chilton-dr--stoney-creek---lisa-baxter_048.jpg"
+        ],
+        [
+          "95-chilton-dr--stoney-creek---lisa-baxter_051_duplicate.jpg",
+          "95-chilton-dr--stoney-creek---lisa-baxter_052.jpg"
+        ],
+        [
+          "95-chilton-dr--stoney-creek---lisa-baxter_053.jpg",
+          "95-chilton-dr--stoney-creek---lisa-baxter_054.jpg"
+        ]
+      ]
+    }
+  }
+}
