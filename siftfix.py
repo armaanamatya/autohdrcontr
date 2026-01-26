@@ -35,8 +35,6 @@ Dependencies
 from __future__ import annotations
 
 import logging
-from imagehash import phash, average_hash, dhash
-from PIL import Image
 import os
 import io
 import sys
@@ -464,96 +462,6 @@ def _pair_sim(path_a: str, path_b: str) -> Tuple[float, float, int, float, float
 
 # ─── main deduper (SIFT-FOCUSED) ──────────────────────────────────────────────
 
-def get_phash_similarity(img1_path: str, img2_path: str) -> dict:
-    """
-    Calculate perceptual hash similarity between two images.
-
-    Returns dict with:
-    - phash: pHash similarity (0-1)
-    - ahash: Average hash similarity (0-1)
-    - dhash: Difference hash similarity (0-1)
-    - average: Average of all three (0-1)
-    """
-    try:
-        img1 = Image.open(img1_path)
-        img2 = Image.open(img2_path)
-
-        # Calculate multiple hash types for robustness
-        phash1 = phash(img1, hash_size=8)
-        phash2 = phash(img2, hash_size=8)
-        phash_sim = 1 - (phash1 - phash2) / 64.0
-
-        ahash1 = average_hash(img1, hash_size=8)
-        ahash2 = average_hash(img2, hash_size=8)
-        ahash_sim = 1 - (ahash1 - ahash2) / 64.0
-
-        dhash1 = dhash(img1, hash_size=8)
-        dhash2 = dhash(img2, hash_size=8)
-        dhash_sim = 1 - (dhash1 - dhash2) / 64.0
-
-        avg_sim = (phash_sim + ahash_sim + dhash_sim) / 3.0
-
-        return {
-            'phash': phash_sim,
-            'ahash': ahash_sim,
-            'dhash': dhash_sim,
-            'average': avg_sim
-        }
-    except Exception as e:
-        logger.warning(f"pHash calculation failed: {e}")
-        return {
-            'phash': 0.0,
-            'ahash': 0.0,
-            'dhash': 0.0,
-            'average': 0.0
-        }
-
-
-
-def get_phash_similarity(img1_path: str, img2_path: str) -> dict:
-    """
-    Calculate perceptual hash similarity between two images.
-
-    Returns dict with:
-    - phash: pHash similarity (0-1)
-    - ahash: Average hash similarity (0-1)
-    - dhash: Difference hash similarity (0-1)
-    - average: Average of all three (0-1)
-    """
-    try:
-        img1 = Image.open(img1_path)
-        img2 = Image.open(img2_path)
-
-        # Calculate multiple hash types for robustness
-        phash1 = phash(img1, hash_size=8)
-        phash2 = phash(img2, hash_size=8)
-        phash_sim = 1 - (phash1 - phash2) / 64.0
-
-        ahash1 = average_hash(img1, hash_size=8)
-        ahash2 = average_hash(img2, hash_size=8)
-        ahash_sim = 1 - (ahash1 - ahash2) / 64.0
-
-        dhash1 = dhash(img1, hash_size=8)
-        dhash2 = dhash(img2, hash_size=8)
-        dhash_sim = 1 - (dhash1 - dhash2) / 64.0
-
-        avg_sim = (phash_sim + ahash_sim + dhash_sim) / 3.0
-
-        return {
-            'phash': phash_sim,
-            'ahash': ahash_sim,
-            'dhash': dhash_sim,
-            'average': avg_sim
-        }
-    except Exception as e:
-        logger.warning(f"pHash calculation failed: {e}")
-        return {
-            'phash': 0.0,
-            'ahash': 0.0,
-            'dhash': 0.0,
-            'average': 0.0
-        }
-
 
 def remove_near_duplicates(
     groups: List[List[str]],
@@ -672,72 +580,134 @@ def remove_near_duplicates(
         _log_pair(i, j, mtb, edge, hd, ssim, clip, sift_matches, score, is_aerial_pair)
 
         # ═══════════════════════════════════════════════════════════════════════════
-        # OPTION 1-4: TIERED SIFT DECISION LOGIC
+        # OPTION 1-4-5: BALANCED PRECISION-RECALL TIERED SIFT LOGIC
+        # ═══════════════════════════════════════════════════════════════════════════
+        # Improvements: CLIP as confidence modifier, not hard gate
         # ═══════════════════════════════════════════════════════════════════════════
         trigger_metrics = []
         drop_reason = ""
         dup = False
 
-        # TIER 1: SIFT > 800 - Very high confidence, auto drop
+        CLIP_STRONG = 90.0   # Strong semantic similarity
+        CLIP_MODERATE = 85.0 # Moderate semantic similarity
+
+        # TIER 1: SIFT > 800 - Very high confidence
         if sift_matches > 800:
-            logger.info("       → TIER 1: SIFT VERY HIGH (%d > 800) - auto drop", sift_matches)
+            logger.info("       → TIER 1: SIFT VERY HIGH (%d > 800)", sift_matches)
             trigger_metrics.append(f"SIFT_VERY_HIGH({sift_matches}>800)")
-            # Still check MTB floor as safety
-            if mtb >= mtb_floor or score >= 0.70:
+            if mtb >= mtb_floor and score >= 0.70:
                 dup = True
-                drop_reason = f"SIFT VERY HIGH ({sift_matches})"
+                drop_reason = f"SIFT VERY HIGH ({sift_matches}) + MTB≥{mtb_floor} + score≥0.70"
+            elif score >= 0.75:
+                dup = True
+                drop_reason = f"SIFT VERY HIGH ({sift_matches}) + very high score {score:.2f}"
             else:
-                logger.info("       → BUT MTB TOO LOW (%.1f < %.1f), keeping as safety", mtb, mtb_floor)
-                drop_reason = f"SIFT very high but MTB < {mtb_floor}"
+                failed_conditions = []
+                if mtb < mtb_floor:
+                    failed_conditions.append(f"MTB={mtb:.1f}<{mtb_floor}")
+                if score < 0.70:
+                    failed_conditions.append(f"score={score:.2f}<0.70")
+                logger.info("       → Safety checks failed (%s)", ", ".join(failed_conditions))
+                drop_reason = f"SIFT very high but safety checks failed ({', '.join(failed_conditions)})"
 
-        # TIER 2: SIFT 500-800 - High confidence with composite confirmation
+        # TIER 2: SIFT 500-800 - High confidence
         elif sift_matches > 500:
-            logger.info("       → TIER 2: SIFT HIGH (%d > 500) - checking composite", sift_matches)
-            if score > 0.55:
-                logger.info("       → Composite score %.2f > 0.55, DROP", score)
-                trigger_metrics.append(f"SIFT_HIGH({sift_matches}>500)+SCORE({score:.2f}>0.55)")
-                dup = True
-                drop_reason = f"SIFT HIGH ({sift_matches}) + composite {score:.2f}"
-            else:
-                logger.info("       → Composite score %.2f ≤ 0.55, KEEP", score)
-                drop_reason = f"SIFT high but score {score:.2f} ≤ 0.55"
+            logger.info("       → TIER 2: SIFT HIGH (%d > 500)", sift_matches)
+            pdq_penalty = hd >= (pdq_ceil - 5)
+            base_score_threshold = 0.60 if pdq_penalty else 0.58
 
-        # TIER 3: SIFT 300-500 - Medium-high needs strong confirmation
+            if clip >= CLIP_STRONG and score > 0.55:
+                logger.info("       → CLIP %.1f%% ≥ 90%% + score %.2f > 0.55, DROP", clip, score)
+                trigger_metrics.append(f"SIFT_HIGH({sift_matches}>500)+CLIP({clip:.1f}≥90)+SCORE({score:.2f}>0.55)")
+                dup = True
+                drop_reason = f"SIFT HIGH ({sift_matches}) + strong CLIP {clip:.1f}% + score {score:.2f}"
+            elif clip >= CLIP_MODERATE and score > base_score_threshold:
+                logger.info("       → CLIP %.1f%% ≥ 85%% + score %.2f > %.2f, DROP", clip, score, base_score_threshold)
+                trigger_metrics.append(f"SIFT_HIGH({sift_matches}>500)+CLIP({clip:.1f}≥85)+SCORE({score:.2f}>{base_score_threshold})")
+                dup = True
+                drop_reason = f"SIFT HIGH ({sift_matches}) + CLIP {clip:.1f}% + score {score:.2f}"
+            elif score > 0.65:
+                logger.info("       → Score %.2f > 0.65, DROP", score)
+                trigger_metrics.append(f"SIFT_HIGH({sift_matches}>500)+SCORE({score:.2f}>0.65)")
+                dup = True
+                drop_reason = f"SIFT HIGH ({sift_matches}) + very high composite {score:.2f}"
+            else:
+                failed_conditions = []
+                if clip < CLIP_MODERATE:
+                    failed_conditions.append(f"CLIP={clip:.1f}%<85%")
+                if score <= base_score_threshold:
+                    failed_conditions.append(f"score={score:.2f}≤{base_score_threshold:.2f}")
+                logger.info("       → Conditions not met (%s)", ", ".join(failed_conditions))
+                drop_reason = f"SIFT high but {' and '.join(failed_conditions)}"
+
+        # TIER 3: SIFT 300-500 - Medium-high
         elif 300 < sift_matches <= 500:
-            logger.info("       → TIER 3: SIFT MED-HIGH (%d in 300-500) - checking strong composite", sift_matches)
-            if score > 0.60:
-                logger.info("       → Composite score %.2f > 0.60, DROP", score)
-                trigger_metrics.append(f"SIFT_MED_HIGH({sift_matches}>300)+SCORE({score:.2f}>0.60)")
-                dup = True
-                drop_reason = f"SIFT MED-HIGH ({sift_matches}) + strong composite {score:.2f}"
-            else:
-                logger.info("       → Composite score %.2f ≤ 0.60, KEEP", score)
-                drop_reason = f"SIFT med-high but score {score:.2f} ≤ 0.60"
+            logger.info("       → TIER 3: SIFT MED-HIGH (%d in 300-500)", sift_matches)
+            pdq_penalty = hd >= (pdq_ceil - 5)
+            base_score_threshold = 0.63 if pdq_penalty else 0.60
 
-        # TIER 4: SIFT 150-300 - Ambiguous needs very strong confirmation
+            if clip >= CLIP_STRONG and score > 0.58:
+                logger.info("       → CLIP %.1f%% ≥ 90%% + score %.2f > 0.58, DROP", clip, score)
+                trigger_metrics.append(f"SIFT_MED_HIGH({sift_matches}>300)+CLIP({clip:.1f}≥90)+SCORE({score:.2f}>0.58)")
+                dup = True
+                drop_reason = f"SIFT MED-HIGH ({sift_matches}) + strong CLIP {clip:.1f}% + score {score:.2f}"
+            elif clip >= CLIP_MODERATE and score > base_score_threshold:
+                logger.info("       → CLIP %.1f%% ≥ 85%% + score %.2f > %.2f, DROP", clip, score, base_score_threshold)
+                trigger_metrics.append(f"SIFT_MED_HIGH({sift_matches}>300)+CLIP({clip:.1f}≥85)+SCORE({score:.2f}>{base_score_threshold})")
+                dup = True
+                drop_reason = f"SIFT MED-HIGH ({sift_matches}) + CLIP {clip:.1f}% + score {score:.2f}"
+            elif score > 0.68:
+                logger.info("       → Score %.2f > 0.68, DROP", score)
+                trigger_metrics.append(f"SIFT_MED_HIGH({sift_matches}>300)+SCORE({score:.2f}>0.68)")
+                dup = True
+                drop_reason = f"SIFT MED-HIGH ({sift_matches}) + very high composite {score:.2f}"
+            else:
+                failed_conditions = []
+                if clip < CLIP_MODERATE:
+                    failed_conditions.append(f"CLIP={clip:.1f}%<85%")
+                if score <= base_score_threshold:
+                    failed_conditions.append(f"score={score:.2f}≤{base_score_threshold:.2f}")
+                logger.info("       → Conditions not met (%s)", ", ".join(failed_conditions))
+                drop_reason = f"SIFT med-high but {' and '.join(failed_conditions)}"
+
+        # TIER 4: SIFT 150-300 - Ambiguous
         elif 150 < sift_matches <= 300:
-            logger.info("       → TIER 4: SIFT AMBIGUOUS (%d in 150-300) - checking very strong composite", sift_matches)
-            # Check MTB floor and PDQ ceiling
+            logger.info("       → TIER 4: SIFT AMBIGUOUS (%d in 150-300)", sift_matches)
             if mtb < mtb_floor:
                 trigger_metrics.append(f"MTB_FLOOR_FAIL({mtb:.1f}<{mtb_floor})")
                 drop_reason = f"MTB < {mtb_floor}"
             elif hd >= pdq_ceil:
                 trigger_metrics.append(f"PDQ_HD({hd:.0f}≥{pdq_ceil})")
                 drop_reason = f"PDQ >= {pdq_ceil}"
-            elif score > 0.65:
-                logger.info("       → Composite score %.2f > 0.65, DROP", score)
-                trigger_metrics.append(f"SIFT_AMBIGUOUS({sift_matches})+SCORE({score:.2f}>0.65)")
+            elif clip >= CLIP_STRONG and score > 0.65:
+                logger.info("       → CLIP %.1f%% ≥ 90%% + score %.2f > 0.65, DROP", clip, score)
+                trigger_metrics.append(f"SIFT_AMBIGUOUS({sift_matches})+CLIP({clip:.1f}≥90)+SCORE({score:.2f}>0.65)")
                 dup = True
-                drop_reason = f"SIFT AMBIGUOUS ({sift_matches}) + very strong composite {score:.2f}"
+                drop_reason = f"SIFT AMBIGUOUS ({sift_matches}) + strong CLIP {clip:.1f}% + score {score:.2f}"
+            elif clip >= CLIP_MODERATE and score > 0.68:
+                logger.info("       → CLIP %.1f%% ≥ 85%% + score %.2f > 0.68, DROP", clip, score)
+                trigger_metrics.append(f"SIFT_AMBIGUOUS({sift_matches})+CLIP({clip:.1f}≥85)+SCORE({score:.2f}>0.68)")
+                dup = True
+                drop_reason = f"SIFT AMBIGUOUS ({sift_matches}) + CLIP {clip:.1f}% + score {score:.2f}"
+            elif score > 0.75:
+                logger.info("       → Score %.2f > 0.75, DROP", score)
+                trigger_metrics.append(f"SIFT_AMBIGUOUS({sift_matches})+SCORE({score:.2f}>0.75)")
+                dup = True
+                drop_reason = f"SIFT AMBIGUOUS ({sift_matches}) + extreme composite {score:.2f}"
             else:
-                logger.info("       → Composite score %.2f ≤ 0.65, KEEP", score)
-                drop_reason = f"SIFT ambiguous but score {score:.2f} ≤ 0.65"
+                failed_conditions = []
+                if clip < CLIP_MODERATE:
+                    failed_conditions.append(f"CLIP={clip:.1f}%<85%")
+                if score <= 0.68:
+                    failed_conditions.append(f"score={score:.2f}≤0.68")
+                logger.info("       → Conditions not met (%s)", ", ".join(failed_conditions))
+                drop_reason = f"SIFT ambiguous but {' and '.join(failed_conditions)}"
 
-        # TIER 5: SIFT < 150 - Different angles, keep unless extreme score
-        else:  # sift_matches <= 150
-            logger.info("       → TIER 5: SIFT LOW (%d ≤ 150) - different angle, likely keep", sift_matches)
+        # TIER 5: SIFT < 150 - Different angles
+        else:
+            logger.info("       → TIER 5: SIFT LOW (%d ≤ 150)", sift_matches)
             if score >= 0.80:
-                logger.info("       → BUT COMPOSITE SCORE VERY HIGH (%.2f ≥ 0.80), drop anyway", score)
+                logger.info("       → COMPOSITE SCORE VERY HIGH (%.2f ≥ 0.80), DROP", score)
                 trigger_metrics.append(f"SCORE_EXTREME({score:.2f}≥0.80)")
                 dup = True
                 drop_reason = f"SIFT low but extreme composite {score:.2f}"
@@ -745,156 +715,6 @@ def remove_near_duplicates(
                 drop_reason = f"SIFT ≤ 150 (different angle)"
 
         # Execute decision - DROP THE FIRST/EARLIER IMAGE (keep refined shot)
-                # Execute decision - DROP THE FIRST/EARLIER IMAGE (keep refined shot)
-                # Execute decision - DROP THE FIRST/EARLIER IMAGE (keep refined shot)
-        
-        # ═══════════════════════════════════════════════════════════════════════════
-        # OPTION C: pHASH VALIDATION LAYER
-        # ═══════════════════════════════════════════════════════════════════════════
-        # Use pHash to validate SIFT candidates and filter false positives
-        # Strategy:
-        # 1. If SIFT says DROP, check pHash for confirmation
-        # 2. Very high pHash (>0.95) can trigger drop even if SIFT uncertain
-        # 3. Low pHash (<0.88) rejects SIFT candidates (prevents FPs)
-        # ═══════════════════════════════════════════════════════════════════════════
-
-        
-        # ═══════════════════════════════════════════════════════════════════════════
-        # OPTION C: pHASH VALIDATION LAYER
-        # ═══════════════════════════════════════════════════════════════════════════
-        # Use pHash to validate SIFT candidates and filter false positives
-        # Strategy:
-        # 1. If SIFT says DROP, check pHash for confirmation
-        # 2. Very high pHash (>0.95) can trigger drop even if SIFT uncertain
-        # 3. Low pHash (<0.88) rejects SIFT candidates (prevents FPs)
-        # ═══════════════════════════════════════════════════════════════════════════
-
-        if dup:
-            # SIFT proposed to drop - validate with pHash
-            hash_scores = get_phash_similarity(mids[i], mids[j])
-            phash_avg = hash_scores['average']
-
-            logger.info(f"       -> pHash validation: avg={phash_avg:.3f} (p={hash_scores['phash']:.3f}, a={hash_scores['ahash']:.3f}, d={hash_scores['dhash']:.3f})")
-
-            # Validation logic based on SIFT tier and pHash confidence
-            # ADJUSTED THRESHOLDS for real-world HDR/exposure variations
-            if phash_avg > 0.85:
-                # Near-identical - definitely keep the drop decision
-                logger.info(f"       -> pHash CONFIRMS (>0.85): Near-identical images")
-                drop_reason += f" + pHash={phash_avg:.3f} (near-identical)"
-
-            elif phash_avg > 0.75:
-                # Very similar - confirm drop
-                logger.info(f"       -> pHash CONFIRMS (>0.75): Very similar images")
-                drop_reason += f" + pHash={phash_avg:.3f} (very-similar)"
-
-            elif phash_avg > 0.60:
-                # High similarity - confirm if SIFT is strong
-                if sift_matches > 400:
-                    logger.info(f"       -> pHash CONFIRMS (>0.60 + SIFT>400): Likely duplicate")
-                    drop_reason += f" + pHash={phash_avg:.3f} (likely-dup)"
-                else:
-                    # Moderate SIFT + moderate pHash = borderline, keep to be safe
-                    logger.info(f"       -> pHash BORDERLINE (0.60-0.75 + SIFT<400): Too uncertain, KEEPING")
-                    dup = False
-                    drop_reason = f"pHash borderline ({phash_avg:.3f}) + weak SIFT ({sift_matches}) - keeping to be safe"
-
-            elif phash_avg > 0.50:
-                # Moderate similarity - only confirm if SIFT very strong
-                if sift_matches > 600:
-                    logger.info(f"       -> pHash WEAK but SIFT VERY STRONG (>600): Accepting")
-                    drop_reason += f" + pHash={phash_avg:.3f} (weak-but-strong-sift)"
-                else:
-                    # Reject - too much uncertainty
-                    logger.info(f"       -> pHash WEAK (0.50-0.60): REJECTING SIFT candidate (likely FP)")
-                    dup = False
-                    drop_reason = f"pHash weak ({phash_avg:.3f}) - rejecting SIFT candidate (likely false positive)"
-
-            else:
-                # Low similarity - reject SIFT candidate (definitely different images)
-                logger.info(f"       -> pHash LOW (<0.50): REJECTING - images are different")
-                dup = False
-                drop_reason = f"pHash low ({phash_avg:.3f}) - images are different (SIFT false positive)"
-
-        else:
-            # SIFT said KEEP - check if pHash suggests otherwise
-            hash_scores = get_phash_similarity(mids[i], mids[j])
-            phash_avg = hash_scores['average']
-
-            logger.info(f"       -> pHash check (SIFT said keep): avg={phash_avg:.3f}")
-
-            # Very high pHash can override SIFT KEEP decision (catches missed duplicates)
-            # ADJUSTED: Lower threshold from 0.95 to 0.85 for real-world HDR variations
-            if phash_avg > 0.85 and score > 0.50:
-                logger.info(f"       -> pHash VERY HIGH (>0.85) + score>0.50: OVERRIDING SIFT, DROP")
-                dup = True
-                drop_reason = f"pHash override ({phash_avg:.3f}) - near-identical despite low SIFT"
-                trigger_metrics.append(f"PHASH_OVERRIDE({phash_avg:.3f}>0.85)")
-
-        
-        if dup:
-            # SIFT proposed to drop - validate with pHash
-            hash_scores = get_phash_similarity(mids[i], mids[j])
-            phash_avg = hash_scores['average']
-
-            logger.info(f"       -> pHash validation: avg={phash_avg:.3f} (p={hash_scores['phash']:.3f}, a={hash_scores['ahash']:.3f}, d={hash_scores['dhash']:.3f})")
-
-            # Validation logic based on SIFT tier and pHash confidence
-            # ADJUSTED THRESHOLDS for real-world HDR/exposure variations
-            if phash_avg > 0.85:
-                # Near-identical - definitely keep the drop decision
-                logger.info(f"       -> pHash CONFIRMS (>0.85): Near-identical images")
-                drop_reason += f" + pHash={phash_avg:.3f} (near-identical)"
-
-            elif phash_avg > 0.75:
-                # Very similar - confirm drop
-                logger.info(f"       -> pHash CONFIRMS (>0.75): Very similar images")
-                drop_reason += f" + pHash={phash_avg:.3f} (very-similar)"
-
-            elif phash_avg > 0.60:
-                # High similarity - confirm if SIFT is strong
-                if sift_matches > 400:
-                    logger.info(f"       -> pHash CONFIRMS (>0.60 + SIFT>400): Likely duplicate")
-                    drop_reason += f" + pHash={phash_avg:.3f} (likely-dup)"
-                else:
-                    # Moderate SIFT + moderate pHash = borderline, keep to be safe
-                    logger.info(f"       -> pHash BORDERLINE (0.60-0.75 + SIFT<400): Too uncertain, KEEPING")
-                    dup = False
-                    drop_reason = f"pHash borderline ({phash_avg:.3f}) + weak SIFT ({sift_matches}) - keeping to be safe"
-
-            elif phash_avg > 0.50:
-                # Moderate similarity - only confirm if SIFT very strong
-                if sift_matches > 600:
-                    logger.info(f"       -> pHash WEAK but SIFT VERY STRONG (>600): Accepting")
-                    drop_reason += f" + pHash={phash_avg:.3f} (weak-but-strong-sift)"
-                else:
-                    # Reject - too much uncertainty
-                    logger.info(f"       -> pHash WEAK (0.50-0.60): REJECTING SIFT candidate (likely FP)")
-                    dup = False
-                    drop_reason = f"pHash weak ({phash_avg:.3f}) - rejecting SIFT candidate (likely false positive)"
-
-            else:
-                # Low similarity - reject SIFT candidate (definitely different images)
-                logger.info(f"       -> pHash LOW (<0.50): REJECTING - images are different")
-                dup = False
-                drop_reason = f"pHash low ({phash_avg:.3f}) - images are different (SIFT false positive)"
-
-        else:
-            # SIFT said KEEP - check if pHash suggests otherwise
-            hash_scores = get_phash_similarity(mids[i], mids[j])
-            phash_avg = hash_scores['average']
-
-            logger.info(f"       -> pHash check (SIFT said keep): avg={phash_avg:.3f}")
-
-            # Very high pHash can override SIFT KEEP decision (catches missed duplicates)
-            # ADJUSTED: Lower threshold from 0.95 to 0.85 for real-world HDR variations
-            if phash_avg > 0.85 and score > 0.50:
-                logger.info(f"       -> pHash VERY HIGH (>0.85) + score>0.50: OVERRIDING SIFT, DROP")
-                dup = True
-                drop_reason = f"pHash override ({phash_avg:.3f}) - near-identical despite low SIFT"
-                trigger_metrics.append(f"PHASH_OVERRIDE({phash_avg:.3f}>0.85)")
-
-        
         if dup:
             _drop(i, mtb, edge, hd, ssim, clip, score, trigger_metrics, is_aerial_i)
             if _experiment_logger:
