@@ -118,3 +118,13 @@ pairwise_test_2/
 pairwise_test_3/
 pairwise_test_4/
 pairwise_test_5/
+
+
+*.png
+*.jpg
+*.jpeg
+COMPARE_BOTH_METHODS_README.md
+CONFUSION_MATRIX_EXPLAINED.md
+GROUNDTRUTH_TESTS_SUMMARY.md
+GROUNDTRUTH_TEST_RESULTS.md
+SETUP_GROUNDTRUTH_TESTS.md
