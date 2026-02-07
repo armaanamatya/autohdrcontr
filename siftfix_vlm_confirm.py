@@ -7,7 +7,7 @@ This script extends the multimetric deduplication algorithm by adding a VLM (Vis
 confirmation step using OpenAI's API before dropping any images.
 
 Workflow:
-  1. Run the multimetric algorithm (SIFT, CLIP, MTB, PDQ, SSIM, pHash) to find duplicate pairs
+  1. Run the multimetric algorithm (SIFT, CLIP, MTB, PDQ, SSIM) to find duplicate pairs
   2. When a duplicate pair is identified and the algorithm proposes to drop the first image:
      - Send BOTH images to OpenAI's VLM
      - Ask the VLM to confirm if they are truly duplicates
@@ -37,7 +37,6 @@ from typing import List, Tuple, Dict, Any, Optional
 import cv2
 import numpy as np
 from PIL import Image
-from imagehash import phash, average_hash, dhash
 
 # Load environment variables from .env file
 from dotenv import load_dotenv
@@ -322,40 +321,6 @@ def _compute_sift_matches(path_a: str, path_b: str, min_matches: int = 50) -> in
         return 0
 
 
-# ─── pHash helpers ────────────────────────────────────────────────────────────
-def get_phash_similarity(img1_path: str, img2_path: str) -> dict:
-    """
-    Calculate perceptual hash similarity between two images.
-    """
-    try:
-        img1 = Image.open(img1_path)
-        img2 = Image.open(img2_path)
-
-        phash1 = phash(img1, hash_size=8)
-        phash2 = phash(img2, hash_size=8)
-        phash_sim = 1 - (phash1 - phash2) / 64.0
-
-        ahash1 = average_hash(img1, hash_size=8)
-        ahash2 = average_hash(img2, hash_size=8)
-        ahash_sim = 1 - (ahash1 - ahash2) / 64.0
-
-        dhash1 = dhash(img1, hash_size=8)
-        dhash2 = dhash(img2, hash_size=8)
-        dhash_sim = 1 - (dhash1 - dhash2) / 64.0
-
-        avg_sim = (phash_sim + ahash_sim + dhash_sim) / 3.0
-
-        return {
-            'phash': phash_sim,
-            'ahash': ahash_sim,
-            'dhash': dhash_sim,
-            'average': avg_sim
-        }
-    except Exception as e:
-        logger.warning(f"pHash calculation failed: {e}")
-        return {'phash': 0.0, 'ahash': 0.0, 'dhash': 0.0, 'average': 0.0}
-
-
 # ─── metric worker & cache ────────────────────────────────────────────────────
 def _metric_worker(path: str) -> Dict[str, Any]:
     gray = _load_gray(path)
@@ -457,7 +422,6 @@ def confirm_duplicate_with_vlm(
 CONTEXT FROM ALGORITHMIC ANALYSIS:
 - SIFT feature matches: {metrics.get('sift_matches', 'N/A')} (higher = more similar features)
 - CLIP semantic similarity: {metrics.get('clip', 'N/A'):.1f}% (higher = more semantically similar)
-- pHash similarity: {metrics.get('phash_avg', 'N/A'):.3f} (1.0 = identical, 0.0 = completely different)
 - Composite similarity score: {metrics.get('score', 'N/A'):.2f}
 
 DEFINITION OF DUPLICATES:
@@ -713,39 +677,6 @@ def remove_near_duplicates_with_vlm_confirm(
                 drop_reason = f"SIFT low but extreme composite {score:.2f}"
 
         # ═══════════════════════════════════════════════════════════════════════════
-        # pHASH VALIDATION (same as original)
-        # ═══════════════════════════════════════════════════════════════════════════
-        hash_scores = get_phash_similarity(mids[i], mids[j])
-        phash_avg = hash_scores['average']
-
-        if dup:
-            logger.info(f"       -> pHash validation: avg={phash_avg:.3f}")
-            if phash_avg > 0.85:
-                drop_reason += f" + pHash={phash_avg:.3f} (near-identical)"
-            elif phash_avg > 0.75:
-                drop_reason += f" + pHash={phash_avg:.3f} (very-similar)"
-            elif phash_avg > 0.60:
-                if sift_matches > 400:
-                    drop_reason += f" + pHash={phash_avg:.3f} (likely-dup)"
-                else:
-                    dup = False
-                    drop_reason = f"pHash borderline ({phash_avg:.3f}) + weak SIFT ({sift_matches})"
-            elif phash_avg > 0.50:
-                if sift_matches > 600:
-                    drop_reason += f" + pHash={phash_avg:.3f} (weak-but-strong-sift)"
-                else:
-                    dup = False
-                    drop_reason = f"pHash weak ({phash_avg:.3f}) - rejecting SIFT candidate"
-            else:
-                dup = False
-                drop_reason = f"pHash low ({phash_avg:.3f}) - images are different"
-        else:
-            # Check if pHash suggests override
-            if phash_avg > 0.85 and score > 0.50:
-                dup = True
-                drop_reason = f"pHash override ({phash_avg:.3f}) - near-identical despite low SIFT"
-
-        # ═══════════════════════════════════════════════════════════════════════════
         # VLM CONFIRMATION STEP
         # ═══════════════════════════════════════════════════════════════════════════
         if dup:
@@ -755,7 +686,6 @@ def remove_near_duplicates_with_vlm_confirm(
             vlm_metrics = {
                 'sift_matches': sift_matches,
                 'clip': clip,
-                'phash_avg': phash_avg,
                 'score': score,
                 'mtb': mtb,
                 'ssim': ssim,
